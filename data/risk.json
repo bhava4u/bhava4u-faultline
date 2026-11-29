@@ -1,5 +1,5 @@
 {
- "assessed": "27 November 2026",
+ "assessed": "28 November 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -74,9 +74,9 @@
      "Min Aung Hlaing was elected president in 2026 after the military-run election, and Indonesia has moved to re-engage with the government."
     ],
     [
-     "Scam centres and crime",
+     "Rare earths and crime",
      4,
-     "Industrial-scale online fraud along the borders draws regional crackdowns."
+     "Thailand is banning exports of chemicals used in Myanmar’s rare-earth mining, while scam centres along the borders persist."
     ]
    ],
    "r": "East Asia & Pacific",
@@ -88,6 +88,10 @@
     ]
    ],
    "src": [
+    [
+     "The Star: ASEAN news headlines (28 Nov)",
+     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/asean-news-headlines-at-10pm-on-saturday-nov-28-2026"
+    ],
     [
      "Outlook India: ICJ Rohingya genocide verdict explained (19 Nov)",
      "https://www.outlookindia.com/international/myanmar-rohingya-genocide-icj-verdict-israel-gaza-russia-ukraine-cases"
@@ -305,9 +309,9 @@
      "Large-scale military activity around Taiwan keeps the risk of a crisis present."
     ],
     [
-     "Trade truce with the US",
+     "Trade friction with the US",
      3,
-     "Xi–Trump talks in Shenzhen on 19 November made little progress on the trade truce that expires in January, two days after Quad leaders voiced grave concern about arbitrary export restrictions."
+     "Beijing opposes newly proposed US tariffs, and the US–China truce on rare earths and export controls runs to 10 January."
     ],
     [
      "Economic slowdown",
@@ -324,6 +328,10 @@
     ]
    ],
    "src": [
+    [
+     "Asia News Network: China opposes proposed US tariffs (27 Nov)",
+     "https://asianews.network/"
+    ],
     [
      "MLQ: Quad cites “grave concerns” over export curbs; US–Thailand trade statement (17 Nov)",
      "https://mlq.ai/news/trump-lands-in-manila-meets-quad-leaders-and-signs-a-thailand-trade-statement-as-he-warns-iran/"
@@ -371,7 +379,7 @@
   "158": {
    "n": "Taiwan",
    "l": 4,
-   "s": "The world’s most consequential flashpoint for supply chains.",
+   "s": "A midterm test for President Lai as Taiwan votes in local elections, with Beijing watching.",
    "i": [
     [
      "PLA coercion",
@@ -379,9 +387,9 @@
      "Chinese ships and aircraft continue to operate around the island; Taiwan’s coast guard drove four Chinese ships from Kinmen waters on 10 November."
     ],
     [
-     "Elections and diplomatic pressure",
+     "Local elections",
      3,
-     "Taiwan votes on 28 November, while Beijing keeps pressing partners to limit ties, as in the freeze on investment talks with Malaysia."
+     "Voters chose 11,051 local officials on 28 November in a midterm test for President Lai’s DPP; results are awaited and Beijing is watching closely."
     ],
     [
      "Chip concentration",
@@ -401,20 +409,28 @@
     [
      "Base case",
      70,
-     "Coercion short of conflict: PLA patrols and drills continue, with periodic large exercises around the island."
+     "Coercion short of conflict continues after the 28 November local elections, with Beijing reading the results as a verdict on the DPP."
     ],
     [
      "Downside",
      10,
-     "A blockade-style quarantine or major crisis that disrupts shipping and chip exports."
+     "A quarantine or blockade crisis disrupts shipping and chip exports."
     ],
     [
      "Upside",
      20,
-     "A quieter period as US and Chinese leaders seek stability around the APEC meeting in Shenzhen."
+     "A calmer period while the US–China truce holds to 10 January."
     ]
    ],
    "src": [
+    [
+     "Wikipedia: 2026 Taiwanese local elections",
+     "https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections"
+    ],
+    [
+     "The Star: ASEAN news headlines (28 Nov)",
+     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/asean-news-headlines-at-10pm-on-saturday-nov-28-2026"
+    ],
     [
      "Rio Times: Asia Intelligence Brief (23 Nov)",
      "https://www.riotimesonline.com/asia-intelligence-brief-monday-november-23-2026/"
@@ -457,9 +473,9 @@
      "President de la Espriella said a 21 November bombing in Mapiripán, Meta, killed five FARC dissidents, his government’s eleventh bombing raid; US Vice President Vance visited on 20–21 November."
     ],
     [
-     "End of peace talks",
+     "Militarised security policy",
      4,
-     "The government’s militarised approach, including the ‘Esparta’ campaign in Cúcuta, risks retaliation along key transport routes."
+     "Fears of a hostage siege in Cartagena add to the risks of the government’s bombing campaign against armed groups."
     ],
     [
      "Protests and US relations",
@@ -477,6 +493,10 @@
    ],
    "src": [
     [
+     "Rio Times: Latin American Pulse (25 Nov)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-november-25-2026/"
+    ],
+    [
      "Rio Times: Latin America Defense Monitor (15–21 Nov)",
      "https://www.riotimesonline.com/latin-america-defense-monitor-november-15-21-2026/"
     ],
@@ -491,10 +511,6 @@
     [
      "ACLED: Latin America and the Caribbean analysis",
      "https://acleddata.com/region/latin-america-and-caribbean"
-    ],
-    [
-     "Americas Quarterly: Colombia fiscal outlook (4 Nov)",
-     "https://americasquarterly.org/"
     ]
    ],
    "e": {
@@ -533,7 +549,7 @@
     [
      "Ebola outbreak",
      4,
-     "A severe Ebola outbreak in DR Congo has killed thousands this year, straining health systems alongside the war in the east."
+     "The Ebola outbreak has passed 10,500 cases, straining health systems alongside the war in the east."
     ]
    ],
    "r": "Sub-Saharan Africa",
@@ -545,6 +561,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Africa Intelligence Brief (6 Nov)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-friday-november-6-2026/"
+    ],
     [
      "Rio Times: Africa Intelligence Brief (23 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-monday-november-23-2026/"
@@ -592,7 +612,7 @@
     [
      "Energy and blackout crisis",
      5,
-     "The end of Venezuelan oil shipments has deepened fuel shortages and blackouts."
+     "The loss of a Turkish power ship has deepened blackouts, on top of fuel shortages since Venezuelan oil stopped."
     ],
     [
      "US pressure",
@@ -614,6 +634,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Latin American Pulse (4 Nov)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-november-4-2026/"
+    ],
     [
      "Rio Times: Latin America Defense Monitor (15–21 Nov)",
      "https://www.riotimesonline.com/latin-america-defense-monitor-november-15-21-2026/"
@@ -644,9 +668,9 @@
      "Homicide rates are among the highest in Latin America."
     ],
     [
-     "State of emergency",
+     "Vote and emergency rule",
      3,
-     "The government has extended a state of emergency ahead of local elections, as gangs run prisons and drive violence."
+     "Ecuador votes on 29 November under an extended state of emergency."
     ],
     [
      "Power shortages",
@@ -663,6 +687,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Latin American Pulse (20 Nov)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-friday-november-20-2026/"
+    ],
     [
      "Rio Times: Latin America news (12 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-thursday-november-12-2026/"
@@ -861,9 +889,9 @@
    "s": "Gaza faces a humanitarian emergency and unresolved governance; the West Bank is volatile.",
    "i": [
     [
-     "Gaza humanitarian crisis",
+     "Strikes and hunger in Gaza",
      5,
-     "An Israeli strike on Nasser Hospital’s intensive care unit killed at least six people on 12 November, and storms are flooding tent camps as winter begins."
+     "An Israeli strike on a Doctors Without Borders clinic killed two staff on 27 November; Israel says they were militants. Two-thirds of Gaza’s population still faces crisis-level hunger or worse."
     ],
     [
      "Who governs Gaza",
@@ -885,6 +913,14 @@
     ]
    ],
    "src": [
+    [
+     "Times of Israel: Live updates, 27 November",
+     "https://www.timesofisrael.com/liveblog-november-27-2026/"
+    ],
+    [
+     "Al Jazeera: Israeli strike on MSF Gaza clinic (27 Nov)",
+     "https://www.aljazeera.com/middle-east/"
+    ],
     [
      "Al Jazeera: Middle East news (12 Nov)",
      "https://www.aljazeera.com/middle-east/"
@@ -1119,9 +1155,9 @@
    "s": "Political turbulence after Vice President Gibran’s resignation.",
    "i": [
     [
-     "Vice president’s resignation",
+     "Politics and trade",
      3,
-     "Gibran Rakabuming Raka resigned on 12 November after courts found his education documents did not meet election requirements, and police say there is evidence for treason charges in a wiretap scandal."
+     "Indonesia has entered the CPTPP accession process and ruled out joining the Mecca defence pact, as President Prabowo faces criticism from teachers over pay."
     ],
     [
      "Fuel subsidy costs",
@@ -1143,6 +1179,14 @@
     ]
    ],
    "src": [
+    [
+     "Indo-Pacific Insight Weekly (to 28 Nov)",
+     "https://indopacificinsights.substack.com/p/indo-pacific-insight-weekly-headlines-25d"
+    ],
+    [
+     "The Star: ASEAN news headlines (28 Nov)",
+     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/asean-news-headlines-at-10pm-on-saturday-nov-28-2026"
+    ],
     [
      "Rio Times: Asia Intelligence Brief (12 Nov)",
      "https://www.riotimesonline.com/asia-intelligence-brief-thursday-november-12-2026/"
@@ -1169,44 +1213,44 @@
   "364": {
    "n": "Iran",
    "l": 5,
-   "s": "At war with the US and Israel since 28 February. Iran claims full control of Hormuz as indirect contacts with Washington inch forward.",
+   "s": "At war with the US and Israel since 28 February. Hormuz is effectively closed and Iran claims naval control as far as the northern Indian Ocean.",
    "i": [
     [
-     "Strikes on Gulf states",
+     "Strikes and blockade enforcement",
      5,
-     "Two Italian technicians were killed in a drone strike in Kuwait that Iran denies; the IRGC says it fired warning shots to drive a US F-16 away near Hengam Island and claims to have retaken two tankers seized by the US."
+     "Italy says the drone that killed two of its technicians in Kuwait was Iranian-made, which Tehran denies; US aircraft disabled a Chinese-owned bulk carrier trying to run the blockade in the Gulf of Oman on 26 November."
     ],
     [
-     "Attacks on Hormuz shipping",
+     "Hormuz effectively closed",
      5,
-     "The IRGC says two more tankers, one a supertanker, hit mines off Khasab; weekly transits fell from 217 to 147 between 1 and 23 November, according to one tracking aggregator."
+     "IMF PortWatch recorded a single transit on 22 November against about 85 a day before the war; the army chief says the strait stays shut until Iran’s conditions are met."
     ],
     [
      "Diplomacy and domestic strain",
      4,
-     "Trump says ‘victory is at hand’; an Iranian MP warned Qatar against overstepping as mediator, and a truckers’ strike over fuel shortages entered its sixth day as the rial slides."
+     "Indirect contacts continue through Vice President Vance’s team and Qatar, but Tehran insists on its seven conditions; a truckers’ strike over fuel shortages is spreading and the rial keeps falling."
     ]
    ],
    "src": [
     [
+     "Al Jazeera: Iran war live, 28 November",
+     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
+    ],
+    [
+     "AND Magazine: Morning Brief, 28 November",
+     "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
+    ],
+    [
+     "Straits Daily Brief (28 Nov)",
+     "https://straits.live/briefs/2026-11-28"
+    ],
+    [
+     "Gulf News: Saudi Arabia and Houthis trade strikes; US blockade and Iran claims (28 Nov)",
+     "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810"
+    ],
+    [
      "Khaleej Times: Live updates, 27 November",
      "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-27-2026"
-    ],
-    [
-     "Gulf News: Trump signals victory as Iran offers Kuwait drone probe (27 Nov)",
-     "https://gulfnews.com/world/mena/middle-east-tensions-trump-signals-victory-as-iran-offers-kuwait-drone-probe-1.500762639"
-    ],
-    [
-     "Iran International: Live updates, 27 November",
-     "https://www.iranintl.com/en/liveblog/202611214578"
-    ],
-    [
-     "No1’s Daily Digest: 27 November",
-     "https://no1sdailydigest.substack.com/p/daily-digest-2026-11-27"
-    ],
-    [
-     "ABC News: Kuwait says Iranian drone attack injured 4 people (26 Nov)",
-     "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1221,17 +1265,17 @@
     [
      "Base case",
      50,
-     "Grinding stalemate: the blockade and tit-for-tat strikes continue, and Hormuz stays largely shut while Qatari-led talks drag on."
+     "The dual blockade grinds on: Hormuz stays mostly shut, with tit-for-tat strikes on shipping and Gulf states while indirect talks through Vance’s team and Qatar stall."
     ],
     [
      "Downside",
-     30,
-     "Major escalation: a large US strike campaign before the new Congress sits in January, met by Iranian attacks on Gulf states and shipping."
+     35,
+     "Major escalation: Israel or the US launches a large new strike campaign, or Iran tries to force the blockade with tanker convoys, widening attacks on Gulf infrastructure."
     ],
     [
      "Upside",
-     20,
-     "Framework deal: Iran halts attacks on shipping and the US eases its blockade, so Hormuz traffic begins to recover."
+     15,
+     "Interim deal: a sequenced easing of the blockade in return for Iran halting attacks and reopening Hormuz under coordinated passage."
     ]
    ],
    "e": {
@@ -1268,9 +1312,9 @@
      "Trump backed Prime Minister’s efforts to bring all weapons under state control and end oil smuggling, as Baghdad presses armed groups."
     ],
     [
-     "Showdown over Kurdish oil",
+     "Oil, borders and Iranian strikes",
      4,
-     "Baghdad has moved on oilfields in the Kurdistan Region, escalating its dispute with Erbil over oil exports and budget shares."
+     "Baghdad is tightening control over oil and borders with US backing, while Iran keeps striking Kurdish opposition groups in the Kurdistan Region."
     ],
     [
      "Budget deadlock with Erbil",
@@ -1288,6 +1332,14 @@
    ],
    "src": [
     [
+     "AND Magazine: Morning Brief, 28 November",
+     "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
+    ],
+    [
+     "LBCI: News bulletin (27 Nov)",
+     "https://www.lbcgroup.tv/watch/75224/news-bulletin-27112026/en"
+    ],
+    [
      "Iran International: Live updates, 27 November",
      "https://www.iranintl.com/en/liveblog/202611214578"
     ],
@@ -1298,10 +1350,6 @@
     [
      "Iran International: Live updates (15 Nov)",
      "https://www.iranintl.com/en/liveblog/202611143682"
-    ],
-    [
-     "Near East Weekly Update (9 Nov)",
-     "https://williamusher.substack.com/p/near-east-weekly-update-november-349"
     ]
    ],
    "e": {
@@ -1342,9 +1390,9 @@
      "The IDF is striking in Lebanon again while Iran is reported to have raised Hezbollah’s readiness."
     ],
     [
-     "Coalition deadlock",
+     "Coalition talks",
      3,
-     "President Herzog tasked Gadi Eisenkot with forming a government on 8 November after Netanyahu’s bloc won 53 of 120 seats. Netanyahu stays caretaker, and Arab-led parties hold a record 19 seats."
+     "Netanyahu is reportedly ready to offer Gadi Eisenkot the top spot in a rotation government, while security officials are divided over the timing of a new strike on Iran."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1357,6 +1405,14 @@
    ],
    "src": [
     [
+     "Times of Israel: Live updates, 26 November",
+     "https://www.timesofisrael.com/liveblog-november-26-2026/"
+    ],
+    [
+     "LBCI: News bulletin (27 Nov)",
+     "https://www.lbcgroup.tv/watch/75224/news-bulletin-27112026/en"
+    ],
+    [
      "Iran International: Israeli military says it is ready to strike Iran without US support (26 Nov)",
      "https://www.iranintl.com/en/liveblog/202611214578"
     ],
@@ -1367,10 +1423,6 @@
     [
      "Al Jazeera: Herzog tasks Eisenkot with forming a government (8 Nov)",
      "https://www.aljazeera.com/news/2026/11/8/israels-president-tasks-eisenkot-to-form-new-coalition-government"
-    ],
-    [
-     "BusinessDay/Reuters: Parliament sworn in as coalition talks stall (10 Nov)",
-     "https://www.businessday.co.za/world/middle-east/2026-11-10-israel-parliament-sworn-in-as-coalition-talks-stall/"
     ]
    ],
    "e": {
@@ -1466,9 +1518,9 @@
    "s": "Hit by an Islamic State-linked attack and striking militants in southern Syria.",
    "i": [
     [
-     "Terrorism and border security",
-     4,
-     "An attack on a church in Karak killed nine Christians on 23 October; Jordan struck militant hideouts in southern Syria and formed a joint security committee with Damascus."
+     "Hormuz diplomacy",
+     3,
+     "Jordan and the EU have urged Mediterranean partners to back toll-free passage through Hormuz."
     ],
     [
      "US embassy drawdown",
@@ -1490,6 +1542,10 @@
     ]
    ],
    "src": [
+    [
+     "Iran International: Live updates (26 Nov)",
+     "https://www.iranintl.com/en/liveblog/202611214578"
+    ],
     [
      "Middle East Weekly Briefing (12 Nov)",
      "https://maeelisecannon.substack.com/p/thursday-middle-east-weekly-briefing"
@@ -1686,7 +1742,7 @@
     [
      "Deadly Iranian drone strike",
      5,
-     "Drones hit an air-defence site on 26 November, killing two Italian technicians and injuring two others; Iran denies responsibility, calls it a false flag and has offered a joint investigation."
+     "Two Italian technicians were killed at an air-defence site on 26 November; Italy says the drone was Iranian-made, Iran denies involvement, and Canada and EU states condemned the attack."
     ],
     [
      "Export dependence on Hormuz",
@@ -1725,6 +1781,14 @@
    },
    "src": [
     [
+     "Al Jazeera: Iran war live, 28 November",
+     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
+    ],
+    [
+     "Gulf News: Saudi Arabia and Houthis trade strikes; US blockade and Iran claims (28 Nov)",
+     "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810"
+    ],
+    [
      "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
      "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
     ],
@@ -1735,14 +1799,6 @@
     [
      "No1’s Daily Digest: 27 November",
      "https://no1sdailydigest.substack.com/p/daily-digest-2026-11-27"
-    ],
-    [
-     "ABC News: Kuwait says Iranian drone attack injured 4 people (26 Nov)",
-     "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
-    ],
-    [
-     "Times of Israel: Iran targets Bahrain and Kuwait (18 Nov)",
-     "https://www.timesofisrael.com/liveblog-november-18-2026/"
     ]
    ]
   },
@@ -1754,7 +1810,7 @@
     [
      "Israel–Hezbollah escalation",
      5,
-     "Israel keeps striking inside its southern Lebanon buffer zone, hitting towns including Qantara and Kfar Tebnit on 9 November."
+     "Israeli jets struck dozens of Hezbollah rockets and launchers in the Beqaa Valley on 26 November."
     ],
     [
      "Disarming Hezbollah",
@@ -1762,9 +1818,9 @@
      "The Lebanese army is raiding weapons sites in the Bekaa Valley, and a Lebanese court issued arrest warrants for Hezbollah members on 5 November."
     ],
     [
-     "Economic collapse and politics",
+     "UNIFIL and the banks",
      3,
-     "The banking crisis is unresolved; Hezbollah’s leader says the US election results could prove positive for Lebanon."
+     "Prime Minister Nawaf Salam says France is preparing a UN resolution to keep parts of UNIFIL’s work going after its mandate expires; banks are on strike."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1776,6 +1832,14 @@
     ]
    ],
    "src": [
+    [
+     "Times of Israel: Live updates, 26 November",
+     "https://www.timesofisrael.com/liveblog-november-26-2026/"
+    ],
+    [
+     "Times of Israel: Live updates, 27 November",
+     "https://www.timesofisrael.com/liveblog-november-27-2026/"
+    ],
     [
      "Al Jazeera: Middle East news (12 Nov)",
      "https://www.aljazeera.com/middle-east/"
@@ -1805,9 +1869,9 @@
    "s": "Divided between rival governments and armed groups.",
    "i": [
     [
-     "Rival governments",
+     "Rival governments and Turkish ties",
      4,
-     "East and west remain under separate authorities, and Türkiye is opening new political ties with the eastern administration."
+     "Khalifa Haftar made his first visit to Ankara on 26 November; the eastern parliament ratified the 2019 Türkiye–Libya maritime deal and the eastern government dropped visas for Turkish citizens."
     ],
     [
      "Militia clashes in Tripoli",
@@ -1829,6 +1893,10 @@
     ]
    ],
    "src": [
+    [
+     "Germa: Libya news highlights (27 Nov)",
+     "https://germa2026.substack.com/p/libya-news-highlights-2026-d2b"
+    ],
     [
      "Ynet: Erdogan’s regional realignment (10 Nov)",
      "https://www.ynetnews.com/opinions-analysis/article/h1oily1ame"
@@ -1933,9 +2001,9 @@
      "With US intelligence, Mexican forces arrested CJNG regional leader Rafael Álvarez, alias ‘R2’, on 8 November, raising the risk of cartel retaliation."
     ],
     [
-     "Tariff threats over migration",
+     "Trust in institutions",
      3,
-     "Trump threatened on 12 November to double tariffs on Mexico unless it stops migrant caravans heading north from Tapachula."
+     "Doubts are growing over the independence of the National Electoral Institute, alongside US tariff threats over migration."
     ]
    ],
    "r": "Americas",
@@ -1947,6 +2015,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Latin American Pulse (28 Nov)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/"
+    ],
     [
      "Rio Times: Latin American Pulse (13 Nov)",
      "https://www.riotimesonline.com/latin-american-pulse-for-friday-november-13-2026/"
@@ -2227,9 +2299,9 @@
      "After open war in February and a March truce, clashes continue. Fighting briefly shut the Torkham crossing in early November, and the US has offered to help ease tensions."
     ],
     [
-     "Diplomacy with India",
+     "New Gulf alliance",
      3,
-     "A Pakistani minister is visiting India for an SCO meeting, the first such visit since the 2025 war, though no breakthrough is expected."
+     "The Mecca Joint Defence Agreement with Saudi Arabia and Türkiye is now ratified, deepening Pakistan’s security commitments in the Gulf."
     ]
    ],
    "r": "South Asia",
@@ -2241,6 +2313,10 @@
     ]
    ],
    "src": [
+    [
+     "Times of Israel: Live updates, 27 November",
+     "https://www.timesofisrael.com/liveblog-november-27-2026/"
+    ],
     [
      "Al Jazeera: Pakistan minister visits India for first time since 2025 war (20 Nov)",
      "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3cxeG5EWFBBdXltOGNvckRTYW5hMi1NY0ZuOFZIZ1h2cnNhd1hnUUo3bXBLbU5jcmVnd0tjbC0xU0k5MWhDM2pzbG92dDVBTkpMeDhlWnBXOTdUVk1JMkxJanVxYV9WYnM3eFlhZEx1SFVnOWZlSlhDLUx3VkFiVGVFUmFnd2R3TW9RWWU1QTAxZTdGeDhrd19ZbEpxWEFYamp4a0hGRzdSUzFoUjZSbNIBtgFBVV95cUxNVlJtTzBEX2VGRkFtcWVTUnJXN0VGMWtzenkyQUtuTEtFY2ZZdk5jZDRyNXduc20tYmxGdEFWZDBuaXQ1czdoT05YQV9RR1FIVmVSaVpDR25nd3d0dFRoenNoSGtabW5EQWVlWTI3dHJZb293U0FJSU1DLXRTNVZydm1mbEtEMWhKb3ZXMzdrUWk5THNjNXpuVWpaVWcwSGcxV1A5Qk1FajBNbTRzeXNEUFUySk1Kdw?oc=5"
@@ -2283,9 +2359,9 @@
      "Keiko Fujimori took office in July; Peru has had years of unstable governments, and her administration faces a divided Congress."
     ],
     [
-     "Earthquake",
+     "Floods and earthquake",
      3,
-     "A magnitude 6.7 earthquake struck Peru on 20 November, testing emergency response."
+     "Peru is fighting floods after a magnitude 6.7 earthquake on 20 November."
     ],
     [
      "Protests",
@@ -2302,6 +2378,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Latin American Pulse (28 Nov)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/"
+    ],
     [
      "Rio Times: Latin American Pulse (21 Nov)",
      "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-21-2026/"
@@ -2335,9 +2415,9 @@
    "s": "On the front line of the South China Sea.",
    "i": [
     [
-     "South China Sea confrontations",
+     "South China Sea and US support",
      4,
-     "Chinese coast guard ships regularly block and ram Philippine vessels."
+     "Manila has secured a $2 billion US defence loan as confrontations with China continue; a flood-control spending scandal is fuelling anger over the 2027 budget."
     ],
     [
      "Marcos–Duterte feud",
@@ -2359,6 +2439,14 @@
     ]
    ],
    "src": [
+    [
+     "Indo-Pacific Insight Weekly (to 28 Nov)",
+     "https://indopacificinsights.substack.com/p/indo-pacific-insight-weekly-headlines-25d"
+    ],
+    [
+     "SCMP: Southeast Asia (27 Nov)",
+     "https://www.scmp.com/news/asia/southeast-asia"
+    ],
     [
      "Press Insider: Quad leaders warn against coercion, plan first joint maritime patrol (17 Nov)",
      "https://pressinsider.com/policy/quad-leaders-summit-2026-manila-coercion-maritime-surveillance/"
@@ -2462,9 +2550,9 @@
      "Al Udeid makes Qatar a likely target if strikes on Iran resume. The US is drawing down embassy staff."
     ],
     [
-     "LNG exports via Hormuz",
+     "LNG exports through Hormuz",
      4,
-     "The Qatari LNG carrier Al Mayeda was struck en route to Pakistan in early November, and Hormuz remains effectively shut."
+     "Ras Laffan has exported about 1.4 cargoes a day in November, according to Kpler, as shipping through Hormuz remains disrupted."
     ],
     [
      "Mediation under strain",
@@ -2497,6 +2585,10 @@
     "p": []
    },
    "src": [
+    [
+     "Gulf News: Saudi Arabia and Houthis trade strikes; US blockade and Iran claims (28 Nov)",
+     "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810"
+    ],
     [
      "Gulf News: Iran warns Hormuz ships, rules out US talks until 7 conditions met (24 Nov)",
      "https://gulfnews.com/world/mena/middle-east-conflict-us-investigates-iran-over-cyberattacks-on-50-ships-as-fresh-sanctions-target-irans-shadow-banking-network-1.500758688"
@@ -2652,14 +2744,14 @@
    "s": "A co-belligerent against Iran, absorbing drone and missile fire while oil prices run high.",
    "i": [
     [
-     "Attacks on oil infrastructure",
+     "Attacks on oil and airports",
      5,
-     "A Houthi strike killed a worker and shut the 400,000 barrel-a-day Jazan refinery on 26 November; the Houthis also claimed attacks on Ras Tanura and Riyadh’s financial district."
+     "The Houthis claimed five more attacks on 28 November, including on Riyadh’s airport; the coalition says it shot down four missiles. The Jazan refinery was shut after a deadly strike."
     ],
     [
-     "Red Sea and Bab el-Mandeb",
-     5,
-     "Houthi control of the Bab el-Mandeb coastline threatens the kingdom’s western shipping lanes; Riyadh has also condemned Iranian attacks on neighbouring Bahrain."
+     "New defence pact",
+     3,
+     "Türkiye has completed ratification of the Mecca Joint Defence Agreement with Saudi Arabia and Pakistan."
     ],
     [
      "Energy infrastructure and finances",
@@ -2677,6 +2769,14 @@
    ],
    "src": [
     [
+     "Al Jazeera: Iran war live, 28 November",
+     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
+    ],
+    [
+     "Times of Israel: Live updates, 27 November",
+     "https://www.timesofisrael.com/liveblog-november-27-2026/"
+    ],
+    [
      "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
      "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
     ],
@@ -2687,14 +2787,6 @@
     [
      "AND Magazine: Morning Brief, 25 November",
      "https://andmagazine.substack.com/p/morning-brief-25-november-2026"
-    ],
-    [
-     "Al Jazeera: Iran war live, 25 November",
-     "https://www.aljazeera.com/news/liveblog/2026/11/25/iran-war-live-houthis-threaten-saudi-ports-over-coalitions-hodeidah-order"
-    ],
-    [
-     "Khaleej Times: Live updates, 24 November",
-     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-24-2026"
     ]
    ],
    "e": {
@@ -2858,9 +2950,9 @@
    "s": "Stable coalition politics with infrastructure and trade pressures.",
    "i": [
     [
-     "Hung councils after local elections",
-     2,
-     "Many municipalities have no majority after the local elections, making coalition deals decisive for local services."
+     "Political fragmentation",
+     3,
+     "The ANC fell to about 32% in local elections, leaving many councils hung; inflation has risen to 5.2% and a major corruption verdict is due on 3 December."
     ],
     [
      "Infrastructure and water",
@@ -2882,6 +2974,14 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Africa Intelligence Brief (6 Nov)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-friday-november-6-2026/"
+    ],
+    [
+     "Rio Times: Africa Intelligence Brief (19 Nov)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-thursday-november-19-2026/"
+    ],
     [
      "Rio Times: Africa Intelligence Brief (12 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-thursday-november-12-2026/"
@@ -3176,9 +3276,9 @@
      "A Turkish-owned grain ship was sunk by Russian drones on 5 October."
     ],
     [
-     "Iran war spillover and alliances",
+     "New alliances",
      3,
-     "Türkiye signed a mutual defence pact with Qatar on 13 November as the Iran war keeps the region on edge."
+     "President Erdoğan completed ratification of the Mecca defence pact with Saudi Arabia and Pakistan, and hosted Libya’s Khalifa Haftar for the first time on 26 November."
     ],
     [
      "Inflation and capital flight",
@@ -3187,6 +3287,14 @@
     ]
    ],
    "src": [
+    [
+     "Times of Israel: Live updates, 27 November",
+     "https://www.timesofisrael.com/liveblog-november-27-2026/"
+    ],
+    [
+     "Germa: Libya news highlights (27 Nov)",
+     "https://germa2026.substack.com/p/libya-news-highlights-2026-d2b"
+    ],
     [
      "Gulf News: Turkey and Qatar sign defence pact (14 Nov)",
      "https://gulfnews.com/world/mena/us-israel-iran-war-turkey-qatar-sign-defence-pact-as-trump-warns-tehran-hormuz-risks-persist-1.500745854"
@@ -3237,9 +3345,9 @@
      "Ukraine intercepted or suppressed 117 Russian drones overnight on 21 November, but strikes still hit 19 locations and injured civilians."
     ],
     [
-     "Long-range strikes",
+     "Front line",
      4,
-     "Ukraine collapsed the Kerch Bridge’s 227-metre road arch on 17 November and hit its railway section on 19 November, halting trains to occupied Crimea."
+     "Independent assessments say Russia has seized a net 117 square kilometres this year, while both sides keep up long-range strikes."
     ],
     [
      "Peace talks",
@@ -3248,6 +3356,10 @@
     ]
    ],
    "src": [
+    [
+     "Al Jazeera: Russia’s demands come from a different reality as war stagnates (13 Nov)",
+     "https://aljazeera.com/news/2026/11/13/russias-demands-come-from-different-reality-as-war-efforts-stagnates"
+    ],
     [
      "Meanwhile in Ukraine: Top news, 21 November",
      "https://buymeacoffee.com/meaninuak/top-news-today-november-21-2026"
@@ -3263,10 +3375,6 @@
     [
      "Interfax-Ukraine: Russian strikes on Odesa kill 4, injure 9 (18 Nov)",
      "https://en.interfax.com.ua/news/general/1238488.html"
-    ],
-    [
-     "Kyiv Independent: Russian attacks kill 25 in a day (19 Nov)",
-     "https://kyivindependent.com/russian-attacks-6/amp"
     ]
    ],
    "r": "Europe",
@@ -3280,18 +3388,18 @@
    "sc": [
     [
      "Base case",
-     55,
-     "Talks continue without a ceasefire; Russia keeps striking the grid through winter and the front moves little."
+     60,
+     "Talks stall and winter strikes on energy continue; the front stays largely static."
     ],
     [
      "Downside",
-     25,
-     "Talks collapse and Russia intensifies winter strikes, causing prolonged blackouts and new displacement."
+     20,
+     "A Russian winter push or grid collapse brings mass outages and new displacement as Western support frays."
     ],
     [
      "Upside",
      20,
-     "An energy-infrastructure truce or major prisoner exchange holds, opening the way to leader-level talks."
+     "The agreed prisoner exchange goes ahead and an energy truce follows, opening the way to leader-level talks."
     ]
    ],
    "e": {
@@ -3383,9 +3491,9 @@
    "s": "Stable, with energy prices and hybrid threats as the main pressures.",
    "i": [
     [
-     "Energy price exposure",
+     "Rates and energy prices",
      3,
-     "Oil above $100 pushes up inflation and household bills."
+     "The Bank of England raised its rate to 4% in November as the Gulf war pushes up energy costs."
     ],
     [
      "Russian hybrid activity",
@@ -3407,6 +3515,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Europe Intelligence Brief (6 Nov)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-friday-november-6-2026/"
+    ],
     [
      "Rio Times: Europe Intelligence Brief (21 Nov)",
      "https://www.riotimesonline.com/europe-intelligence-brief-saturday-november-21-2026/"
@@ -3629,9 +3741,9 @@
    "s": "The Houthis hold almost all of Yemen’s Bab el-Mandeb shore and are fighting on two approaches to Aden.",
    "i": [
     [
-     "Strikes on Saudi oil",
+     "Strikes on Saudi Arabia",
      5,
-     "The Houthis killed a worker and shut Saudi Arabia’s Jazan refinery on 26 November and claimed attacks on Ras Tanura and Riyadh."
+     "The Houthis claimed five attacks on Saudi targets including Riyadh airport on 28 November, after a strike that shut the Jazan refinery; hunger is deepening in the north even where food is on sale."
     ],
     [
      "Red Sea shipping",
@@ -3654,6 +3766,14 @@
    ],
    "src": [
     [
+     "Al Jazeera: Iran war live, 28 November",
+     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
+    ],
+    [
+     "Al Jazeera: Middle East news (27 Nov)",
+     "https://www.aljazeera.com/middle-east/"
+    ],
+    [
      "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
      "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
     ],
@@ -3664,14 +3784,6 @@
     [
      "ABC News: Kuwait says Iranian drone attack injured 4 people (26 Nov)",
      "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
-    ],
-    [
-     "AND Magazine: Morning Brief, 25 November",
-     "https://andmagazine.substack.com/p/morning-brief-25-november-2026"
-    ],
-    [
-     "Al Jazeera: Iran war live, 25 November",
-     "https://www.aljazeera.com/news/liveblog/2026/11/25/iran-war-live-houthis-threaten-saudi-ports-over-coalitions-hodeidah-order"
     ]
    ],
    "e": {
@@ -3760,9 +3872,9 @@
      "High fuel prices strain reserves and power supply."
     ],
     [
-     "Garment sector unrest",
+     "Garment wages",
      3,
-     "Garment workers are protesting, and high fuel prices strain reserves and power supply."
+     "The minimum wage for garment workers rises from 12,500 to 17,000 taka from December, after unrest in the sector."
     ]
    ],
    "r": "South Asia",
@@ -3774,6 +3886,10 @@
     ]
    ],
    "src": [
+    [
+     "AJA Newsbites (26 Nov)",
+     "https://theasian.asia/archives/205668"
+    ],
     [
      "South China Morning Post: This Week in Asia (12 Nov)",
      "https://www.scmp.com/week-asia"
@@ -3816,9 +3932,9 @@
      "Tariffs and political disputes with Washington hit exporters."
     ],
     [
-     "Farm debt and banks",
+     "New finance minister",
      2,
-     "Banco do Brasil’s profit fell 66.5% as some farm borrowers defaulted, a sign of strain in agriculture."
+     "President Lula named a banker as finance minister on 27 November while pledging no spending cuts for the poor; risky household debt keeps rising."
     ]
    ],
    "r": "Americas",
@@ -3830,6 +3946,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Latin American Pulse (28 Nov)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/"
+    ],
     [
      "Rio Times: Latin American Pulse (12 Nov)",
      "https://www.riotimesonline.com/latin-american-pulse-for-thursday-november-12-2026/"
@@ -3859,9 +3979,9 @@
    "s": "Deep reform with currency and social risks.",
    "i": [
     [
-     "Currency and reserves",
+     "Currency pressure",
      3,
-     "Low reserves keep the peso exposed."
+     "The peso has slipped to about 1,605 per dollar, while monthly inflation stalled at 2.2%."
     ],
     [
      "Iran tensions",
@@ -3883,6 +4003,14 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Latin American Pulse (28 Nov)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/"
+    ],
+    [
+     "Rio Times: Latin American Pulse (13 Nov)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-friday-november-13-2026/"
+    ],
     [
      "Rio Times: Latin American Pulse (12 Nov)",
      "https://www.riotimesonline.com/latin-american-pulse-for-thursday-november-12-2026/"
@@ -3975,7 +4103,7 @@
     [
      "Citizens killed in the Gulf war",
      3,
-     "Two Italian Rheinmetall technicians were killed by a drone strike on an air-defence site in Kuwait on 26 November, drawing Italy directly into the war’s costs."
+     "Rome says the drone that killed two Italian Rheinmetall technicians in Kuwait was made in Iran, raising the diplomatic cost of attacks on Gulf air defences for a NATO ally."
     ],
     [
      "Public debt",
@@ -4015,6 +4143,14 @@
    },
    "src": [
     [
+     "Al Jazeera: Iran war live, 28 November",
+     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
+    ],
+    [
+     "AND Magazine: Morning Brief, 28 November",
+     "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
+    ],
+    [
      "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
      "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
     ],
@@ -4025,10 +4161,6 @@
     [
      "Financial Times: General strike hits Italy as anger at Meloni grows (20 Nov)",
      "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUC1qbTM5dXZmYjVTU3VYSE1Bb21lNGNVTjZUNk5CWTlDbElfdWlPd2U3X3U4UUQ0NFhOb21rT25HV2xHOHNBbnU1clJ2R3p1VW1zeVdQdVZfdGtwU2xTYTcyZ3d5UU8tMFk2R0tEUGtrMWFNUkdHeF8xYkF3QlBCUGhfSEM?oc=5"
-    ],
-    [
-     "Reuters: Italian workers and students protest over wages and public services (20 Nov)",
-     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmk0cW5ick4ySXNTUG00Mk1HTEtuckdLR3pqMDJKY0RJYlpUaFJpakJFUFFldWdfZkg2LWdzMHljeGlVMFFzdjJvajlaT0VRY3F5VzVqYTVpaHJZcXpKcTQ2cGo0dExPNkhXbGZlY2w2Ry1yamRiLXk5VWxWSENuYS01djR4U2RlRWpTUzdrdDVoUEJDZFEtODlHNGNmU1Bnb3JQY3VMVTFudw?oc=5"
     ]
    ]
   },
@@ -4162,9 +4294,9 @@
      "Euroclear in Brussels holds most frozen Russian central bank assets, putting Belgium at the centre of EU decisions on them."
     ],
     [
-     "Sanctions enforcement",
-     2,
-     "Belgium is investigating suspected breaches of Myanmar sanctions, adding to its role in enforcing EU measures alongside its custody of frozen Russian assets."
+     "Government crisis",
+     3,
+     "Prime Minister Bart De Wever offered his resignation over a large budget gap, leaving the King weighing whether to accept it."
     ]
    ],
    "r": "Europe",
@@ -4193,6 +4325,10 @@
     "p": []
    },
    "src": [
+    [
+     "Rio Times: Europe Intelligence Brief (6 Nov)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-friday-november-6-2026/"
+    ],
     [
      "Legal 500: Investigation Into Suspected Breaches Of Myanmar Sanctions (19 Nov)",
      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa2paRUczZmJNaUozUWZwQnlOTWNIdWFkWGdBei11dnAxQlVxbDFRM3RuZ290bFM5ZTJyOEN6Tjc0TnBzTUF4a3NwYjV0cXdqTFBLRUl2Z3M3RW5YVE52bTRLWHp0M3hfaE5zVXJORlJVMUZveFFsZGFrUkt0ZFQ3MTNwZEltWlRDNGVlNGtxSGtRdjMzdTBrTG8tdmlyR002THQzaGwtT3QyTjNKb0pDSWdfaGVuSWhRb2Z0Q282NXh4N2E3dXU0WA?oc=5"
@@ -4555,9 +4691,9 @@
    "s": "Stable, with a populist-led government recalibrating foreign policy.",
    "i": [
     [
-     "Shift on defence and Ukraine",
+     "Climate policy pushback",
      2,
-     "A far-right coalition partner says Czech soldiers will not take part in joint European army training, signalling a cooler line on European defence and Ukraine."
+     "Czechia joined Poland, Hungary and Slovakia in demanding that the EU delay its new carbon market for buildings and fuels to 2030."
     ],
     [
      "Energy costs",
@@ -4579,6 +4715,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Europe Intelligence Brief (25 Nov)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-wednesday-november-25-2026/"
+    ],
     [
      "European Interest: Europe news, 11 November",
      "https://www.europeaninterest.eu/drones-enter-baltic-countries-during-night-of-airstrikes/"
@@ -5271,9 +5411,9 @@
    "s": "Political instability and a tense border with Cambodia.",
    "i": [
     [
-     "Cambodia border tensions",
+     "Cambodia border",
      3,
-     "Deadly clashes in 2025 left the border fragile despite a ceasefire."
+     "Thailand and Cambodia agreed maritime site visits, but Phnom Penh protested a Thai border road; Thailand will ban exports of chemicals used in Myanmar’s rare-earth mining."
     ],
     [
      "Political instability",
@@ -5281,9 +5421,9 @@
      "Frequent changes of prime minister and court interventions unsettle policy."
     ],
     [
-     "Trade and energy security",
-     2,
-     "Thailand and the US reached the substance of a reciprocal trade agreement in Manila on 17 November, with Trump saying Thailand would remove tariffs on US goods; the formal text is still to be signed."
+     "Tariffs and energy",
+     3,
+     "The government defended a proposed 18% US tariff on Thai goods, and a fire at the Bangchak refinery in Bangkok forced evacuations on 26 November."
     ]
    ],
    "r": "East Asia & Pacific",
@@ -5295,6 +5435,14 @@
     ]
    ],
    "src": [
+    [
+     "The Star: ASEAN news headlines (28 Nov)",
+     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/asean-news-headlines-at-10pm-on-saturday-nov-28-2026"
+    ],
+    [
+     "Bernama: Top news headlines in Southeast Asia (27 Nov)",
+     "https://web26.bernama.com/en/news.php?id=2640141"
+    ],
     [
      "MLQ: Quad cites “grave concerns” over export curbs; US–Thailand trade statement (17 Nov)",
      "https://mlq.ai/news/trump-lands-in-manila-meets-quad-leaders-and-signs-a-thailand-trade-statement-as-he-warns-iran/"
@@ -5501,9 +5649,9 @@
      "Mining rules and royalties matter greatly to investors."
     ],
     [
-     "Fuel price strikes",
+     "Jobs and fuel",
      3,
-     "Truckers began an indefinite strike over fuel prices on 11 November, and northern regions have joined."
+     "The government cut diesel prices to end a truckers’ strike, but unemployment figures show a slump in jobs."
     ]
    ],
    "r": "Americas",
@@ -5515,6 +5663,14 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Latin American Pulse (28 Nov)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/"
+    ],
+    [
+     "Rio Times: Latin American Pulse (13 Nov)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-friday-november-13-2026/"
+    ],
     [
      "Rio Times: Latin American Pulse (12 Nov)",
      "https://www.riotimesonline.com/latin-american-pulse-for-thursday-november-12-2026/"
@@ -5823,9 +5979,9 @@
      "Islamic State-linked fighters still attack villages and roads in the north."
     ],
     [
-     "Post-election tensions",
-     4,
-     "The trial of opposition leader Venâncio Mondlane is testing judicial independence, while the government has pledged over three billion meticais to repair damage from post-election unrest."
+     "Opposition on trial",
+     3,
+     "The trial of opposition figure Venâncio Mondlane is under way, keeping post-election tensions high."
     ],
     [
      "Post-election tensions",
@@ -5859,6 +6015,10 @@
    },
    "src": [
     [
+     "Rio Times: Africa Intelligence Brief (19 Nov)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-thursday-november-19-2026/"
+    ],
+    [
      "Mail & Guardian: Mozambique's Mondlane trial puts judicial independence and rule of law under scrutiny (20 Nov)",
      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTTFjNnV0b2FCYnZFWlNhRXVqWTFfRGJ1NDdET2NhOEtIMkF6MmFJMjBCcm1MY2p5eC1hS1pGZWZfMER0SmU0OEh3TWRnUUVwOW0yc3piRVJ6SkVkRUU4Q2xKR3FnVjExQW51TU9SbVNDZ3YtQkQ2dENLTDl5bUUzTjRsVjllWGFMN1Z2YXM4OU5qNy1odmM0NlNLRWw5bVhQeVBnN09tTFVhZExGeXl2S29zcUhfdVdOMS1jdHYzVEY0NGJkUDhzMA?oc=5"
     ],
@@ -5874,9 +6034,9 @@
    "s": "Political repression after a violent election.",
    "i": [
     [
-     "Post-election crackdown",
-     3,
-     "Security forces killed protesters after the disputed October 2025 election."
+     "Opposition leader jailed",
+     4,
+     "Tundu Lissu was sentenced to four years in prison on 13 November, sharpening concerns about repression after the disputed 2025 election."
     ],
     [
      "Political repression",
@@ -5914,6 +6074,10 @@
     "p": []
    },
    "src": [
+    [
+     "Rio Times: Africa Intelligence Brief (13 Nov)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-friday-november-13-2026/"
+    ],
     [
      "Bloomberg: Tanzania’s Hassan Pledges New Constitution as Early as 2028 (20 Nov)",
      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzBHTTlPeUQxNnFBSFAyVXpVSnBmX2NWZWZWYS0yMU5wSUNCYmVyVFRSV0xMM3lwNmx2TFctcUxDWmJtZFNEVFctQ09rSmJiV0pIV1dwLURWYkxxeWlkOS1ZR0NQQldOdVNRakpSV1RlaHlpVWNRQXZxMWNUbzI3TmpCQVlTSjJTUG5zdk1Zc0ZEX19Qdk4wNVZtdEQ2VFJnVWdpSHVaWmo1djVERGdn?oc=5"
@@ -6120,14 +6284,14 @@
    "b": "Border closures and displacement disrupt cross-border trade and labour flows.",
    "i": [
     [
-     "Thai border dispute",
-     4,
-     "ASEAN observers reported Thai troops moving a post forward and digging trenches in early November; Cambodia protested Thai road building on 13 November."
+     "Thailand border dispute",
+     3,
+     "Cambodia protested a Thai road expansion in Oddar Meanchey, even as the two sides made progress in maritime boundary talks."
     ],
     [
-     "Displacement",
+     "Military ties with China",
      3,
-     "Nearly 8,000 residents of one border checkpoint area still cannot return home, according to Cambodia’s defence ministry."
+     "Cambodia and China began their 15-day Golden Dragon 2026 exercise, while scam-centre crackdowns continue to repatriate foreign workers."
     ],
     [
      "Diplomacy",
@@ -6137,16 +6301,24 @@
    ],
    "src": [
     [
+     "Indo-Pacific Insight Weekly (to 28 Nov)",
+     "https://indopacificinsights.substack.com/p/indo-pacific-insight-weekly-headlines-25d"
+    ],
+    [
+     "The Star: ASEAN news headlines (28 Nov)",
+     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/asean-news-headlines-at-10pm-on-saturday-nov-28-2026"
+    ],
+    [
+     "AJA Newsbites (26 Nov)",
+     "https://theasian.asia/archives/205668"
+    ],
+    [
      "Asia News Network: ASEAN observers report forward movement of Thai post (6 Nov)",
      "https://asianews.network/asean-observers-report-forward-movement-of-thai-military-post-inspect-bombed-bridge/"
     ],
     [
      "Cambodianess: Cambodia protests Thai road construction (13 Nov)",
      "https://cambodianess.com/article/cambodia-protests-against-road-construction-by-the-thai-military-in-oddar-meanchey"
-    ],
-    [
-     "Phnom Penh Post: Manet shares Trump’s pledge (19 Nov)",
-     "https://phnompenhpost.com/national/manet-shares-trumps-pledge-for-continued-us-support-for-cambodia-thailand-border-peace/"
     ]
    ],
    "h": [
@@ -6210,15 +6382,6 @@
  "events": [
   {
    "start": "2026-11-27",
-   "when": "27 Nov",
-   "title": "Germany’s 2027 budget vote",
-   "text": "The Bundestag votes on €560.9 billion of spending, with heavy borrowing for defence.",
-   "c": [
-    "276"
-   ]
-  },
-  {
-   "start": "2026-11-27",
    "when": "Late Nov – early Dec",
    "title": "Russia–Ukraine prisoner exchange (expected)",
    "text": "The large exchange agreed in Abu Dhabi on 11 November has not yet taken place.",
@@ -6231,7 +6394,7 @@
    "start": "2026-11-28",
    "when": "28 Nov",
    "title": "Taiwan votes",
-   "text": "Taiwan goes to the polls on 28 November amid sustained pressure from Beijing.",
+   "text": "Local elections for 11,051 posts, a midterm test for President Lai; results awaited.",
    "c": [
     "158"
    ]
@@ -6243,6 +6406,15 @@
    "text": "Spaniards vote early amid housing strikes and inflation near 5%.",
    "c": [
     "724"
+   ]
+  },
+  {
+   "start": "2026-11-29",
+   "when": "29 Nov",
+   "title": "Ecuador votes",
+   "text": "Ecuadorians vote under an extended state of emergency.",
+   "c": [
+    "218"
    ]
   },
   {
@@ -6338,6 +6510,31 @@
   }
  ],
  "log": [
+  {
+   "date": "28 Nov 2026",
+   "items": [
+    [
+     null,
+     "Full review: 38 countries updated, plus scenarios for Iran, Ukraine and Taiwan, three chokepoints and events."
+    ],
+    [
+     "364",
+     "Hormuz effectively closed; Italy says the Kuwait drone was Iranian-made; US disables a blockade runner."
+    ],
+    [
+     "158",
+     "Taiwan holds local elections."
+    ],
+    [
+     "834",
+     "Tanzania jails opposition leader Tundu Lissu."
+    ],
+    [
+     "076",
+     "Brazil names a banker as finance minister."
+    ]
+   ]
+  },
   {
    "date": "27 Nov 2026",
    "items": [
@@ -6748,12 +6945,12 @@
    "lat": 26.57,
    "lon": 56.25,
    "l": 5,
-   "s": "Iran’s army has ordered the strait closed ‘further day by day’; only US-assisted convoys are getting through.",
+   "s": "Effectively closed: IMF PortWatch logged one transit on 22 November, and Iran claims control from the strait to the northern Indian Ocean.",
    "i": [
     [
-     "Traffic far below normal",
+     "Near-total closure",
      5,
-     "Weekly transits fell from 217 to 147 between 1 and 23 November, according to one tracking aggregator, with Iran running the strait as a checkpoint."
+     "IMF PortWatch recorded one vessel on 22 November against about 85 a day before the war; 38 ships were holding position in the Gulf watch box on 28 November."
     ],
     [
      "Mines and air incidents",
@@ -6778,20 +6975,20 @@
    ],
    "src": [
     [
+     "Straits Daily Brief (28 Nov)",
+     "https://straits.live/briefs/2026-11-28"
+    ],
+    [
+     "Al Jazeera: Iran war live, 28 November",
+     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
+    ],
+    [
      "No1’s Daily Digest: 27 November",
      "https://no1sdailydigest.substack.com/p/daily-digest-2026-11-27"
     ],
     [
      "Khaleej Times: Live updates, 27 November",
      "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-27-2026"
-    ],
-    [
-     "ABC News: Kuwait says Iranian drone attack injured 4 people (26 Nov)",
-     "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
-    ],
-    [
-     "Iran International: Israeli military says it is ready to strike Iran without US support (26 Nov)",
-     "https://www.iranintl.com/en/liveblog/202611214578"
     ]
    ]
   },
@@ -6809,9 +7006,9 @@
      "Government-aligned forces withdrew on 15 November; Houthi forces have since moved east along the Gulf of Aden coast."
     ],
     [
-     "Yemen escalation",
+     "Houthi–Saudi war",
      5,
-     "Coalition strikes on Hodeidah and Houthi threats against Saudi ports keep the southern Red Sea on edge."
+     "The Houthis claimed attacks on Riyadh airport and shut the Jazan refinery on the Red Sea coast, as the coalition strikes Hodeidah."
     ],
     [
      "Depressed traffic",
@@ -6828,6 +7025,10 @@
     "232"
    ],
    "src": [
+    [
+     "Al Jazeera: Iran war live, 28 November",
+     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
+    ],
     [
      "Red Sea Futures: The Houthis menace Aden (19 Nov)",
      "https://redseafutures.substack.com/p/red-sea-brief-23-the-houthis-menace"
@@ -6941,9 +7142,9 @@
      "Chinese ships and aircraft operate around Taiwan daily; Taiwan’s coast guard drove four Chinese ships from Kinmen waters on 10 November."
     ],
     [
-     "Blockade risk",
+     "Election watch",
      3,
-     "A quarantine or blockade would disrupt shipping and semiconductor exports worldwide."
+     "Taiwan’s 28 November local elections are a midterm test for President Lai, closely watched in Beijing."
     ],
     [
      "Insurance and rerouting",
