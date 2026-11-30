@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T03:51+00:00",
+ "updated": "2026-11-30T04:44+00:00",
  "tool": "SpiderFoot 4.0",
  "modules": [
   "sfp_dnsresolve",
@@ -16,14 +16,20 @@
    "companies": [
     "Xinjiang Daqo New Energy Co., Ltd."
    ],
-   "scanned": "2026-11-23",
+   "scanned": "2026-11-30",
    "status": "ok",
-   "subdomain_count": 1,
+   "subdomain_count": 2,
    "subdomains": [
     {
      "v": "dqsolar.com",
      "by": [
       "SpiderFoot UI"
+     ]
+    },
+    {
+     "v": "www.dqsolar.com",
+     "by": [
+      "sfp_dnsresolve"
      ]
     }
    ],
@@ -47,20 +53,33 @@
    "companies": [
     "Xinjiang Goens Energy Technology Co., Ltd."
    ],
-   "scanned": "2026-11-23",
+   "scanned": "2026-11-30",
    "status": "ok",
-   "subdomain_count": 2,
+   "subdomain_count": 4,
    "subdomains": [
+    {
+     "v": "ar2022.gcltech.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
     {
      "v": "gcltech.com",
      "by": [
-      "SpiderFoot UI"
+      "SpiderFoot UI",
+      "sfp_dnsresolve"
      ]
     },
     {
      "v": "mail.gcltech.com",
      "by": [
       "sfp_dnsraw",
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "www.gcltech.com",
+     "by": [
       "sfp_dnsresolve"
      ]
     }
@@ -72,20 +91,19 @@
      "by": [
       "sfp_whois"
      ]
+    },
+    {
+     "v": "Hong Kong Domain Name Registration Company Limited",
+     "by": [
+      "sfp_whois"
+     ]
     }
    ],
    "networks": [],
    "nameservers": [],
    "mail": [],
    "analytics": [],
-   "server_countries": [
-    {
-     "v": "Hong Kong",
-     "by": [
-      "sfp_ipapico"
-     ]
-    }
-   ],
+   "server_countries": [],
    "domain_created": "2018-09-16"
   },
   "bgi.com": {
@@ -93,14 +111,123 @@
     "BGI Genomics Co., Ltd.",
     "Shenzhen BGI Technology Co., Ltd."
    ],
-   "scanned": "2026-11-23",
+   "scanned": "2026-11-30",
    "status": "ok",
-   "subdomain_count": 1,
+   "subdomain_count": 19,
    "subdomains": [
+    {
+     "v": "arrhythmia.cvsgenetics.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "autodiscover.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "autopvs1.genetics.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
     {
      "v": "bgi.com",
      "by": [
-      "SpiderFoot UI"
+      "SpiderFoot UI",
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "cardiomyopathy.cvsgenetics.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "cdn.it.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "chat.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "csfy.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "genetics.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "hearing.genetics.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "info.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "mail.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "monogenichtn.cvsgenetics.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "orca.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "peta.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "precise.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "search.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "services.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "www.bgi.com",
+     "by": [
+      "sfp_dnsresolve"
      ]
     }
    ],
@@ -124,21 +251,14 @@
      ]
     }
    ],
-   "server_countries": [
-    {
-     "v": "Hong Kong",
-     "by": [
-      "sfp_ipapico"
-     ]
-    }
-   ],
+   "server_countries": [],
    "domain_created": "1998-05-11"
   },
   "mgi-tech.com": {
    "companies": [
     "MGI Tech Co., Ltd."
    ],
-   "scanned": "2026-11-23",
+   "scanned": "2026-11-30",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -162,21 +282,14 @@
    "nameservers": [],
    "mail": [],
    "analytics": [],
-   "server_countries": [
-    {
-     "v": "China",
-     "by": [
-      "sfp_ipapico"
-     ]
-    }
-   ],
+   "server_countries": [],
    "domain_created": "2020-02-27"
   },
   "pantum.com": {
    "companies": [
     "Zhuhai Pantum Electronics Co., Ltd."
    ],
-   "scanned": "2026-11-23",
+   "scanned": "2026-11-30",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -219,21 +332,14 @@
      ]
     }
    ],
-   "server_countries": [
-    {
-     "v": "United States",
-     "by": [
-      "sfp_ipapico"
-     ]
-    }
-   ],
+   "server_countries": [],
    "domain_created": "2003-10-28"
   },
   "jasolar.com": {
    "companies": [
     "Donghai JA Solar Technology Co., Ltd."
    ],
-   "scanned": "2026-11-23",
+   "scanned": "2026-11-30",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -264,21 +370,14 @@
      ]
     }
    ],
-   "server_countries": [
-    {
-     "v": "China",
-     "by": [
-      "sfp_ipapico"
-     ]
-    }
-   ],
+   "server_countries": [],
    "domain_created": "2006-04-01"
   },
   "esquel.com": {
    "companies": [
     "Esquel Group"
    ],
-   "scanned": "2026-11-23",
+   "scanned": "2026-11-30",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -302,21 +401,14 @@
    "nameservers": [],
    "mail": [],
    "analytics": [],
-   "server_countries": [
-    {
-     "v": "Hong Kong",
-     "by": [
-      "sfp_ipapico"
-     ]
-    }
-   ],
+   "server_countries": [],
    "domain_created": "1997-04-28"
   },
   "septwolves.com": {
    "companies": [
     "Fujian Septwolves Industry Co., Ltd."
    ],
-   "scanned": "2026-11-23",
+   "scanned": "2026-11-30",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -340,21 +432,14 @@
    "nameservers": [],
    "mail": [],
    "analytics": [],
-   "server_countries": [
-    {
-     "v": "China",
-     "by": [
-      "sfp_ipapico"
-     ]
-    }
-   ],
+   "server_countries": [],
    "domain_created": "1997-02-14"
   },
   "tbea.com": {
    "companies": [
     "TBEA Co., Ltd."
    ],
-   "scanned": "2026-11-23",
+   "scanned": "2026-11-30",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -385,7 +470,7 @@
    "companies": [
     "Zijin Mining Group Co., Ltd."
    ],
-   "scanned": "2026-11-23",
+   "scanned": "2026-11-30",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
