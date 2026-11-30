@@ -1,5 +1,5 @@
 {
- "assessed": "28 November 2026",
+ "assessed": "30 November 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -379,7 +379,7 @@
   "158": {
    "n": "Taiwan",
    "l": 4,
-   "s": "A midterm test for President Lai as Taiwan votes in local elections, with Beijing watching.",
+   "s": "President Lai’s DPP gained ground in the 28 November local elections; Beijing answered with warplanes and a call for ‘reunification’.",
    "i": [
     [
      "PLA coercion",
@@ -387,9 +387,9 @@
      "Chinese ships and aircraft continue to operate around the island; Taiwan’s coast guard drove four Chinese ships from Kinmen waters on 10 November."
     ],
     [
-     "Local elections",
+     "After the local elections",
      3,
-     "Voters chose 11,051 local officials on 28 November in a midterm test for President Lai’s DPP; results are awaited and Beijing is watching closely."
+     "The DPP flipped six local leadership seats, including Taichung and Hsinchu County, while the KMT held Taipei; a nuclear energy referendum passed, and China sent warplanes and renewed its call for ‘reunification’."
     ],
     [
      "Chip concentration",
@@ -409,7 +409,7 @@
     [
      "Base case",
      70,
-     "Coercion short of conflict continues after the 28 November local elections, with Beijing reading the results as a verdict on the DPP."
+     "Coercion short of conflict continues after DPP gains in the 28 November local elections, with Beijing stepping up pressure on Lai."
     ],
     [
      "Downside",
@@ -424,24 +424,24 @@
    ],
    "src": [
     [
+     "Focus Taiwan: DPP flips Taichung and 5 other seats; KMT holds Taipei (29 Nov)",
+     "https://focustaiwan.tw/politics/202611290003"
+    ],
+    [
+     "BusinessDay/Reuters: China vows ‘reunification’ after DPP election gains (29 Nov)",
+     "https://www.businessday.co.za/world/asia/2026-11-29-china-vows-reunification-after-taiwan-election-gains-for-dpp/"
+    ],
+    [
+     "Taipei Times: DPP gains as Lai expands party’s local presence (30 Nov)",
+     "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868629"
+    ],
+    [
      "Wikipedia: 2026 Taiwanese local elections",
      "https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections"
     ],
     [
      "The Star: ASEAN news headlines (28 Nov)",
      "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/asean-news-headlines-at-10pm-on-saturday-nov-28-2026"
-    ],
-    [
-     "Rio Times: Asia Intelligence Brief (23 Nov)",
-     "https://www.riotimesonline.com/asia-intelligence-brief-monday-november-23-2026/"
-    ],
-    [
-     "Rio Times: Asia Intelligence Brief (17 Nov)",
-     "https://www.riotimesonline.com/asia-intelligence-brief-tuesday-november-17-2026/"
-    ],
-    [
-     "Pacific Winds: Indo-Pacific security digest (12 Nov)",
-     "https://pcisguam.substack.com/p/pacific-winds-20261112"
     ]
    ],
    "e": {
@@ -668,9 +668,9 @@
      "Homicide rates are among the highest in Latin America."
     ],
     [
-     "Vote and emergency rule",
+     "Local elections and floods",
      3,
-     "Ecuador votes on 29 November under an extended state of emergency."
+     "Ecuador elected 23 provincial governors and 222 mayors on 29 November, a vote brought forward for El Niño floods; 34 polling sites were moved, two candidates were killed during the campaign, and results will be proclaimed by February."
     ],
     [
      "Power shortages",
@@ -687,6 +687,14 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Floods force Ecuador to move 34 voting sites (29 Nov)",
+     "https://www.riotimesonline.com/ecuador-moves-34-polling-sites-floods-el-nino-vote/"
+    ],
+    [
+     "Rio Times: Vote monitors meet Ecuador election body (27 Nov)",
+     "https://www.riotimesonline.com/oas-observers-meet-ecuador-electoral-council-local-elections/"
+    ],
     [
      "Rio Times: Latin American Pulse (20 Nov)",
      "https://www.riotimesonline.com/latin-american-pulse-for-friday-november-20-2026/"
@@ -957,7 +965,7 @@
     [
      "Rearmament on credit",
      2,
-     "The Bundestag budget committee approved €560.9 billion of 2027 spending with heavy new borrowing for defence; the final vote is on 27 November."
+     "The Bundestag passed the €556 billion 2027 budget on 27 November by 317 votes to 260, one vote above an absolute majority, with record defence spending and heavy borrowing."
     ]
    ],
    "r": "Europe",
@@ -969,6 +977,14 @@
     ]
    ],
    "src": [
+    [
+     "Merkur/dpa: Bundestag passes 2027 budget (27 Nov)",
+     "https://www.merkur.de/politik/bundestag-hat-haushalt-2027-beschlossen-zr-94611627.html"
+    ],
+    [
+     "FinanzNachrichten: Budget vote tally (27 Nov)",
+     "https://www.finanznachrichten.de/nachrichten-2026-11/70248293-bundestag-beschliesst-haushalt-des-grauens-591.htm"
+    ],
     [
      "Rio Times: Europe Intelligence Brief (25 Nov)",
      "https://www.riotimesonline.com/europe-intelligence-brief-wednesday-november-25-2026/"
@@ -1213,44 +1229,44 @@
   "364": {
    "n": "Iran",
    "l": 5,
-   "s": "At war with the US and Israel since 28 February. Hormuz is effectively closed and Iran claims naval control as far as the northern Indian Ocean.",
+   "s": "At war with the US and Israel since 28 February. A mine war in Hormuz is escalating as the rial breaks 3 million to the dollar.",
    "i": [
     [
-     "Strikes and blockade enforcement",
+     "Mine war and blockade",
      5,
-     "Italy says the drone that killed two of its technicians in Kuwait was Iranian-made, which Tehran denies; US aircraft disabled a Chinese-owned bulk carrier trying to run the blockade in the Gulf of Oman on 26 November."
+     "US Central Command struck an Iranian vessel trying to lay mines in Hormuz on 29–30 November, and Iran says plans to break the US blockade are drawn up and waiting for orders."
     ],
     [
-     "Hormuz effectively closed",
+     "Attacks on Hormuz shipping",
      5,
-     "IMF PortWatch recorded a single transit on 22 November against about 85 a day before the war; the army chief says the strait stays shut until Iran’s conditions are met."
+     "Iran says three more tankers hit mines on 29 November and blames ‘misleading assurances’ from the US; Lloyd’s List counts more than 50 attacks on shipping in October and November, the most since the war began."
     ],
     [
-     "Diplomacy and domestic strain",
+     "Diplomacy and economic collapse",
      4,
-     "Indirect contacts continue through Vice President Vance’s team and Qatar, but Tehran insists on its seven conditions; a truckers’ strike over fuel shortages is spreading and the rial keeps falling."
+     "Araghchi says Iran’s offer to reopen Hormuz within two days of its demands being met still stands, while hardliners call talks dead; the rial has broken 3 million to the dollar."
     ]
    ],
    "src": [
     [
+     "Al Jazeera: Iran’s two-day proposal to open Hormuz on the table, Araghchi says (30 Nov)",
+     "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+    ],
+    [
+     "Al Jazeera: Is Iran carrying out double-tap attacks on ships in Hormuz? (30 Nov)",
+     "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz"
+    ],
+    [
+     "Good Morning America/ABC: IRGC claims 2 tankers hit mines; US strikes mine-laying vessel (30 Nov)",
+     "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
+    ],
+    [
+     "No1’s Daily Digest: 30 November",
+     "https://no1sdailydigest.substack.com/p/daily-digest-2026-11-30"
+    ],
+    [
      "Al Jazeera: Iran war live, 28 November",
      "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
-    ],
-    [
-     "AND Magazine: Morning Brief, 28 November",
-     "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
-    ],
-    [
-     "Straits Daily Brief (28 Nov)",
-     "https://straits.live/briefs/2026-11-28"
-    ],
-    [
-     "Gulf News: Saudi Arabia and Houthis trade strikes; US blockade and Iran claims (28 Nov)",
-     "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810"
-    ],
-    [
-     "Khaleej Times: Live updates, 27 November",
-     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-27-2026"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1265,7 +1281,7 @@
     [
      "Base case",
      50,
-     "The dual blockade grinds on: Hormuz stays mostly shut, with tit-for-tat strikes on shipping and Gulf states while indirect talks through Vance’s team and Qatar stall."
+     "The dual blockade and mine war grind on: Hormuz stays mostly shut while Washington restrains Israel and indirect talks stall."
     ],
     [
      "Downside",
@@ -1377,7 +1393,7 @@
   "376": {
    "n": "Israel",
    "l": 4,
-   "s": "Engaged on several fronts, with opposition leader Gadi Eisenkot now trying to form a government.",
+   "s": "A coalition crisis at home as Washington urges Israel to hold off on new strikes against Iran.",
    "i": [
     [
      "Return to war with Iran",
@@ -1390,9 +1406,9 @@
      "The IDF is striking in Lebanon again while Iran is reported to have raised Hezbollah’s readiness."
     ],
     [
-     "Coalition talks",
-     3,
-     "Netanyahu is reportedly ready to offer Gadi Eisenkot the top spot in a rotation government, while security officials are divided over the timing of a new strike on Iran."
+     "Government crisis",
+     4,
+     "Netanyahu faces a political crisis and coalition talks; Trump says Israel should wait for a stable government before striking Iran, a view Gadi Eisenkot backs."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1404,6 +1420,10 @@
     ]
    ],
    "src": [
+    [
+     "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
+     "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+    ],
     [
      "Times of Israel: Live updates, 26 November",
      "https://www.timesofisrael.com/liveblog-november-26-2026/"
@@ -1419,10 +1439,6 @@
     [
      "Fox News: Iran war live updates (15 Nov)",
      "https://www.foxnews.com/live-news/iran-war-strikes-donald-trump-strait-hormuz-irgc-november-15"
-    ],
-    [
-     "Al Jazeera: Herzog tasks Eisenkot with forming a government (8 Nov)",
-     "https://www.aljazeera.com/news/2026/11/8/israels-president-tasks-eisenkot-to-form-new-coalition-government"
     ]
    ],
    "e": {
@@ -2744,9 +2760,9 @@
    "s": "A co-belligerent against Iran, absorbing drone and missile fire while oil prices run high.",
    "i": [
     [
-     "Attacks on oil and airports",
+     "Attacks on energy infrastructure",
      5,
-     "The Houthis claimed five more attacks on 28 November, including on Riyadh’s airport; the coalition says it shot down four missiles. The Jazan refinery was shut after a deadly strike."
+     "The Houthis claimed strikes on two Saudi gas facilities, and Saudi air defences intercepted three cruise missiles and a drone aimed at the western region on 30 November."
     ],
     [
      "New defence pact",
@@ -2769,6 +2785,14 @@
    ],
    "src": [
     [
+     "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
+     "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+    ],
+    [
+     "NPR via KCCU: Iran says its mines struck three more ships (30 Nov)",
+     "https://www.kccu.org/middle-east/2026-11-30/iran-says-its-mines-struck-three-more-ships-in-the-strait-of-hormuz"
+    ],
+    [
      "Al Jazeera: Iran war live, 28 November",
      "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
     ],
@@ -2779,14 +2803,6 @@
     [
      "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
      "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
-    ],
-    [
-     "No1’s Daily Digest: 27 November",
-     "https://no1sdailydigest.substack.com/p/daily-digest-2026-11-27"
-    ],
-    [
-     "AND Magazine: Morning Brief, 25 November",
-     "https://andmagazine.substack.com/p/morning-brief-25-november-2026"
     ]
    ],
    "e": {
@@ -3276,9 +3292,9 @@
      "A Turkish-owned grain ship was sunk by Russian drones on 5 October."
     ],
     [
-     "New alliances",
+     "Balancing Iran",
      3,
-     "President Erdoğan completed ratification of the Mecca defence pact with Saudi Arabia and Pakistan, and hosted Libya’s Khalifa Haftar for the first time on 26 November."
+     "Türkiye has suspended some flights by Iranian airlines, Iran’s aviation authority says, after ratifying the Mecca defence pact with Saudi Arabia and Pakistan."
     ],
     [
      "Inflation and capital flight",
@@ -3287,6 +3303,10 @@
     ]
    ],
    "src": [
+    [
+     "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
+     "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+    ],
     [
      "Times of Israel: Live updates, 27 November",
      "https://www.timesofisrael.com/liveblog-november-27-2026/"
@@ -3302,10 +3322,6 @@
     [
      "Near East Weekly Update (9 Nov)",
      "https://williamusher.substack.com/p/near-east-weekly-update-november-349"
-    ],
-    [
-     "United Nations: COP31 in Antalya, 9–20 November 2026",
-     "https://www.un.org/en/climatechange/cop31"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -3554,7 +3570,7 @@
     [
      "Iran war decisions",
      4,
-     "Envoy Jared Kushner says Trump is keeping ‘all options on the table’ while confirming contacts with Iranian officials under Vice President Vance."
+     "Trump told Axios that Israel should not launch new strikes on Iran until it has a stable government, as US forces strike Iranian mine-laying vessels in Hormuz."
     ],
     [
      "Divided government",
@@ -3577,6 +3593,14 @@
    ],
    "src": [
     [
+     "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
+     "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+    ],
+    [
+     "Good Morning America/ABC: IRGC claims 2 tankers hit mines; US strikes mine-laying vessel (30 Nov)",
+     "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
+    ],
+    [
      "The New Arab: Iran tightens grip over Hormuz as diplomacy inches forward (26 Nov)",
      "https://www.newarab.com/news/iran-tightens-grip-over-hormuz-diplomacy-inches-forward"
     ],
@@ -3587,14 +3611,6 @@
     [
      "Gulf News: Iran warns Hormuz ships, rules out US talks until 7 conditions met (24 Nov)",
      "https://gulfnews.com/world/mena/middle-east-conflict-us-investigates-iran-over-cyberattacks-on-50-ships-as-fresh-sanctions-target-irans-shadow-banking-network-1.500758688"
-    ],
-    [
-     "ABC News: Iran and Ukraine not in summit declaration (19 Nov)",
-     "https://abcnews.com/Politics/trump-china-trip-iran-ukraine-peace-declaration-takeaways/story?id=138292154"
-    ],
-    [
-     "CBS News: US strikes Qeshm Island; Iran targets Bahrain and Kuwait (19–20 Nov)",
-     "https://www.cbsnews.com/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz/"
     ]
    ],
    "e": {
@@ -3743,7 +3759,7 @@
     [
      "Strikes on Saudi Arabia",
      5,
-     "The Houthis claimed five attacks on Saudi targets including Riyadh airport on 28 November, after a strike that shut the Jazan refinery; hunger is deepening in the north even where food is on sale."
+     "The Houthis claimed attacks on two Saudi gas facilities, even as regional peace efforts for Yemen continue; security forces say they dismantled 38 Houthi-linked cells this year."
     ],
     [
      "Red Sea shipping",
@@ -3766,6 +3782,14 @@
    ],
    "src": [
     [
+     "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
+     "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+    ],
+    [
+     "NPR via KCCU: Iran says its mines struck three more ships (30 Nov)",
+     "https://www.kccu.org/middle-east/2026-11-30/iran-says-its-mines-struck-three-more-ships-in-the-strait-of-hormuz"
+    ],
+    [
      "Al Jazeera: Iran war live, 28 November",
      "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
     ],
@@ -3776,14 +3800,6 @@
     [
      "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
      "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
-    ],
-    [
-     "The New Arab: Iran tightens grip over Hormuz as diplomacy inches forward (26 Nov)",
-     "https://www.newarab.com/news/iran-tightens-grip-over-hormuz-diplomacy-inches-forward"
-    ],
-    [
-     "ABC News: Kuwait says Iranian drone attack injured 4 people (26 Nov)",
-     "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
     ]
    ],
    "e": {
@@ -4103,7 +4119,7 @@
     [
      "Citizens killed in the Gulf war",
      3,
-     "Rome says the drone that killed two Italian Rheinmetall technicians in Kuwait was made in Iran, raising the diplomatic cost of attacks on Gulf air defences for a NATO ally."
+     "Iran has questioned Italy over the Kuwait base attack that killed two Italian technicians, after Rome said the drone was Iranian-made."
     ],
     [
      "Public debt",
@@ -4143,6 +4159,10 @@
    },
    "src": [
     [
+     "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
+     "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+    ],
+    [
      "Al Jazeera: Iran war live, 28 November",
      "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
     ],
@@ -4157,22 +4177,18 @@
     [
      "No1’s Daily Digest: 27 November",
      "https://no1sdailydigest.substack.com/p/daily-digest-2026-11-27"
-    ],
-    [
-     "Financial Times: General strike hits Italy as anger at Meloni grows (20 Nov)",
-     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUC1qbTM5dXZmYjVTU3VYSE1Bb21lNGNVTjZUNk5CWTlDbElfdWlPd2U3X3U4UUQ0NFhOb21rT25HV2xHOHNBbnU1clJ2R3p1VW1zeVdQdVZfdGtwU2xTYTcyZ3d5UU8tMFk2R0tEUGtrMWFNUkdHeF8xYkF3QlBCUGhfSEM?oc=5"
     ]
    ]
   },
   "724": {
    "n": "Spain",
    "l": 2,
-   "s": "A strong economy run by a minority government that relies on smaller parties.",
+   "s": "The People’s Party won the most votes in the 29 November election; coalition arithmetic now decides who governs.",
    "i": [
     [
-     "Snap general election",
+     "Forming a government",
      3,
-     "Spain votes in a snap general election on 29 November, with housing strikes and inflation of nearly 5% shaping the campaign."
+     "Alberto Núñez Feijóo’s People’s Party came first in the 29 November election on turnout of about 70%; the official count begins on 2 December and a PP-led government may depend on Vox."
     ],
     [
      "Corruption investigations",
@@ -4194,6 +4210,14 @@
     ]
    ],
    "src": [
+    [
+     "Catalan News: World leaders react to Spanish general election results (30 Nov)",
+     "https://www.catalannews.com/politics/item/world-leaders-react-to-spanish-general-election-results"
+    ],
+    [
+     "Público: election results",
+     "https://www.publico.es/resultados-elecciones"
+    ],
     [
      "Rio Times: Europe Intelligence Brief (19 Nov)",
      "https://www.riotimesonline.com/europe-intelligence-brief-thursday-november-19-2026/"
@@ -6391,33 +6415,6 @@
    ]
   },
   {
-   "start": "2026-11-28",
-   "when": "28 Nov",
-   "title": "Taiwan votes",
-   "text": "Local elections for 11,051 posts, a midterm test for President Lai; results awaited.",
-   "c": [
-    "158"
-   ]
-  },
-  {
-   "start": "2026-11-29",
-   "when": "29 Nov",
-   "title": "Spain snap general election",
-   "text": "Spaniards vote early amid housing strikes and inflation near 5%.",
-   "c": [
-    "724"
-   ]
-  },
-  {
-   "start": "2026-11-29",
-   "when": "29 Nov",
-   "title": "Ecuador votes",
-   "text": "Ecuadorians vote under an extended state of emergency.",
-   "c": [
-    "218"
-   ]
-  },
-  {
    "start": "2026-12-01",
    "when": "1 Dec",
    "title": "Estonia closes road crossings with Russia",
@@ -6425,6 +6422,15 @@
    "c": [
     "233",
     "643"
+   ]
+  },
+  {
+   "start": "2026-12-02",
+   "when": "2 Dec",
+   "title": "Spain’s official count begins",
+   "text": "The provincial count confirms seats after the PP came first; coalition talks follow.",
+   "c": [
+    "724"
    ]
   },
   {
@@ -6510,6 +6516,35 @@
   }
  ],
  "log": [
+  {
+   "date": "30 Nov 2026",
+   "items": [
+    [
+     "724",
+     "The People’s Party wins Spain’s election; coalition talks ahead."
+    ],
+    [
+     "158",
+     "Taiwan’s DPP gains six local seats; the KMT holds Taipei."
+    ],
+    [
+     "276",
+     "Bundestag passes the 2027 budget, 317 to 260."
+    ],
+    [
+     "364",
+     "US strikes an Iranian mine-laying vessel; the rial breaks 3 million."
+    ],
+    [
+     "376",
+     "Trump urges Israel to hold off on Iran strikes until it has a stable government."
+    ],
+    [
+     null,
+     "Also updated: Ecuador, Saudi Arabia, Yemen, Türkiye, Italy, United States, Hormuz and Taiwan Strait chokepoints, scenarios and events."
+    ]
+   ]
+  },
   {
    "date": "28 Nov 2026",
    "items": [
@@ -6945,7 +6980,7 @@
    "lat": 26.57,
    "lon": 56.25,
    "l": 5,
-   "s": "Effectively closed: IMF PortWatch logged one transit on 22 November, and Iran claims control from the strait to the northern Indian Ocean.",
+   "s": "Effectively closed and now a mine war: US forces struck an Iranian mine-laying vessel, and Iran claims more tankers hit mines.",
    "i": [
     [
      "Near-total closure",
@@ -6953,14 +6988,14 @@
      "IMF PortWatch recorded one vessel on 22 November against about 85 a day before the war; 38 ships were holding position in the Gulf watch box on 28 November."
     ],
     [
-     "Mines and air incidents",
+     "Mine war",
      5,
-     "The IRGC claims two more tankers hit mines off Khasab and says it fired warning shots at a US F-16 near Hengam Island on 27 November."
+     "US forces struck an Iranian vessel laying mines on 29–30 November; Iran claims three more tankers hit mines. Lloyd’s List counts more than 50 attacks on shipping in October and November."
     ],
     [
-     "Escalating attacks",
-     5,
-     "Attacks rose in October and continued at that pace in November; the US struck Qeshm Island on 17–18 November and at least two seafarers are missing after this week’s strikes."
+     "Escorted route along Oman",
+     4,
+     "Most ships that do transit hug the Omani coast under US protection, despite Iranian warnings that they risk being hit."
     ]
    ],
    "c": [
@@ -6975,20 +7010,20 @@
    ],
    "src": [
     [
+     "Al Jazeera: Is Iran carrying out double-tap attacks on ships in Hormuz? (30 Nov)",
+     "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz"
+    ],
+    [
+     "Good Morning America/ABC: IRGC claims 2 tankers hit mines; US strikes mine-laying vessel (30 Nov)",
+     "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
+    ],
+    [
      "Straits Daily Brief (28 Nov)",
      "https://straits.live/briefs/2026-11-28"
     ],
     [
      "Al Jazeera: Iran war live, 28 November",
      "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
-    ],
-    [
-     "No1’s Daily Digest: 27 November",
-     "https://no1sdailydigest.substack.com/p/daily-digest-2026-11-27"
-    ],
-    [
-     "Khaleej Times: Live updates, 27 November",
-     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-27-2026"
     ]
    ]
   },
@@ -7142,9 +7177,9 @@
      "Chinese ships and aircraft operate around Taiwan daily; Taiwan’s coast guard drove four Chinese ships from Kinmen waters on 10 November."
     ],
     [
-     "Election watch",
+     "Post-election pressure",
      3,
-     "Taiwan’s 28 November local elections are a midterm test for President Lai, closely watched in Beijing."
+     "China sent warplanes around Taiwan’s 28 November local elections and renewed its call for ‘reunification’ after DPP gains."
     ],
     [
      "Insurance and rerouting",
@@ -7159,6 +7194,10 @@
     "608"
    ],
    "src": [
+    [
+     "BusinessDay/Reuters: China vows ‘reunification’ after DPP election gains (29 Nov)",
+     "https://www.businessday.co.za/world/asia/2026-11-29-china-vows-reunification-after-taiwan-election-gains-for-dpp/"
+    ],
     [
      "Pacific Winds: Indo-Pacific security digest (12 Nov)",
      "https://pcisguam.substack.com/p/pacific-winds-20261112"
