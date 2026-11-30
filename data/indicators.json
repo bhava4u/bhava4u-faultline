@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:10+00:00",
+ "updated": "2026-11-30T19:51+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
@@ -715,7 +715,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.eth.html"
    },
    "uk": {
-    "updated": "2026-11-23",
+    "updated": "2026-11-30",
     "url": "https://www.gov.uk/foreign-travel-advice/ethiopia"
    },
    "hazards": [],
@@ -1397,7 +1397,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.isr.html"
    },
    "uk": {
-    "updated": "2026-11-18",
+    "updated": "2026-11-30",
     "url": "https://www.gov.uk/foreign-travel-advice/israel"
    },
    "hazards": [],
@@ -1455,7 +1455,7 @@
    "us": {
     "level": 1,
     "label": "Exercise Normal Precautions",
-    "updated": "2025-05-14",
+    "updated": "2026-11-29",
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html"
    },
    "uk": {
@@ -2702,7 +2702,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.rus.html"
    },
    "uk": {
-    "updated": "2026-09-18",
+    "updated": "2026-11-30",
     "url": "https://www.gov.uk/foreign-travel-advice/russia"
    },
    "hazards": [],
