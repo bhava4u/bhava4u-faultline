@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T14:52+00:00",
+ "updated": "2026-12-01T20:53+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 22 event files read, signals for 106 countries"
+  "gdelt": "ok: 24 event files read, signals for 106 countries"
  },
  "method": {
   "weights": {
@@ -1075,7 +1075,7 @@
    "us": {
     "level": 4,
     "label": "Do Not Travel",
-    "updated": "2026-07-09",
+    "updated": "2026-11-30",
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hti.html"
    },
    "uk": {
@@ -6355,7 +6355,7 @@
    "us": {
     "level": 2,
     "label": "Exercise Increased Caution",
-    "updated": "2023-07-30",
+    "updated": "2026-11-30",
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.eri.html"
    },
    "uk": {
