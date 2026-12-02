@@ -1,5 +1,5 @@
 {
- "assessed": "30 November 2026",
+ "assessed": "2 December 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -549,7 +549,7 @@
     [
      "Ebola outbreak",
      4,
-     "The Ebola outbreak has passed 10,500 cases, straining health systems alongside the war in the east."
+     "The Ebola outbreak has killed about 5,500 people, straining health systems alongside the war in the east."
     ]
    ],
    "r": "Sub-Saharan Africa",
@@ -561,6 +561,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Africa Intelligence Brief (24 Nov)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-november-24-2026/"
+    ],
     [
      "Rio Times: Africa Intelligence Brief (6 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-friday-november-6-2026/"
@@ -576,10 +580,6 @@
     [
      "Al Jazeera: Kabila joins M23 rebels in a new coalition (13 Oct)",
      "https://www.aljazeera.com/news/2026/10/13/former-dr-congo-president-kabila-joins-m23-rebels-in-a-new-coalition"
-    ],
-    [
-     "The New Times: MONUSCO chief in Goma for talks with FRN (2 Nov)",
-     "https://www.newtimes.co.rw/article/40164/news/africa/monusco-chief-in-goma-for-talks-with-kabila-led-frn/amp"
     ]
    ],
    "e": {
@@ -1112,7 +1112,7 @@
     [
      "Gulf energy and diaspora exposure",
      4,
-     "India imports most of its oil, and millions of Indians, many from Kerala, work in Gulf states within range of strikes. An Indian seafarer was killed in an attack near Oman in early November."
+     "All 10 Indian seafarers aboard a tanker targeted by a drone near Hormuz are reported safe; flights to Saudi Arabia are only partly restored."
     ],
     [
      "Tensions with Pakistan",
@@ -1134,6 +1134,14 @@
     ]
    ],
    "src": [
+    [
+     "Straits Daily Brief (2 Dec)",
+     "https://straits.live/briefs/2026-12-02"
+    ],
+    [
+     "Gulf News: Iran warns over Hormuz; Saudi Arabia and Houthis trade strikes (1 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
+    ],
     [
      "Press Insider: Quad leaders warn against coercion, plan first joint maritime patrol (17 Nov)",
      "https://pressinsider.com/policy/quad-leaders-summit-2026-manila-coercion-maritime-surveillance/"
@@ -1229,25 +1237,37 @@
   "364": {
    "n": "Iran",
    "l": 5,
-   "s": "At war with the US and Israel since 28 February. A mine war in Hormuz is escalating as the rial breaks 3 million to the dollar.",
+   "s": "At war with the US and Israel since 28 February. Trump now says the US is not looking for any agreement with Iran, while Tehran says it is ready to break the blockade.",
    "i": [
     [
-     "Mine war and blockade",
+     "Blockade showdown",
      5,
-     "US Central Command struck an Iranian vessel trying to lay mines in Hormuz on 29–30 November, and Iran says plans to break the US blockade are drawn up and waiting for orders."
+     "Security council chief Mohsen Rezaei told CNN that Iran is prepared to break the US blockade, and US forces destroyed an IRGC sea drone trying to lay mines; Iran says a US drone hit a fishing boat."
     ],
     [
      "Attacks on Hormuz shipping",
      5,
-     "Iran says three more tankers hit mines on 29 November and blames ‘misleading assurances’ from the US; Lloyd’s List counts more than 50 attacks on shipping in October and November, the most since the war began."
+     "The IRGC claims three more tankers hit mines off northern Oman on 1–2 December, but a US official called the claims false; IMF PortWatch logged three transits on 29 November against about 85 a day before the war."
     ],
     [
-     "Diplomacy and economic collapse",
+     "No deal in sight",
      4,
-     "Araghchi says Iran’s offer to reopen Hormuz within two days of its demands being met still stands, while hardliners call talks dead; the rial has broken 3 million to the dollar."
+     "Trump said on 2 December that the US is ‘not looking’ for an agreement with Iran ‘in any way, shape, or form’; the rial remains above 3 million to the dollar."
     ]
    ],
    "src": [
+    [
+     "ABC News: Trump says US ‘not looking’ for agreement with Iran (2 Dec)",
+     "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    ],
+    [
+     "Straits Daily Brief (2 Dec)",
+     "https://straits.live/briefs/2026-12-02"
+    ],
+    [
+     "Geopolitics Unplugged: Iran says it is moving to break the US blockade (1 Dec)",
+     "https://geopoliticsunplugged.substack.com/p/iran-says-it-is-moving-to-break-the"
+    ],
     [
      "Al Jazeera: Iran’s two-day proposal to open Hormuz on the table, Araghchi says (30 Nov)",
      "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
@@ -1255,18 +1275,6 @@
     [
      "Al Jazeera: Is Iran carrying out double-tap attacks on ships in Hormuz? (30 Nov)",
      "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz"
-    ],
-    [
-     "Good Morning America/ABC: IRGC claims 2 tankers hit mines; US strikes mine-laying vessel (30 Nov)",
-     "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
-    ],
-    [
-     "No1’s Daily Digest: 30 November",
-     "https://no1sdailydigest.substack.com/p/daily-digest-2026-11-30"
-    ],
-    [
-     "Al Jazeera: Iran war live, 28 November",
-     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1328,9 +1336,9 @@
      "Trump backed Prime Minister’s efforts to bring all weapons under state control and end oil smuggling, as Baghdad presses armed groups."
     ],
     [
-     "Oil, borders and Iranian strikes",
+     "Oil talks with Erbil",
      4,
-     "Baghdad is tightening control over oil and borders with US backing, while Iran keeps striking Kurdish opposition groups in the Kurdistan Region."
+     "Baghdad met Kurdistan oil producers and a US envoy to discuss raising output, as it tightens control over oil and borders."
     ],
     [
      "Budget deadlock with Erbil",
@@ -1348,6 +1356,10 @@
    ],
    "src": [
     [
+     "Geopolitics Unplugged: Iran says it is moving to break the US blockade (1 Dec)",
+     "https://geopoliticsunplugged.substack.com/p/iran-says-it-is-moving-to-break-the"
+    ],
+    [
      "AND Magazine: Morning Brief, 28 November",
      "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
     ],
@@ -1362,10 +1374,6 @@
     [
      "AND Magazine: Morning Brief, 25 November",
      "https://andmagazine.substack.com/p/morning-brief-25-november-2026"
-    ],
-    [
-     "Iran International: Live updates (15 Nov)",
-     "https://www.iranintl.com/en/liveblog/202611143682"
     ]
    ],
    "e": {
@@ -2687,9 +2695,9 @@
      "Ukraine collapsed a road span of the Kerch Bridge on 17 November and hit its railway section on 19 November; experts expect the wreckage to disrupt shipping through the Kerch Strait for a long time."
     ],
     [
-     "Sanctions and the shadow fleet",
-     3,
-     "European navies are seizing shadow-fleet tankers, raising the cost of moving Russian oil."
+     "More sanctions",
+     4,
+     "The EU has proposed a 22nd sanctions package against Russia."
     ],
     [
      "Domestic fuel pressure",
@@ -2737,6 +2745,10 @@
    },
    "src": [
     [
+     "Rio Times: Europe Intelligence Brief (24 Nov)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-tuesday-november-24-2026/"
+    ],
+    [
      "Interfax-Ukraine: Kerch Bridge strike to disrupt Russian shipping (17 Nov)",
      "https://en.interfax.com.ua/news/general/1237852.html"
     ],
@@ -2762,7 +2774,7 @@
     [
      "Attacks on energy infrastructure",
      5,
-     "The Houthis claimed strikes on two Saudi gas facilities, and Saudi air defences intercepted three cruise missiles and a drone aimed at the western region on 30 November."
+     "Houthi cruise missiles were fired toward Riyadh on 1 December, after strikes on Saudi gas facilities; Air India Express resumed some Jeddah flights on 2 December, but Riyadh and Dammam services stay suspended until 31 December."
     ],
     [
      "New defence pact",
@@ -2785,6 +2797,14 @@
    ],
    "src": [
     [
+     "Geopolitics Unplugged: Iran says it is moving to break the US blockade (1 Dec)",
+     "https://geopoliticsunplugged.substack.com/p/iran-says-it-is-moving-to-break-the"
+    ],
+    [
+     "Gulf News: Iran warns over Hormuz; Saudi Arabia and Houthis trade strikes (1 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
+    ],
+    [
      "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
      "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
     ],
@@ -2795,14 +2815,6 @@
     [
      "Al Jazeera: Iran war live, 28 November",
      "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
-    ],
-    [
-     "Times of Israel: Live updates, 27 November",
-     "https://www.timesofisrael.com/liveblog-november-27-2026/"
-    ],
-    [
-     "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
     ]
    ],
    "e": {
@@ -3570,7 +3582,7 @@
     [
      "Iran war decisions",
      4,
-     "Trump told Axios that Israel should not launch new strikes on Iran until it has a stable government, as US forces strike Iranian mine-laying vessels in Hormuz."
+     "Trump said on 2 December that the US is not seeking any agreement with Iran, while US forces keep striking Iranian mine-laying vessels."
     ],
     [
      "Divided government",
@@ -3578,9 +3590,9 @@
      "Democrats won both the House and Senate on 3 November, as called by CBS News and NBC News, setting up clashes with the White House over war powers, budgets and trade."
     ],
     [
-     "Trade and tariff policy",
+     "Funding deadline",
      3,
-     "Tariffs and frequent policy shifts keep supply chains uncertain for partners."
+     "Federal funding runs out on 11 December, with Congress still divided over Iran war spending in the lame-duck session."
     ]
    ],
    "r": "Americas",
@@ -3593,6 +3605,14 @@
    ],
    "src": [
     [
+     "ABC News: Trump says US ‘not looking’ for agreement with Iran (2 Dec)",
+     "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    ],
+    [
+     "Rio Times: USA & Canada Intelligence Brief (17 Nov)",
+     "https://www.riotimesonline.com/usa-canada-intelligence-brief-tuesday-november-17-2026/"
+    ],
+    [
      "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
      "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
     ],
@@ -3603,14 +3623,6 @@
     [
      "The New Arab: Iran tightens grip over Hormuz as diplomacy inches forward (26 Nov)",
      "https://www.newarab.com/news/iran-tightens-grip-over-hormuz-diplomacy-inches-forward"
-    ],
-    [
-     "CNBC: Iran says three tankers hit mines despite US escort, as Treasury widens sanctions (24 Nov)",
-     "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html"
-    ],
-    [
-     "Gulf News: Iran warns Hormuz ships, rules out US talks until 7 conditions met (24 Nov)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-us-investigates-iran-over-cyberattacks-on-50-ships-as-fresh-sanctions-target-irans-shadow-banking-network-1.500758688"
     ]
    ],
    "e": {
@@ -3759,7 +3771,7 @@
     [
      "Strikes on Saudi Arabia",
      5,
-     "The Houthis claimed attacks on two Saudi gas facilities, even as regional peace efforts for Yemen continue; security forces say they dismantled 38 Houthi-linked cells this year."
+     "The Houthis fired cruise missiles toward Riyadh on 1 December as they continue to trade strikes with the Saudi-led coalition."
     ],
     [
      "Red Sea shipping",
@@ -3782,6 +3794,14 @@
    ],
    "src": [
     [
+     "Geopolitics Unplugged: Iran says it is moving to break the US blockade (1 Dec)",
+     "https://geopoliticsunplugged.substack.com/p/iran-says-it-is-moving-to-break-the"
+    ],
+    [
+     "Gulf News: Iran warns over Hormuz; Saudi Arabia and Houthis trade strikes (1 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
+    ],
+    [
      "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
      "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
     ],
@@ -3792,14 +3812,6 @@
     [
      "Al Jazeera: Iran war live, 28 November",
      "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
-    ],
-    [
-     "Al Jazeera: Middle East news (27 Nov)",
-     "https://www.aljazeera.com/middle-east/"
-    ],
-    [
-     "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
     ]
    ],
    "e": {
@@ -5098,9 +5110,9 @@
    "s": "A frontline NATO state closing its road border with Russia after a sabotage plot.",
    "i": [
     [
-     "Sabotage and border closure",
-     4,
-     "Estonia will close its three road crossings with Russia on 1 December after an arson attempt on drone maker Threod Systems that it blames on Russia’s GRU; Moscow says it will respond."
+     "Hybrid pressure from Russia",
+     3,
+     "Estonia closed its road crossings with Russia on 1 December in response to hybrid pressure, including alleged arson."
     ],
     [
      "Narva border",
@@ -5139,6 +5151,10 @@
     "p": []
    },
    "src": [
+    [
+     "Rio Times: Europe Intelligence Brief (24 Nov)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-tuesday-november-24-2026/"
+    ],
     [
      "Estonian Foreign Ministry: road border crossings to close (15 Nov)",
      "https://vm.ee/en/news/foreign-minister-tsahkna-estonia-close-road-border-crossings-russia"
@@ -6406,21 +6422,11 @@
  "events": [
   {
    "start": "2026-11-27",
-   "when": "Late Nov – early Dec",
+   "when": "Early Dec (expected)",
    "title": "Russia–Ukraine prisoner exchange (expected)",
    "text": "The large exchange agreed in Abu Dhabi on 11 November has not yet taken place.",
    "c": [
     "804",
-    "643"
-   ]
-  },
-  {
-   "start": "2026-12-01",
-   "when": "1 Dec",
-   "title": "Estonia closes road crossings with Russia",
-   "text": "Narva, Koidula and Luhamaa road crossings close after a GRU-linked sabotage plot.",
-   "c": [
-    "233",
     "643"
    ]
   },
@@ -6465,6 +6471,15 @@
    "title": "Guinea-Bissau general election",
    "text": "Meant to restore civilian rule after the 2025 coup.",
    "c": []
+  },
+  {
+   "start": "2026-12-11",
+   "when": "11 Dec",
+   "title": "US federal funding deadline",
+   "text": "Government funding runs out unless Congress acts, with Iran war spending still in dispute.",
+   "c": [
+    "840"
+   ]
   },
   {
    "start": "2026-12-14",
@@ -6516,6 +6531,31 @@
   }
  ],
  "log": [
+  {
+   "date": "2 Dec 2026",
+   "items": [
+    [
+     "364",
+     "Trump says the US is not looking for any agreement with Iran; Tehran says it is ready to break the blockade."
+    ],
+    [
+     "682",
+     "Houthi cruise missiles fired toward Riyadh."
+    ],
+    [
+     "233",
+     "Estonia closes its road crossings with Russia."
+    ],
+    [
+     "643",
+     "The EU proposes a 22nd sanctions package."
+    ],
+    [
+     null,
+     "Also updated: United States, Yemen, India, Iraq, DR Congo, the Hormuz chokepoint and events."
+    ]
+   ]
+  },
   {
    "date": "30 Nov 2026",
    "items": [
@@ -6985,12 +7025,12 @@
     [
      "Near-total closure",
      5,
-     "IMF PortWatch recorded one vessel on 22 November against about 85 a day before the war; 38 ships were holding position in the Gulf watch box on 28 November."
+     "IMF PortWatch recorded three transits on 29 November against about 85 a day before the war; about 69 ships were holding position in the Gulf watch box on 1 December."
     ],
     [
-     "Mine war",
+     "Mine war and disputed claims",
      5,
-     "US forces struck an Iranian vessel laying mines on 29–30 November; Iran claims three more tankers hit mines. Lloyd’s List counts more than 50 attacks on shipping in October and November."
+     "The IRGC claims three more tankers hit mines off northern Oman, which a US official called false; US forces destroyed an Iranian sea drone laying mines, and Iran is reportedly also targeting tugboats."
     ],
     [
      "Escorted route along Oman",
@@ -7010,20 +7050,20 @@
    ],
    "src": [
     [
+     "Straits Daily Brief (2 Dec)",
+     "https://straits.live/briefs/2026-12-02"
+    ],
+    [
+     "ABC News: Trump says US ‘not looking’ for agreement with Iran (2 Dec)",
+     "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    ],
+    [
      "Al Jazeera: Is Iran carrying out double-tap attacks on ships in Hormuz? (30 Nov)",
      "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz"
     ],
     [
      "Good Morning America/ABC: IRGC claims 2 tankers hit mines; US strikes mine-laying vessel (30 Nov)",
      "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
-    ],
-    [
-     "Straits Daily Brief (28 Nov)",
-     "https://straits.live/briefs/2026-11-28"
-    ],
-    [
-     "Al Jazeera: Iran war live, 28 November",
-     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
     ]
    ]
   },
