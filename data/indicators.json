@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:02+00:00",
+ "updated": "2026-12-02T20:50+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
@@ -2327,7 +2327,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 1,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3197,7 +3197,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 17,
+    "new30": 18,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3245,7 +3245,7 @@
    "score": 51,
    "band": 3,
    "watch": [
-    "17 new US sanctions designations in 30 days"
+    "18 new US sanctions designations in 30 days"
    ]
   },
   "792": {
