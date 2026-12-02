@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T09:16+00:00",
+ "updated": "2026-12-02T15:02+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 25 event files read, signals for 106 countries"
+  "gdelt": "ok: 23 event files read, signals for 106 countries"
  },
  "method": {
   "weights": {
@@ -337,7 +337,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.chn.html"
    },
    "uk": {
-    "updated": "2026-08-27",
+    "updated": "2026-12-02",
     "url": "https://www.gov.uk/foreign-travel-advice/china"
    },
    "hazards": [],
@@ -4427,7 +4427,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fin.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "url": "https://www.gov.uk/foreign-travel-advice/finland"
    },
    "hazards": [],
@@ -4987,7 +4987,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ltu.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "url": "https://www.gov.uk/foreign-travel-advice/lithuania"
    },
    "hazards": [],
@@ -5049,7 +5049,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lva.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "url": "https://www.gov.uk/foreign-travel-advice/latvia"
    },
    "hazards": [],
@@ -5797,7 +5797,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bol.html"
    },
    "uk": {
-    "updated": "2026-09-22",
+    "updated": "2026-12-02",
     "url": "https://www.gov.uk/foreign-travel-advice/bolivia"
    },
    "hazards": [],
