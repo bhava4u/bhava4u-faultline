@@ -787,9 +787,9 @@
    "s": "Political and fiscal instability with recurring social unrest.",
    "i": [
     [
-     "Civil unrest",
+     "Budget and government survival",
      3,
-     "Protests and strikes are a recurring risk for operations and travel."
+     "Prime Minister Lecornu’s €54 billion savings plan for 2027 faces resistance: the Socialists threaten a no-confidence vote over inheritance tax, and Marine Le Pen opposes pension savings, ahead of the 2027 presidential election."
     ],
     [
      "Political instability",
@@ -811,6 +811,14 @@
     ]
    ],
    "src": [
+    [
+     "Il Foglio: Lecornu’s government and the €54 billion ‘Save France’ budget",
+     "https://www.ilfoglio.it/en/economy/2026/10/01/news/lecornus-government-and-the-54-billion-save-france-budget--409252"
+    ],
+    [
+     "Le JDD: Lecornu replies to LFI attacks on the 2027 budget",
+     "https://www.lejdd.fr/politique/de-lescroquerie-a-letat-pur-sebastien-lecornu-repond-aux-attaques-de-lfi-sur-le-budget-181710"
+    ],
     [
      "European Interest: Europe news, 11 November",
      "https://www.europeaninterest.eu/drones-enter-baltic-countries-during-night-of-airstrikes/"
@@ -1058,9 +1066,9 @@
    "s": "Gangs control most of the capital.",
    "i": [
     [
-     "Gang control",
+     "Gang war and foreign forces",
      5,
-     "Gangs hold most of Port-au-Prince and key roads."
+     "An offensive killed 34 suspected gang members around 19–20 November, police retook the national stadium, and three Salvadoran soldiers died in an explosion; about 2,000 Salvadoran troops operate under an unpublished agreement."
     ],
     [
      "International security forces",
@@ -1068,9 +1076,9 @@
      "Salvadoran troops deployed alongside the UN-backed Gang Suppression Force killed about 20 gang members in an offensive on 10 November."
     ],
     [
-     "Humanitarian emergency",
-     5,
-     "Over a million people are displaced, and hunger is widespread."
+     "Road to the 2027 vote",
+     4,
+     "Only about 16% of eligible voters had registered by 19 November for elections due in July 2027."
     ]
    ],
    "r": "Americas",
@@ -1082,6 +1090,18 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Haiti gang raids widen beyond Martissant (25 Nov)",
+     "https://www.riotimesonline.com/haiti-gang-raids-widen-beyond-martissant/"
+    ],
+    [
+     "Jamaica Observer: 34 killed in attack on Haitian gang leader (20 Nov)",
+     "https://www.jamaicaobserver.com/2026/11/20/34-people-killed-attack-haitian-gang-leader/"
+    ],
+    [
+     "Rio Times: Haiti’s PM answers Amnesty on gang fight (25 Nov)",
+     "https://www.riotimesonline.com/haiti-pm-answers-amnesty-gang-fight/"
+    ],
     [
      "Al Jazeera: Latin America news",
      "https://www.aljazeera.com/latin-america/"
@@ -1612,9 +1632,9 @@
      "Thousands of people fleeing clashes in Ethiopia have crossed into Moyale in northern Kenya."
     ],
     [
-     "Debt burden",
+     "Pre-election tension",
      3,
-     "Debt servicing absorbs much of government revenue."
+     "Opposition leaders walked out of a meeting with the electoral commission on 19 November, and a World Bank report on corruption concerns has become campaign material ahead of the 2027 election."
     ]
    ],
    "r": "Sub-Saharan Africa",
@@ -1626,6 +1646,14 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Kenya’s Ruto says rivals have no candidate, opposition walks out on IEBC (20 Nov)",
+     "https://www.riotimesonline.com/kenya-ruto-says-opposition-has-no-candidate-iebc-walkout/"
+    ],
+    [
+     "Rio Times: Kenya opposition says Ruto shifts blame (16 Nov)",
+     "https://www.riotimesonline.com/kenya-nyoro-says-ruto-shifts-blame-world-bank-report/"
+    ],
     [
      "Al Jazeera: Africa news (11 Nov)",
      "https://www.aljazeera.com/africa/"
@@ -1954,9 +1982,9 @@
    "s": "Jihadist pressure has reached the capital’s supply lines.",
    "i": [
     [
-     "JNIM insurgency and blockade",
+     "JNIM offensive",
      5,
-     "JNIM declared a blockade of Bamako in April and, alongside the FLA, has launched coordinated offensives across the country. Western governments have told their nationals to leave."
+     "JNIM has carried out 187 drone attacks since 2023, according to ACLED data reported by Reuters, challenging the army’s air superiority."
     ],
     [
      "Russian Africa Corps escalation",
@@ -1978,6 +2006,10 @@
     ]
    ],
    "src": [
+    [
+     "Sahara Reporters/Reuters: Insurgents deploy explosives-laden drones in the Sahel (25 Nov)",
+     "https://saharareporters.com/2026/11/25/insurgents-deploy-explosives-laden-drones-fight-government-forces-niger-burkina-faso"
+    ],
     [
      "The Moscow Times: Russia's Africa Corps Deploys New Drone in Mali as Strikes Increase, Analysis Says (19 Nov)",
      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUWhTYXV6NGNCYXJqQVc0c2VRQW5VZ2tJeHp6aEVENWdPdjBYckRkbWlmcXFvNGlQdUlPSmdsSy1tcklJNDNNeHoybmRBaFVEckUxblVVYk5LV2ZZaldtUHQ5Z2kyOEpuYjdQRTRwWlBoRnNrU2JzWWlEclhaaXE5M0I1Mm5lRUc5WEVEX0JvZVpSMTltcTBVbVB3dzl3c1JzMlJ1V01LMndmZUpkd0JTTUFHc3h1UWZMVjRsckFhNGxpU1pQRHR5aA?oc=5"
@@ -2197,9 +2229,9 @@
    "s": "Military rule and insurgency on several borders.",
    "i": [
     [
-     "Insurgency",
-     4,
-     "Attacks in the Tillabéri and Diffa regions are frequent."
+     "Jihadist spread",
+     5,
+     "Fighting between rival jihadist groups has spread into the Tillabéri and Dosso regions since April, and insurgents increasingly use armed drones against the army."
     ],
     [
      "Military rule and rights",
@@ -2221,6 +2253,14 @@
     ]
    ],
    "src": [
+    [
+     "ADF: Rival jihadist groups clash in Liptako-Gourma",
+     "https://adf-magazine.com/?p=141048"
+    ],
+    [
+     "Sahara Reporters/Reuters: Insurgents deploy explosives-laden drones in the Sahel (25 Nov)",
+     "https://saharareporters.com/2026/11/25/insurgents-deploy-explosives-laden-drones-fight-government-forces-niger-burkina-faso"
+    ],
     [
      "Al Jazeera: Africa news (11 Nov)",
      "https://www.aljazeera.com/africa/"
@@ -3649,9 +3689,9 @@
    "s": "Much of the country is outside state control.",
    "i": [
     [
-     "Jihadist insurgency",
+     "Jihadist war",
      5,
-     "JNIM and Islamic State affiliates contest large parts of the territory."
+     "Rival Islamic State and al-Qaeda-linked groups are now fighting each other as the state loses ground; about 4.5 million people need humanitarian aid."
     ],
     [
      "Military rule",
@@ -3690,6 +3730,14 @@
    },
    "src": [
     [
+     "Al Jazeera: Burkina Faso’s rival armed groups turn on each other (13 Nov)",
+     "https://www.aljazeera.com/amp/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground"
+    ],
+    [
+     "Sahara Reporters/Reuters: Insurgents deploy explosives-laden drones in the Sahel (25 Nov)",
+     "https://saharareporters.com/2026/11/25/insurgents-deploy-explosives-laden-drones-fight-government-forces-niger-burkina-faso"
+    ],
+    [
      "Human Rights Watch: Burkina Faso Targets Critics in Exile (18 Nov)",
      "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oaldvZGc3R01yM0d3ZUVEczdzRmVCWnA0OE1FaFBITGp3dXYwd1RtaERhWmFNblhLbmtQczBBaXB0UjFncUlpcndiUlJOY0VReTVVZXR4QXBwOTJBMEwwR19fejItSXJzeE9JZWpLaUNhSU9PbVRCT01uU3pQUQ?oc=5"
     ],
@@ -3705,14 +3753,14 @@
    "s": "A US-backed transition under Delcy Rodríguez, with opposition leader María Corina Machado back in the country.",
    "i": [
     [
-     "Negotiated transition",
+     "Contested transition",
      4,
-     "A fourth US-backed negotiation round in Caracas is covering electoral council reform, political prisoner releases and access to frozen gold reserves."
+     "A new round of political dialogue has begun without María Corina Machado at the table; she wants elections in 2027, while the US-backed plan calls for a vote within six months of the presidency being declared vacant."
     ],
     [
      "Oil sector reopening",
      3,
-     "ExxonMobil signed a preliminary agreement on 10 November towards returning to Venezuela, as US influence reshapes oil contracts."
+     "Interim president Delcy Rodríguez is courting foreign oil investment, including at COP31, as US firms prepare to return."
     ],
     [
      "Armed groups on the border",
@@ -3729,6 +3777,14 @@
     ]
    ],
    "src": [
+    [
+     "Folha PE: New round of Venezuelan dialogue begins without Machado (Nov)",
+     "https://www.folhape.com.br/noticias/comeca-nova-rodada-de-dialogo-politico-na-venezuela-sem-machado-a/524094/"
+    ],
+    [
+     "Al Jazeera: US urges Venezuela to follow phased transition plan (3 Nov)",
+     "https://www.aljazeera.com/amp/news/2026/11/3/us-urges-venezuela-to-follow-phased-plan-for-democratic-transition"
+    ],
     [
      "Latin Times: Venezuela negotiation round (14 Nov)",
      "https://www.latintimes.com/topics/argentina-poverty-rate"
@@ -6417,6 +6473,70 @@
     "t": "none",
     "p": []
    }
+  },
+  "328": {
+   "n": "Guyana",
+   "l": 3,
+   "r": "Americas",
+   "s": "The world’s fastest-growing economy on oil, with Venezuela still claiming two-thirds of its territory.",
+   "i": [
+    [
+     "Essequibo border dispute",
+     3,
+     "Venezuela claims the Essequibo region, about two-thirds of Guyana, and rejects the International Court of Justice case; oral hearings ended on 11 May 2026 and a ruling is expected in early 2027."
+    ],
+    [
+     "Shifting US–Venezuela ties",
+     3,
+     "A Reuters report that a former US official suggested Guyana consider ceding part of Essequibo has raised fears Washington’s new partnership with Caracas could soften its support; President Ali says no territory will be surrendered and the US says it respects Guyana’s sovereignty."
+    ],
+    [
+     "Oil boom and governance",
+     2,
+     "Growth of more than 20% a year from offshore oil is transforming the economy, while scrutiny grows over the terms of the Exxon-led contracts and over corruption risks."
+    ]
+   ],
+   "b": "Offshore oil makes Guyana a major growth market, but the Essequibo dispute adds legal and political risk to projects near the border, and contract terms are under political scrutiny.",
+   "src": [
+    [
+     "Bloomberg: Guyana’s Ali says border stance unchanged after US overture (19 Nov)",
+     "https://www.bloomberg.com/news/articles/2026-11-19/guyana-s-ali-says-border-stance-unchanged-after-us-overture"
+    ],
+    [
+     "Kaieteur News: ‘Guyana will not bargain away its territorial integrity’ (23 Nov)",
+     "https://kaieteurnewsonline.com/2026/11/23/guyana-will-not-bargain-away-its-territorial-integrity-president-ali/"
+    ],
+    [
+     "Caribbean Today: Essequibo ‘shall remain Guyanese’; ICJ ruling expected early 2027 (24 Nov)",
+     "https://www.caribbeantoday.com/sections/politics/president-irfaan-ali-says-essequibo-shall-remain-guyanese"
+    ],
+    [
+     "Guyana Chronicle: Foreign ministry rejects ceding suggestion (23 Nov)",
+     "https://guyanachronicle.com/2026/11/23/president-ali-essequibo-shall-remain-guyanese-sovereignty-not-up-for-negotiation/"
+    ]
+   ],
+   "h": [
+    [
+     "2026-12-02",
+     3
+    ]
+   ],
+   "e": {
+    "g": 22.3,
+    "i": 4.1,
+    "d": 25.3,
+    "ca": 31.6,
+    "gs": [
+     43.8,
+     19.3,
+     22.3,
+     16.8
+    ]
+   },
+   "sx": {
+    "t": "none",
+    "p": []
+   }
   }
  },
  "events": [
@@ -6531,6 +6651,19 @@
   }
  ],
  "log": [
+  {
+   "date": "2 Dec 2026",
+   "items": [
+    [
+     "328",
+     "New country: Guyana, graded Elevated, with the Essequibo dispute, US–Venezuela ties and the oil boom."
+    ],
+    [
+     null,
+     "Second update today: Venezuela, Haiti, France, Mali, Burkina Faso, Niger and Kenya brought up to date."
+    ]
+   ]
+  },
   {
    "date": "2 Dec 2026",
    "items": [
