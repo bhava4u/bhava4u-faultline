@@ -1,8 +1,14 @@
 {
-"updated": "2026-12-03T20:18+00:00",
+"updated": "2026-12-03T22:59+00:00",
 "source": "Google News",
 "items": {
 "100": [
+{
+"t": "Bulgaria Rescues Two Crew from Grounded Wreck of Sanctioned Tanker",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYzZnay00R1p1TGF1QjdiUHBaNG82S1pseTliWVBjajJycmhWZ2RUZDZ5eWxXVWtTa3ZNaFVPWUxTMU5sWmRiU0k4Uk16MVI3R1NNYkctaTJJUlNxeG1EZ0dweVBVZUY2VXp3RDRMQ0gyT2tYU1FFaWU2MWgzQ2U4WWcweGJjVEtPbUtyWWY2c3M0YUZSUWdKX3dfVWQzeGw0X0FQQTZ0NG4?oc=5",
+"s": "The Maritime Executive",
+"d": "2026-12-03T20:00+00:00"
+},
 {
 "t": "Bulgaria’s military reserve at risk of being completely depleted within 10 years",
 "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZW5KcVA3U0pTeEphQ09keGxLUlJTLThvdjFMYzN5WjNxWjRHeVFJT2FSVEs1dk1DenI1X1lmRFY3dWkxV0pGWmxXYnFGcTRJZmM5UXJKTTFiQ1o2TE9UMUMtME1EQkxpN3lxMUFDdUotVG9VYWFiYTR0MzZ3NGR2ZU9wRzRIZmMxOExwcjVDVWZZb3JEcXFzb3ozZVdFY2ZYWm02MDVFaFpsWlJkTDdBZUtrSQ?oc=5",
@@ -20,12 +26,6 @@
 "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWRfUmdFbl96cHFtN2pfcHU0djgwN2xxQm05Q3NuNnpDOFFWN1ppaFdtUjlSSFBaYlVoQkJGQXJickg1YnR2cFVLNEdKWENDR3g4aHNmb0hfaGJfdzhjOXBHc2I2RUY4czR6b0N0STRJRFROakxiN05CTVJ2MmdFQ2pTOVp4QncyU2c5d21qcW5KQ0R2OXp2N3Z3?oc=5",
 "s": "Business Insurance",
 "d": "2026-12-03T13:20+00:00"
-},
-{
-"t": "Romania and Bulgaria Deepen Black Sea Security Cooperation as War Threatens Commercial Navigation",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xRkRXVlRCR0dRNzZTMGdlR0FCWEEyZWl5cUpZZExMVFlGWkdNdkR1QVFyOUFNVi1LQVMzQ0tLQ3JCUTYxLTJSS3pXQjMyVkE5ZFRDREs0dWxiaEo4aEc0dmVBLVlFMUE?oc=5",
-"s": "EU Today",
-"d": "2026-12-03T10:59+00:00"
 }
 ],
 "104": [
@@ -36,22 +36,22 @@
 "d": "2026-12-03T00:47+00:00"
 },
 {
-"t": "France wants Security Council action after Myanmar rejects UN court's ruling",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN3h4NmdOV2tkZm90MnlFam43Rk1odmdLdTBDa2hManNUanVOMHBKSHY4Qmc3SzNibzFJOWVqOHJmM3E0VlFoa2lNaE9jZ2w5ZDFUTzY2ZnlId3ptVjN2djYwNF9iVTdmemM0aUxFanFsY2J0QXh4WENCNjlla3dKeWs1WEdKRFpHTEQyemtTRmJzc3FJWWY5Q2pKMW1FNkpnbW5Uenc2R3JkdEoxdy02Z3NqWExBc21VWl9qRw?oc=5",
-"s": "Lemkin Institute for Genocide Prevention",
-"d": "2026-12-03T18:56+00:00"
-},
-{
 "t": "Myanmar's ruler is courted abroad. His air force is destroying hospitals at home.",
 "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRzJTQ0RyQkJkRGhjU2pFZmVPM2V1MTEwY25mT0s0S184RVFZRVpZNERmVjFJcmJMNEtHY1RSVmR1QjFyZHJxZzlzWE1kclhiMUtMOUNJVktaVGY1dXFOTWtLSWoyUU5hTU5jblVHYUlicVJ3Tk1oVXVvR0VDaVdNZnZIMFQtMzRtOS1OS1ZBRUYxMEJFbTlQR3FsNGpVOVd4RGZvWnR4cDJta1g0NmZRcEp2NTYzbUJoWFFGYmFaOU1yUnZWSm0w?oc=5",
 "s": "Reuters",
 "d": "2026-12-03T07:44+00:00"
 },
 {
-"t": "Myanmar Military Airstrikes Kill More Than 70 Days After Landmark Genocide Ruling",
-"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDVNVWNHZXJzMUJ3eG1QcjE5amx4RnRWMnk2Yjl3NGNiWmctZ0hMZ2R1SE5ZVnVDdTY5ZUs2RENzRXpFVDBRdzVfaVJxQ1ladEpWX2dLd3FXVGlPN2NXMDVKMVI1ZzEySmpNTHdPbFpRWThvTS1DYV9PRGdVb2RYTXZEc3hMZUl2a0VIcV8xWkdFWE9ybXNsdzAtWm9UMmY0ckh6RTZnNmFOSmllT1oyMHpoOA?oc=5",
-"s": "https://globalpost.com/",
-"d": "2026-12-03T15:39+00:00"
+"t": "France wants Security Council action after Myanmar rejects UN court's ruling",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN3h4NmdOV2tkZm90MnlFam43Rk1odmdLdTBDa2hManNUanVOMHBKSHY4Qmc3SzNibzFJOWVqOHJmM3E0VlFoa2lNaE9jZ2w5ZDFUTzY2ZnlId3ptVjN2djYwNF9iVTdmemM0aUxFanFsY2J0QXh4WENCNjlla3dKeWs1WEdKRFpHTEQyemtTRmJzc3FJWWY5Q2pKMW1FNkpnbW5Uenc2R3JkdEoxdy02Z3NqWExBc21VWl9qRw?oc=5",
+"s": "Lemkin Institute for Genocide Prevention",
+"d": "2026-12-03T18:56+00:00"
+},
+{
+"t": "Collection: The Gambia v. Myanmar at the International Court of Justice",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03OWVwYTlaa1c3TFNFVHFpamJjOFNTM0hSeGdJY1VpY0RoRUZGdEx5OUF0UkhaSjEzTElGUkxDM0oxU3gyU1dWaGZ2Rjc1WWw3Z0hLOXgtQS0xRGF4WFl2VEY1Tnd4TnNmbmhzZlBWQmdjNDJB?oc=5",
+"s": "Just Security",
+"d": "2026-12-03T15:29+00:00"
 }
 ],
 "112": [
@@ -68,16 +68,16 @@
 "d": "2026-12-03T12:17+00:00"
 },
 {
+"t": "Latvia to Fortify Border Crossings With Russia and Belarus",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVTNOa0RiSnd1QU8yVTZIYm5RYlF1eHI2OWtUTXRzb1NTeDVqeXNJWDFmTjZCMFNZT2dhNVJPQzNrWnl5WjlGbjhKTm1kU1JWVEtRbS1kcmxZVy1FOXNuU1pzZG5OUUNGNFFTU2dlbTNHNXlBT2dxUklsMmRHSFVxWmFWMVdnZTZYRk14OGxESmVRelVQTTN6a3owdHI5Z3h3ejgtYU9xeXZmVmM?oc=5",
+"s": "caspiannews.com",
+"d": "2026-12-03T14:34+00:00"
+},
+{
 "t": "Deputy Minister of Foreign Affairs of Belarus Igor Sekreta takes part in 33rd OSCE Ministerial Council",
 "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rWnBzSFpNWWtDSnZtSnVIUDdiVklHWXRGS0hGYzVxSWk1bkxMa09icHJ1MFRTendiZExpaTRyWXo1M0ZDZVp3TGczYjhkYUdjd3ZuRi1lckNxN25wVHRVNkJZWmpZQTZIcHc?oc=5",
 "s": "Министерство иностранных дел Республики Беларусь",
 "d": "2026-12-03T17:14+00:00"
-},
-{
-"t": "Belarus’s gold and forex reserves drop by $567.8 million in November",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ056bzhudHloZGJpbVgyRXJnZ0d5Rk9ZQkhLUVVBOFBpVGFkQnNKLXd6c1UxdjZaMERuUVAyeUNIRWt5eENOaVdPOFczNWhNM2FINjB6TTMzc1FQTjBPMWlObWpzeEtMaVpoNVdfOHROVXlXeGI4ZzhaZlhJVnZtb3R2aUEtSmcxeUVONXVCRFhPTngyX1A1RVpGOA?oc=5",
-"s": "Belsat",
-"d": "2026-12-03T11:27+00:00"
 }
 ],
 "124": [
@@ -88,22 +88,22 @@
 "d": "2026-12-02T17:43+00:00"
 },
 {
+"t": "Carney Drops 2030 Emissions Target in New Canada Climate Plan",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTJkejhFU3I0ZGY5RE9hck41OGFiNVlLYVp3ejYzRmxkSk0xY3lBdjF5TGZxSmdRTnRlbi13R2RnQzl3RUZaWU9POExYeDhWc1AtS1FoeVdHRGtsaDhZRFIyNlRLbUhJSzFVWEx3M0FjWUhDT2doOVRMUy1aRHpiYWkyeHV4VjBBRVFqNlptSGVNdGxYa24zelo4allCSWg5Q2w2R0R2anJZZEVOZEE2N0VkX1FpMGJvRk13MkVBY0Q?oc=5",
+"s": "Bloomberg.com",
+"d": "2026-12-03T15:27+00:00"
+},
+{
 "t": "Hunt for thugs who stole teenager’s Canada Goose coat in London machete attack",
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMEpWa0NLUTVVRndXNndaRTlPWmFtVHJxQUU5ZVZ6MFBMQ0twRHo3dndXMDNGcE1mM1Z0TUk1ZUllQ3lRV2I5ZXVITEp5UlBGZndxeTAxWkExc3daVHhVcWRtVGl4M3FJX0loQ3RUYjRJb1lTa01MMkVkYjBGOG15RkUxV3djLUMxUUpGdlZKQTBvOUhubTN1cHJoelYxem8?oc=5",
 "s": "London Evening Standard",
-"d": "2026-12-03T11:56+00:00"
+"d": "2026-12-03T12:46+00:00"
 },
 {
-"t": "Prime Minister Carney launches Net-Zero Action Agenda to cut emissions and build a stronger economy",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWtRM28xX3Q1V3IzMkhoOXVZbEo3Y1hPblBrNkNCblN0M015V2lUd1UyVWVPUVBqNFh1SVNxeW5ReTk1ZS1fd2ZDcTVZVG0ya2FVc2hNNHRsNU1aTnMtTkk3aGNPaVU4RmVMelI1QU5SVWpPaHpoYl9UWUQ3QVgzS1FSQ09mMEFpbk5OSHZUbERmbFV1Ul9BVkVYQkhHMmNFNjI1Z25qRm9yaVMwS1RsTGprVmZSRG5RRzNaUEtB?oc=5",
-"s": "Prime Minister of Canada",
-"d": "2026-12-03T14:00+00:00"
-},
-{
-"t": "Bank of Canada’s New Forecast Model Risks Overstating Inflation, Economists Warn",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUJobGZ2RDlDbElEZkQ5NU1JYVNQOVBqeEZqdFotS3pKTWIwMldXRXhCRlFmb3BFT21JNjJxanJMN0s4RjBHc3pJbWV5N3VWUVhYSE1EUWJmZUNqYzdhNm1NR0xsMEd0dGFVVUdSR0lqSFdWSWxpNGRRNmczenY0akw2UmQtN0RlSy1IMlRnU01hbm9GVkwzdDBSXzhXRVZzc2FXcVMyTkE4UVVTSHVKTC15REdhdXZqMzJRV2FrYUY?oc=5",
-"s": "Bloomberg",
-"d": "2026-12-03T16:48+00:00"
+"t": "Canada won't meet Paris Agreement emissions targets, Carney says",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0lNaTZ2RUluYkVMbmNzbElabGNfSTNfeXFXWHB4LVp6c1VtWnhqQlBhM1FhLWZYME9kS0JXbkpfWmUzUjFSdVVLcG15TzRTTzN0T19Nc3NwQVNXcUoza21fZlg1ZDlacUJkVjVmVC1LZ2JSSXZUZ2p6ZkNuM0t1T2NpMzhQaDBNeVoyck9rbUJHR3hQZjBwTWV30gGfAUFVX3lxTE5NMk9ySUxpN1JjMk8xbDBseWZNY3lCWHQxWnB1aXd5Vkx5bGptSkM2a1BNUzRSM1Q2blpWbGdXMGVlbGVjX3JxdTF1UHJXbTM5OVh6NWIxYnFxek1ra3Rmcl9RNVV5VXowcmJUNEYxdUVXdG5zMVBlbUJoQkEwaHZtTzhVRG1sRXdRVE1oX3dmMVVva3dqQUdqQmg5TFRNQQ?oc=5",
+"s": "upi",
+"d": "2026-12-03T21:56+00:00"
 }
 ],
 "148": [
@@ -120,10 +120,10 @@
 "d": "2026-12-03T12:13+00:00"
 },
 {
-"t": "The Sudanese psychologist supporting fellow refugees in Chad",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNFlGSFZQMjlSOFhOMVZLS3lOTFVHQll4YWxHa25DclZiSjlrS0F6cGotbTFHeXRDUGt1dEo4ZUljam5Ha25PRkNmRDNERFp3ZHBMQ2gwb29SdGg4MjVUNUJENzN5TzhJZkJyZVZRNGZ5Z0V1bjRnZHR1ZHlUWVg1R0N4RUt1Ry1PSi1wRA?oc=5",
-"s": "International Rescue Committee",
-"d": "2026-12-01T20:15+00:00"
+"t": "French Mirage Jets Return to N’Djamena After Two-Year Absence",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSmcydHNBcktCT25WbXFhYmZhX1BKcm8yVWtVd0lnajBCSy1GMUIyZVBzTDdiMEpUdF9MbmkzdkZXZmU2TG5fd1BMRnR6THhNNXRveGdyZ2psU0hud3RGdjg2YTRsRFhXU2lxLVNUS3BiZHVPZ0lJUVhkZWVqakU5cGRB?oc=5",
+"s": "Military Africa",
+"d": "2026-12-03T06:15+00:00"
 },
 {
 "t": "Chad Bown: The Trade War Won't End When Trump Leaves Office｜International｜2026-12-02｜web only",
@@ -146,16 +146,16 @@
 "d": "2026-12-03T09:39+00:00"
 },
 {
+"t": "China’s Expanding Counter-Sanctions Regime Is Blunting US Economic Power",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmE0VlFWbkQxbElkUHBmNk9wbm94ejlvcWFKOXdNSHZoU3IwVVgzM19Wd0VnbXI0MEN4Rll1UU05ZVMzaEVRd2x2SjQ0bVZ4NHBjRWYwbUlfTTVfOFZVNTNCTHR6YVZoaEZiVW1sQ2s2UE5PS3pmdzM1NzFTSmtsdkNwUURyTndYU09fSl9wZS1ZbjBUbE5USW1Iekd5S3cwZ2ZJTlk5SQ?oc=5",
+"s": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+"d": "2026-12-03T16:48+00:00"
+},
+{
 "t": "China’s Military Education in Africa: Cultivating Influence and Shifting Norms",
 "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwd3lsd0RoOUNTUE1XQ3hhdTg5eDdrTU1saW5lSTE1Y1dpR1NyREpFOGJGc2hhN1pITVFDaVh5WWhiYVl2VXdyQVZrOEt0M0R0TlpvdWd4bzlfSzRrMXdkMHJR?oc=5",
 "s": "Africa Center for Strategic Studies",
 "d": "2026-12-03T01:06+00:00"
-},
-{
-"t": "China’s Expanding Counter-Sanctions Regime Is Blunting US Economic Power",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmE0VlFWbkQxbElkUHBmNk9wbm94ejlvcWFKOXdNSHZoU3IwVVgzM19Wd0VnbXI0MEN4Rll1UU05ZVMzaEVRd2x2SjQ0bVZ4NHBjRWYwbUlfTTVfOFZVNTNCTHR6YVZoaEZiVW1sQ2s2UE5PS3pmdzM1NzFTSmtsdkNwUURyTndYU09fSl9wZS1ZbjBUbE5USW1Iekd5S3cwZ2ZJTlk5SQ?oc=5",
-"s": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-"d": "2026-12-03T15:11+00:00"
 }
 ],
 "158": [
@@ -204,10 +204,10 @@
 "d": "2026-12-02T15:17+00:00"
 },
 {
-"t": "Colombia amends regulation to streamline licensing for oil, mining, and energy projects",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0JiVlRlWW5nT1YwbjNkS1JJdlJvMGlLNGxrWks2OFRITnZjY1kxek9TZzM4b1hUa080emtBd1FmYUxCTURXY1MzZWg2dnBBYUNTd0U1MlZlRk9MYnBPVTFsbXhONkx5Z3E2WHhQQU5kd1FFMHlKeHZOOHR4NFdlWWFhM2plN3ZKS3NYM3V4eHNHRUJuWWlOQXM2VzItc01oZmJuUERZTVhqcm01U1cxWnVjRW1YanhKT3dnazhZNXZrZkpCZC1KTQ?oc=5",
-"s": "Brazil Energy Insight",
-"d": "2026-12-03T12:29+00:00"
+"t": "In Colombia’s Guaviare, ecotourism offers a new path beyond coca and conflict",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMko1TUxkdnVsS0FVeFBXUWxtNmg2ZVZvU3cycU1zZVJRcEFnazFNZUFfd0Zha0VfcUNLVlJ0M0hiWDIyMnlBOE9XWkFBQjJzQnVnZjgwc18zdVRsbHVOaTQxTUVibU1fQWN0Vm5fWV9XaVZvY3k4NFlFNnJYMUl2VDczTnVmZi1KZWd2LUl4Z1AwQmE4V0ZDQnRKdG9UOVFPbi1YTjh5YVVhZ1VJNVJN0gG0AUFVX3lxTE9RV21mQWI2ckdyd3BVeFVhTlppbnBiSVlXOHBLcW5jcTdDb0w1TUlFOGhxSmgwVTJfVDZPQVdsZzI2bDRRMFlnRGRyNjZ0WllOYW8wSG5ZTmh3RFEzYXZBNkszR3o5S0tpaXVzN19XM1IteUk1ZUVLQmVHZk8xSzMxaVZIQ3NlYmpFVFU3WUp3T1pfRHZ4UG9hOHZSdnJlTG95OEJTRW1HYXVVUURRempvNHlIeA?oc=5",
+"s": "news - Mongabay",
+"d": "2026-12-02T14:51+00:00"
 }
 ],
 "180": [
@@ -215,7 +215,7 @@
 "t": "Uganda's sudden u-turn in eastern DR Congo: Why does it matter?",
 "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPekV4OTdiaUNlZ2JLY2VDc1QxUFZOVThxUnBFV1J5Z3JjemhQVXY5d2JTZFNVQXRkcks4R1REUXBnd0FXaGMwUmhDcVhwdTB1R0lZaXVHX0VGWUY1RndkMUlrdUMxU3dNcE5iREdYSUYtbDhRclpjcE9ZMGF1Rm1YUkVqTlVqa3NtcFU2ZEJ1N29XV2l1T1c3WmNSTWdVUQ?oc=5",
 "s": "DW.com",
-"d": "2026-12-03T14:15+00:00"
+"d": "2026-12-03T14:40+00:00"
 },
 {
 "t": "Time to break the cycle of impunity in the Democratic Republic of Congo",
@@ -256,10 +256,10 @@
 "d": "2026-12-03T17:56+00:00"
 },
 {
-"t": "Inside Cuba’s democracy: ICAP officials on elections, sanctions, and solidarity",
-"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVnAyZ3MxYWZEdTdScm5zRHAzTGVBRVd5QUFzU3YwOGxya2xsVFd1TkszamMyV2kyWEg4V2JQeFl1SS1sd01BTGpMUFpWdzRuWkZTeV9uYjZ4Njg0NkRHT0stRjhpaWNIbjVCWVhlbHJrVXpUSXR2UEgtT29BZEVvWHRwaHBWWWl3c0dhd0ppbEhYOHZncUoyR1FpcEYwSWZoNzhUNDgtUmNxNXZuWVd5RkpLQQ?oc=5",
-"s": "People's World",
-"d": "2026-12-01T20:48+00:00"
+"t": "Exclusive with Cuba's FM: China-Cuba ties and Global South solidarity",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVkJNZURTWlZ4WnJ3ak03c3JDWVUtNmZJVTFTU1BoeUJiSGJSVUkxQzREUW1qSXFDQTFlREI2ZzNmWm9lUHBwelJQWGNsVlNzQmNoWUhSM05ObEhmM1pkQVRqTXB3cS1uZnhjOEFSRjJqTXFqUlA2TGZ0Y2htdzRySnVfWU9NUFVZSnZOY1dmUnRjc2FESzZvQzEyUktHbVQyWmFCZUxDLWlmY1hvLUs3NzIwa2N4LWpTRnVDZnZYVjlhTnZLQXN2MG5BbjMzdw?oc=5",
+"s": "CGTN",
+"d": "2026-12-03T07:55+00:00"
 }
 ],
 "218": [
@@ -290,10 +290,10 @@
 ],
 "231": [
 {
-"t": "Ethiopia backs plans for Prime Minister Abiy to become president",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0Y3VrVWVKM0h3TEc4eS1Hc3NNM1BvZlNGVzk2Ny0xN3V4MDUyeHBlMjJNRUN2NzJNMDFNUjgzUUZBVnkzdjJfMDNrTHZDTXJRd01TS0FCMm5tdjlic1E?oc=5",
+"t": "Ethiopia backs plans for Prime Minister Abiy Ahmed to become president",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NGhsVHFnM2JENGd6b3BjM3RJMnJtMTZOc1ZDV0w4TXZGUlA3LXJ6RjdXM3V0anp5LUo3N0dvTUJKcHVRbkNwQkhuOVBmOGJZbWluNUZqaHZ2cVk?oc=5",
 "s": "BBC",
-"d": "2026-12-03T18:28+00:00"
+"d": "2026-12-03T18:50+00:00"
 },
 {
 "t": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
@@ -308,10 +308,10 @@
 "d": "2026-12-03T14:43+00:00"
 },
 {
-"t": "Ethiopia backs plans for Prime Minister Abiy Ahmed to become president",
-"u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aVnhJdEdHcVl6dE0xT2lNYUpBRWtHTnd0YXdRLUhzWlZvb3F6akJlMGxHcEh4N3RZVVVB?oc=5",
-"s": "Howl.Link",
-"d": "2026-12-03T18:50+00:00"
+"t": "Ethiopia Shifts to Presidential System from Premier-Led Rule",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeG5FOXRfYk5uYk1CU0piTmhhdnBMb0YzM1IwVjN5UVFqQ2lPdmJBck9GUjROOURrNmtvQmRpbzZtVmd6WHZBTXBNN00yX1YyRGxNT1U0Y1djNWhvUjJpVU9ycXRiSWo3dlc1dlktSHZ2cG53NHhUSGFGb0EtVG5BSVdkZXZIMVRWd202a3k3WHVvSUFIZkFHMFRqYXB2ZnhnellqUUtRY0pFX2RIZnJDbg?oc=5",
+"s": "Bloomberg.com",
+"d": "2026-12-03T15:28+00:00"
 }
 ],
 "250": [
@@ -322,36 +322,36 @@
 "d": "2026-12-03T18:29+00:00"
 },
 {
+"t": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04bVVsU002THpSWGgwckZ6dFZlMmNTUlc1TVE0bUN6MlgyMm8yeEFzNWNZSnFwTWdrcm9rSWJMaUdRQUc5eWUzSTBsM01aSjRpaWJaY2l2ZEV6Tmc?oc=5",
+"s": "BBC",
+"d": "2026-12-03T18:48+00:00"
+},
+{
+"t": "Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeEJPaXd3SE9pYWJndGliVkZ5ZFRGeEpVV1BTeE1wdTVodzVDYVZjeGZXZDU4ckpyVXowbnNqOFVCOWFTVnJnOEpvaHJ2dldTNkpLdzA5OGZtZjNqRW5oWG9Nb0Z4OW1QRHRFWlByeUlRSDFKVUJKcGpRdEFhX3BMU21ULXJYaGJs?oc=5",
+"s": "The Guardian",
+"d": "2026-12-03T21:11+00:00"
+},
+{
 "t": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
 "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlVhOEx5Q2JjUW1BbEhkbzE2QndjMVdiTWdPc0U4ZlQ4SldsanRuLTFWcmNIUGdza0RWSWhxeENnVHhXNTRPMWU3ejVfM3V2Uy1INGhaOTJBMUFucm1FbWRVTmdEc2NXUnR5Zm56aHdjSXFlYjVzNmJ3V1FRanJlSUQ5ZzAyZHRycEhienJVS3VrNVdXb04zVGhFNTh0M1l2cHlhOWxUT0loOEVzVFVqdENHMXLSAboBQVVfeXFMUDVtZndxOVhoUkRLc09FYU04WVRReHh0YVp6RG5FWXdBNE9PUjFXYWp6NHBFbWRPelU2Z1ZpX3pEZjVteVdCRlllMi0tbzVSS3FONHdBbW8xSkJGMVdwWjlWSEFoZ1FqSnRuVnV1R2JZN0NERDZ6TUJVSXRIeWhKSnlEVURsaWxSN0VPQnRLRGM5T0k5Ty1BVllYWThKTjRaWXp5MlluUmpMR3JLLXVlNmpwbTZlYWZsbC1R?oc=5",
 "s": "Al Jazeera",
 "d": "2026-12-03T17:45+00:00"
-},
-{
-"t": "Fake ‘UK plot’ to seize Kaliningrad could play into Russia paranoia",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0pGWDUzOWFheHN6WUtEV0FUTmtMTmJzend1eUlCVERqWEdnbkljUGZvaTlpNkZ4ZjVjSkJ6TC1VLUhrVHZ4anpwZEdGa0ZETDJfQ2FaeTlqRGJEa3U4cmV5TVcycGNEc043Uk9wWG5lNzNaSEpqdEZ5d1J3VjRkZnNuLTFPajRoSXBXa3BLWXdiNHNOTkxNNWwyOGZWU3VDN0hDSFZKX0Y?oc=5",
-"s": "The Times",
-"d": "2026-12-03T15:45+00:00"
-},
-{
-"t": "Senegal opens probe into leak of military documents linked to France",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb2dOb240REh3WXVpQnByRGRic21uZVd5WVh6NkF2RGlSc2ZNN3VBWjlXQlFEdVE5S05fZFRSc2RPVzM4bVFrNXpEQmlQcDVHa1JqSXZMaGxYVnVZZ0E4bGFYb1A1aUlGc1UwTTFPM1lzdHN6c3F3OHBiWVdMWnJJSnZZMEZJQWxnMi1odXpOR2F4RGNQMjU2czdxaEtib0Fwa2t1WHJmN2trOVHSAbABQVVfeXFMUHk2Z1A0MEJiU2JqdGM4M0ZUcFl2a29CY3NYajNudzFsanBNdEVOMnZ3dC1yOW1ManlWYVV3TFVEdFo0ZXFweE1KV2dVZjVWRFVXM3E5aGpaZ3piWFdGeTdrQTRybWlINGtQVGRVelBsTTVzcHlTVGJJcE5wNS01aTJkQUd4WXNOa05zeVl1aHJtUUNDTllMbVdzUGpQOV9uRjlSWnczU0tzWUcyVkstd3I?oc=5",
-"s": "Africanews",
-"d": "2026-12-03T09:13+00:00"
 }
 ],
 "268": [
-{
-"t": "Georgia State House District 151 Runoff Election Results",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTJZVHcyaEZkWjBDUnBRcWRERGJKeWF5R0c5cXFRREpiZ2dUSzNYdHdkZ2RGQjV0WXpvMkdWd3FRTW9VNmJXVVRfYXUtR2lYSkZOSGJPcGY2ZHVEdHBoVlpLZVdUOU9LLXFqcE9aSUdRUWpidkwwOFhxX2J0czZObHhUZTdFTHRPSDB5cXlQOGU1NXZPS0lGMjAyMDlHVmhtdy1kSjVfYlIzdGlpNkpXb0pR?oc=5",
-"s": "The New York Times",
-"d": "2026-12-03T19:00+00:00"
-},
 {
 "t": "Secretary of State finds few discrepancies in Georgia midterm election ballot audit",
 "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVTJ3R3JGUTVFZ1hNZ2ptaExTNXZwQ3RwMi1Ia2lQM2FRRzY2WFpyZ0ZkYkdhM2x2NV83V2llNDVzaWxaV3hIVzc4cHlRUjRBdFVjMm9UUmR5LWFCSnhFM0dEYXZ0ZjczNnNEdTltYkNteDB2NXI2ajkzeVVLeXVOU1h1aXhmczBGd3FKTXdnUmVpaDRuRU1TQ0d3RXBzV2ljLWFONDUwSGFnQllkQXlJckpLNW5vN3g3aFlyWTNB?oc=5",
 "s": "CBS News",
 "d": "2026-12-03T18:56+00:00"
+},
+{
+"t": "UAE, Georgia sign cooperation agreement to enhance security collaboration",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUkxZmFTX3l6NXo5U0NHVTJDR2IwWFVCYmhfamVTZHFfQmhrb0pIcFVrOUZSU0FCQ3Iyck55MnBMUnNETHd5eHFQbUplZzNXQlpyUmE4R01zWlpIYWhtLVc4anpWTTBONkctRUhxcXFBZ0U4LU1XVUNCVVUxOXJJYjFQemNQc00?oc=5",
+"s": "وزارة الخارجية الإماراتية",
+"d": "2026-12-02T19:06+00:00"
 },
 {
 "t": "Statewide audit results: Georgia's Secretary of State says election officials held up their end",
@@ -360,36 +360,36 @@
 "d": "2026-12-03T18:04+00:00"
 },
 {
-"t": "Georgia and ADB have signed a USD 200m loan agreement for the ‘Sustainable Infrastructure Development for a Stronger Economy’ sector project",
-"u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcVFQeVIwLW1yRHR4cUxuV3h3b0JCeWlGSmNaNG9hYm8yWFNUTTVaN1J4VkZhanVLZVpOOTJ3WXJ6QlRHeDFsS3BXLWplek9mVUFmS1E5XzVMc1c2VGJhbkVsVE81VF9DREg3OGd1TnlyTWVuZ1VXNlBRRlY5OS1MNEIwZjY1X1pVd2hvN2hCc1dGdUo4MGNESzdITmlNNDNZVlhsZnQxNXZvMUZlRHhrelUwcmJDNmxWQWIxLXFxSWNPZVNlcWRXUnRUdnAyUWlaZmN6eVZvdjI1WkpxNTV5ajNEbDJzUVNvcEVzVC04SDU4MXZYWi1vQVkyQQ?oc=5",
-"s": "1TV.GE",
-"d": "2026-12-03T15:40+00:00"
+"t": "Georgia State House District 151 Runoff Election Results",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTJZVHcyaEZkWjBDUnBRcWRERGJKeWF5R0c5cXFRREpiZ2dUSzNYdHdkZ2RGQjV0WXpvMkdWd3FRTW9VNmJXVVRfYXUtR2lYSkZOSGJPcGY2ZHVEdHBoVlpLZVdUOU9LLXFqcE9aSUdRUWpidkwwOFhxX2J0czZObHhUZTdFTHRPSDB5cXlQOGU1NXZPS0lGMjAyMDlHVmhtdy1kSjVfYlIzdGlpNkpXb0pR?oc=5",
+"s": "The New York Times",
+"d": "2026-12-02T01:39+00:00"
 }
 ],
 "275": [
 {
-"t": "US military describes plan to deploy 500 international troops to Gaza",
+"t": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
 "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVhOYVFNd3lzZC0wel9BT2wzQUt3b0tlUC1lTkI2ejFYVHRNc1pXYk9DMHp2ZWltaWE2TV9sb3dkX3dkcG5VY1VlbWh6UWROT0lEVFVfQUZzakNTMUN6M09qWkhVcUFhMW1YekVaUVI1LUh6c1Q0b08yTEpraHV4dV9jbjJIQnliZFNQNVNia3R0MkQxSndKSzJNNXZBci01VV9mc3lfR0RFMGM3dnJSSk5mdm5rcDBfYXAxZ2dKUjdQaGpvWTI1LQ?oc=5",
 "s": "The Guardian",
-"d": "2026-12-03T19:34+00:00"
+"d": "2026-12-03T19:29+00:00"
 },
 {
 "t": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza",
 "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUDd2ZUNZNEZLTXM5OUtHby01XzFMZGpESUlCVThCLVNpN1pLV0k0dmhDWkZZRkJROHhvVlk1YzBLZzI5Y2pITlVwb0d3dlpKOFV2MjI0cGxPOWI4dWV1MnpNTnJIOXZUdGFaU1lqeTEwNjB3MVFIUmhtZEdXTE1FdUVFOHVvaU9ZMWRwbk42R0RXRGV2UWNNVG5RODRZb1dDWXJyY0E2ajlZcmFZanExTzlWNEMtQdIBuwFBVV95cUxObW5FWHExSlZwYndtaDlxbWpRQ2Y1UThSQTUzUl8tWEc0TnlIUnFuU1BtbE54Q0t4UHBRMUxRMG9pZ2s3Zm1yY19iR3VZSlVMTDhrQ2xjbnpNUkQwMERqbFljQUxsVWtfLTgwa1hkaWxnbThuSU9vb05CWGJuaDduX1lJRXB5S0RCMXNENHdhRVpqTmx0dkcyU3dPaWM1bmYzT0E3OFVCQ2lqMVV1dTdMRERDMWJZRndlNmM4?oc=5",
 "s": "Al Jazeera",
-"d": "2026-12-03T18:22+00:00"
-},
-{
-"t": "UK: Rights Groups Urge Sanctions on Israeli Officials Responsible for Blocking Aid to Gaza",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdDBpVFNYaE42TVN1WHRwdnlOZTZwOEdPeU8wTm5pREgwX2JmUXRQbHZyV1lhZ0piQW5aMTNrdnJMWnlkWC1aVFhtNGQwMVktQjhuMWlrLWlUVk1DMmVMVTliNnVINnRMS18zS3ZheVB3NGNhZktWQVJkSzk3RXJTUU1WX2xXVjFla3pLRHdrQWpvakZLN2d2T29JTzJQSXhQT25Yc29uT29rRHdFQzJWag?oc=5",
-"s": "Democracy for the Arab World Now",
-"d": "2026-12-03T15:15+00:00"
+"d": "2026-12-03T21:22+00:00"
 },
 {
 "t": "Former DCMS perm sec to lead probe into BBC’s Gaza conflict coverage",
 "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVi1TQm1LNmgzWTJGeFZUa1d4eGZQMUxqNmcwVy1PbnpuSlhjYUlKMzNTLUphdnZLcERzZWtTSFRVS1BzRmxQaTU2WG1oQVZRMFI3VVE5d2Q2R2ZoR3h2RTVsR2tDWmZsdzN2Nk1XWGpjbW9hYWVjSVRZU2c4cGZra3NRMTRsOGJPN2s5cExPeVY0SHRRZlVVa2h0Z0w2dGI0NHRFcHNJamotY05Ob0IwdUp5TWplU3hJSjBwNGVR?oc=5",
 "s": "Civil Service World",
 "d": "2026-12-03T12:31+00:00"
+},
+{
+"t": "UK: Rights Groups Urge Sanctions on Israeli Officials Responsible for Blocking Aid to Gaza",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdDBpVFNYaE42TVN1WHRwdnlOZTZwOEdPeU8wTm5pREgwX2JmUXRQbHZyV1lhZ0piQW5aMTNrdnJMWnlkWC1aVFhtNGQwMVktQjhuMWlrLWlUVk1DMmVMVTliNnVINnRMS18zS3ZheVB3NGNhZktWQVJkSzk3RXJTUU1WX2xXVjFla3pLRHdrQWpvakZLN2d2T29JTzJQSXhQT25Yc29uT29rRHdFQzJWag?oc=5",
+"s": "Democracy for the Arab World Now",
+"d": "2026-12-03T15:15+00:00"
 }
 ],
 "276": [
@@ -400,22 +400,22 @@
 "d": "2026-12-03T11:32+00:00"
 },
 {
-"t": "Germany says will send more air defense missiles to Ukraine: minister",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM3NSZmM2MkVhUWpmOWNURVBmU0xvOGpMcXROY2dLVGF3QVFpVUlzNmN6NjhQUmNkeU0xYTg1eUNISHFmMl8wLWZJT2ZubmFZdDlTeDJPRkRXZXN4dVZoSWV4UjJDSVJ2VmxMRC1wanV3OWhFNC1pNDlROUFWS0NadE1rTHFfcFpFN21aVnNjUmtxZDNyTnZuUjhYYnRJWFdyWjJ6dVFjMTJJMDQ?oc=5",
+"t": "Germany summons Russian ambassador after ‘provocative’ attack near its Kyiv embassy",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTh4dllaSkUwQ1RjUU91ZFdGSGhPRFd4VTl2ZVNXczlrN0h2a0NpbEZDckwyTzEwT2tBZUdvdXYtQ1hHaU93TGFGeVQ1UUZCbHI5U2NGRmNQRTJIa3BtZEY5ZHF6UXV6elF0SUlrRHBncG9zeFhKLXZ3NEJOQktXbjZBRC1FODNwU2trcE02bkxJV1NwdEYzVkg4ekJDS21Xc3draV9vM0J4VkxSMVMtdlJSOVowS3JTTFpONQ?oc=5",
 "s": "Arab News",
-"d": "2026-12-03T18:55+00:00"
+"d": "2026-12-03T16:37+00:00"
 },
 {
-"t": "Opponents of Germany's far-right AfD mobilize to stand up to new government",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDQyWHFEamVELU8yZ3FicW9hVlFLb2dZVHpGMkdtaUZVRFd2b2s4eUZadFBkOHgzYnZUYXM5QlJ5QUhNalF6QW55QkVhZF9CWWs1ZFBGSlBJOWVVbnViaHoxLTQyY2RteUtMY3EwMjdFUmdtNktCM3lZZVM5ekszTDdCUkh5eWFzT25NTU5IR0JpQngydWRDUGlMU3V6eXVoNzJIcnkzMEpiMXlWRVlJWDZtQjlTU3lFczhF?oc=5",
-"s": "NPR",
-"d": "2026-12-03T09:43+00:00"
+"t": "DW News. . Germany is preparing for a possible war in space, with plans to expand its military capabilities beyond Earth. A reported €6.7 billion package would boost the country's ",
+"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUGFKSVlnQkhOSHFMdHpBZEg4cENWVVNwU2JMMmQ4S0xCbEs5UUhQX2hZeXUxOElLM0tzUTBCY1VvT25hNEE4OGtGR0xoVmY0c2t4bjBqTkxma0lCWVdpMWFXdFc3MHVwdHRKSk5rNk5faGtjaW54aHlYOFo0NC1rYmZrWWlrMG85TlpBdW1ZVjN4NWQwZEE5STdzNUFsMEtGVGZOUFdqV3N5SklXY2J6OFdfTjRoUWpwRV83SVBFbFh5MHdQOE1la2ozSEpxeVdRdG5MQ1dPelhIUmljem4yNFRB?oc=5",
+"s": "Facebook",
+"d": "2026-12-03T21:00+00:00"
 },
 {
-"t": "Germany Summons Russian Ambassador After ‘Provocative’ Attack Near Embassy in Kyiv",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdmN0UW9WTElNRV9BcWhwN1RqY3czU29qZ2gzS3pDeDZWSkd5Mm1QX1d4M1l0RmRHcDh4REhTeE9ialg2OUxGRjBpM2VKYzdpek9KMG00ekdrYnVMeWkwWkYtZVptSlpKNFRwR2xkWWZPZHdMaGJ4ZmRkYlF4YXdabVIzaEpfbmxiS3FzenAzWFIwdjdjTTZROW1lcmp4ZE12YjUtMG90YTJZaXl1VDhQY3VyZHJNZzFpUFJ0bjFmbVpXVm95cTY1Yk5n?oc=5",
-"s": "The Moscow Times",
-"d": "2026-12-03T13:45+00:00"
+"t": "Ukraine: Germany summons Russian ambassador over Kyiv embassy damage",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT0hDdGRFaWVxellkRGJUM0VjMGxCTHFmS05hTDRiNkVCMm8wdG5DRlNBejFyQTFLZFVrV1d6MEhFYXEwS2pFdG1wUUtjc1B6RTVuR1FwdGU0TW5GWEFqVEF6Ym85eER1QWVlUjlEZTAwLU5JWklJcks0QWdsbVVvOHlnWHpkMXZ2LVFMenhybGFSWERCMHE0bDEyQnNqdDgyUXVsY29fWEhYLURX?oc=5",
+"s": "DW.com",
+"d": "2026-12-03T12:00+00:00"
 }
 ],
 "304": [
@@ -452,22 +452,22 @@
 "d": "2026-12-03T16:58+00:00"
 },
 {
-"t": "Laying the groundwork for Haiti's recovery before the crisis ends",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbzJHby1jaHhiWjUyUnI5YmpXLTZFTEF0MXR3SllfcVlGOHdPYmwzbjI0OExVZkF6YklDT0gyTmRqRnFDNmlkX0RfalZVTVpKTGRvZ1JVbnktVlF4SG5Jc3VnUlFITThWT1BKdWI5STF6YlJKSVRsU0xrSC1VbEZXNW1yRjh0bk5RS1lWdl84cUFVd0tVdEFBOWRhS1Nvd21QVWFFRQ?oc=5",
-"s": "World Bank Blogs",
-"d": "2026-12-03T00:32+00:00"
-},
-{
 "t": "In Haiti, the Road Home Runs Through the Ruins of Salomon Market",
 "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSkd2bzg0WlZFcmluTnRMN3JJWjJmaklkUFg0alZrbFRHdDFiMk15UHdxRWxhVDZNM1VsbTRZeHVkc1dGZzRYVTRYTzhGZU1GSkt6YTZtajNldW1lVG40Nzl5bzNLaDB6V05ic05SWUY3VTBtb0JENGdNTzYtWjFUOEFTT1N5eUZnS3JLd2JKanZONU45aktlem0tdnZVVm51ZTRJWGhn?oc=5",
 "s": "LatinAmerican Post",
 "d": "2026-12-03T17:14+00:00"
 },
 {
-"t": "Haiti deploys Salvadoran soldiers in push to retake gang-controlled territory",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdEZmR3gyclgzd1ZrSDd5LWt5bWplNWItcFNpOTdCX3dmMHdnOXNwaTJTUTJXbV8wZlQtWmFmaWlKZi1BemlVT3B4dnYwWHpmYU55T0ZrQkJlSEl3UTcxTXZtaFpFaEFnUWU2dzJ1dloxUWVRZ2MzdEl5elEtSGVuOWpveXhiYnk1TDRfLUEyU21kVDk2VDl6cVp6VjZ1bHg2cVNOckM5X3FZVjV1cHR1T0xUemF5SDlfT1VTNXFQVDg?oc=5",
-"s": "France 24",
-"d": "2026-12-03T02:38+00:00"
+"t": "Laying the groundwork for Haiti's recovery before the crisis ends",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbzJHby1jaHhiWjUyUnI5YmpXLTZFTEF0MXR3SllfcVlGOHdPYmwzbjI0OExVZkF6YklDT0gyTmRqRnFDNmlkX0RfalZVTVpKTGRvZ1JVbnktVlF4SG5Jc3VnUlFITThWT1BKdWI5STF6YlJKSVRsU0xrSC1VbEZXNW1yRjh0bk5RS1lWdl84cUFVd0tVdEFBOWRhS1Nvd21QVWFFRQ?oc=5",
+"s": "World Bank Blogs",
+"d": "2026-12-03T00:32+00:00"
+},
+{
+"t": "France’s National Assembly approves bill to restitute 1825 indemnity imposed on Haiti",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNzdqcEtnREpVb2ZJQkNJdFc5LXM1MENkX2RzWGV0SzZGSl9uNC1xWGplZmtfMUcwQ1h5bElGTF9GYlBoUlBocUUxTGpZaWtWYzhkRGdwQlRwZnlieHV5M3o3bXJTSEZOdHhHUU1kdHBCS2ZiV0hvTHpOMGN0bDhQaU1lTTNjdTU1cUc5dFNsdGN6ZjZ4U19kbHpB?oc=5",
+"s": "The Haitian Times",
+"d": "2026-12-03T20:28+00:00"
 }
 ],
 "356": [
@@ -516,13 +516,25 @@
 "d": "2026-12-03T02:48+00:00"
 },
 {
-"t": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnV0YzhVUmg0ZFhQWjgzdmpkUjZIMEhuYnVRQnlpOVFxekdfX181Z19hVnV4M0ZmTlNNd1lSM2VKc0NuLUpjcktDVEQ2aTlxcmdDVzQ4Qm5DOVlTNmR1Mnp1MVYwTDlGTzd5RkVRclc0WndpVzhFX1FaeWo2SlJvSEp2MXlOZzR3c0RLcUJ5ZnkxRFcyLUVKNWloQkN5Q2VoVkR6WmFOdWk1TWxBeWctNnhR0gG3AUFVX3lxTE45bHFPV0otUGYxQ0tBc1FfOWt1cWMxZ0RxWVpGS2JNRW5JOEFLN1cyMFdiREVaN3JKZ2tId1BVblhLVkEwWE0xamdKbk50b0JQNzNteHNLYm9MMVJYV1NMZGo3ei02TG1ucW5PQmJmMVk1T2gyTmVSWDBFS3JpbWMyX0k1MzZGTkoxdU1takZLQXlqT0cwbGJ6dUpScEF6ckZTX2ZJY1VtS2tJSWc0aFNZSEtJTTljVQ?oc=5",
-"s": "Al Jazeera",
-"d": "2026-12-02T16:18+00:00"
+"t": "Indonesia’s latest fire crackdown raises questions over corporate accountability",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGVSaEpfZXh1MTl6VDRCUGR6aDZfQUlXUlhVcXgySUUxcXRQZDJGSVpGWnBERmc3TGVERUNHSmVzQWs4NUlFc2xzcWs5Qlo3Yk1aREdSUHRwSjdQWHQwaHBUU1JGQ0VkXzRMenJZcXE5SnU2LVhJakhPczRiLXdPMmt0RTBvZk1XU1VhTW1rTG5OTl9oTlB3WHhJdkhod0xndVpVMU16YTNTVGprRlFBaVh5blLSAboBQVVfeXFMTkczQ3hDVXFFV1Q3RlA3TDlINEV6MExZaDNVZUVycUZrQzdJRFpFV0d3RjVPOHZwXzdMcDlHUFlBdU1GdGcxY2dON2xiSkdUUDY0SHl3bDBic3dta2tkMXVZVm83SWxHdkFwOWI1YWtGWnNCQXA1cG9LY3FYaDZNaHFBYnpQMlg0U01BRHVNZXNZb09kM3gySlprMnVpUUR2aWtIUDAteHlISWVrRWpnOFVJdFc2M3EyUmZ3?oc=5",
+"s": "news - Mongabay",
+"d": "2026-12-03T06:45+00:00"
 }
 ],
 "364": [
+{
+"t": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
+"s": "The New York Times",
+"d": "2026-12-03T17:19+00:00"
+},
+{
+"t": "When will the Iran war end?",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XTjRqOWNCcjZZWEVzWFpJaWZuQUFWV1U0UXE4UDlkNm9nNVlQeENlUkR5UlowOGlhTjBuVmRuR2I4anpZTVZ0TWlpc0l3SmJ0NHhHVFRSMlc0dVE5VTNqcFZFUTRLZXk1MXFvNjd5cTJwSEg0VUJNYy1RRVM?oc=5",
+"s": "Center for International Policy",
+"d": "2026-12-03T19:23+00:00"
+},
 {
 "t": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
 "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5",
@@ -533,19 +545,7 @@
 "t": "US suffers heavier losses in Iran war than Pentagon says: report",
 "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFBpRmp3WXVxdEVWaTh5bkdqYUU1S2s1WDdWRDBhYnpBdkFvQWVCWnZscEpZSG1DYzFMdkdMbDdwaGdEQUFpZ0g0RnUxY1dkRzZKeWtYb2pDbUd2bHlKVEh4TXhPNEl3anFXUFZhZE5wbmlNZ3pFcWpIT1ZXYmg1RzJCM2tyLXN2Ri02WtIBkgFBVV95cUxOSXZHblJOVFlnTktvc2Q0Y292Njk4QXNmWGVoNnBCcUhmMzFGaGxjcVVCVV9feTR3MElxYWtEYkdkOEJrZTZ2dU5WQ0NvVDNQUkluMmVMMk0zLTVvbXYzLTJVc0kwTHpreVJNbVJ2SHlDZkNSR2xNNndRNkdtSVhhVXptOTk5WjZDd2FPN01QSWF4QQ?oc=5",
 "s": "The New Arab",
-"d": "2026-12-03T18:13+00:00"
-},
-{
-"t": "Live - Trump says US is ‘kicking the hell out of Iran’",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yRllyeVpYc2Nwa0dOamg2Tng0bWVvS2ZCam4zSHdpbDVjZWs1RHM0MUJNRWRJNGlmWlAyNjNtUmw1bjViUUNnbDByaHRjZ3djSWhIdy1QSnVTaWRKT2c?oc=5",
-"s": "Iran International",
-"d": "2026-12-03T18:08+00:00"
-},
-{
-"t": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
-"s": "The New York Times",
-"d": "2026-12-02T20:47+00:00"
+"d": "2026-12-03T18:14+00:00"
 }
 ],
 "368": [
@@ -568,10 +568,10 @@
 "d": "2026-12-03T18:36+00:00"
 },
 {
-"t": "Only in Iraq: Al-Zaidi and the Politics of Noble Lies",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFZydTlkS0g5MVJyd2ZhU0p5LXVqN2lsTmJGc01leUVGRzRLQTdyU3RfSjAxbkYzZ2tVa2hDbnZra1JkdkN1WDB3MC1hTUNfb0o3ZkNCazFHczJuLXJOZHhFNnZkRHRlaXRGTUtscHNxY0NPYjRCb01heWZWQW1ZM2doNERROWpsaUp0OFJWSmUzTzROWExtYU84WmHSAaIBQVVfeXFMUHB0ZEx3S0xmbHNQMTJMaXd3eWZyWFFVWkU5OXlDeUkwVHp1Sl9WczlCeGljZEIxb0RlWHZqZXRfTjBSV0Fzb3BxSElSam5PT0ZhRU5Xd3R6S1AyQTQ0ck0wUW1YblJzLWxHZnF4UTE4WWRROEt4QzloRzc3V3N2RzAteFlwaHc0aFc2Tmx4YVBsTF8weDRLYUdseTlzZjc2VG1B?oc=5",
-"s": "Middle East Monitor",
-"d": "2026-12-03T16:27+00:00"
+"t": "Is OPEC about to implode?",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSlJVYTBHMXgyczU4dGIxMDBXN0Q5SVFlRzhUNm1hT0NIOHN1bTZ6aWJyODFTVnlJZDdEYTFwTTQ3UDU4a2hhVDYzVHo1ODk0dUpCbEl0Q3lYLXJQc0xQQTg3eHFBeTBMbVBwSVNXX1NKXzZYMkd6RjM3MlNHNmFTVEZ4NEY2TWtiLTFj?oc=5",
+"s": "The Economist",
+"d": "2026-12-03T10:23+00:00"
 }
 ],
 "376": [
@@ -582,16 +582,16 @@
 "d": "2026-12-03T15:55+00:00"
 },
 {
-"t": "Race to form new Israeli governing coalition hit by ultimatum",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZWkx5TmlwMW51RnNoVk9tUU55VlBOZ2hDTlZEZ0doVUc0OTk1dUNnWFBqdklGYUNVN09vNTJrWlp1RzU2VzA1dFczdmhNbXNsZVJablU0VDVIbU0?oc=5",
-"s": "BBC",
-"d": "2026-12-03T13:51+00:00"
-},
-{
 "t": "Rights groups demand immediate UK sanctions against Israel's military officials",
 "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUUdKWnlINVB6bTlZbkJMbkR5N1RWWDRzRUVzSXoyU1N3aWItVmlYZWlqZzNPRXoyaXZCNElCZU1tMU54SWEzdElCc1cwVVhxaEZ4Q1NnUV9KMzQ1bU5qUXJEOVRFV2tyam1tUnFkd3ZsNFI1S0RhMzgzQXRhanRWbU1EeVNId2tGNDJvY3ZuX0dBQWRLMnNXTUU3Y0NWX3k5U0toMHBlb2Zidl9xUmt3TG1NUzRwZ2QwcHc?oc=5",
 "s": "Anadolu Ajansı",
 "d": "2026-12-03T16:18+00:00"
+},
+{
+"t": "Race to form new Israeli governing coalition hit by ultimatum",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZWkx5TmlwMW51RnNoVk9tUU55VlBOZ2hDTlZEZ0doVUc0OTk1dUNnWFBqdklGYUNVN09vNTJrWlp1RzU2VzA1dFczdmhNbXNsZVJablU0VDVIbU0?oc=5",
+"s": "BBC",
+"d": "2026-12-03T13:51+00:00"
 },
 {
 "t": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
@@ -608,10 +608,10 @@
 "d": "2026-12-03T16:43+00:00"
 },
 {
-"t": "The Tokyo Loophole: Why Japan’s Spy Problem Matters for Kyiv",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVVUMWxCbG1hOTRNN19SOUVJbTFIS1dMV1ZlLVNkdmtLYmpQcjBiN3RGaFdpLUlnVkdaN2YyQVhJLVVqX0xQdnJaMWhobkFQeWY0UmtINTRBVDhYd2NxSkFjVkhDTFVtdXRhNnU0TzVFZVZBVDF0ekk5Ym84WmdrRDZiNEs?oc=5",
-"s": "International Centre for Defence and Security",
-"d": "2026-12-03T13:57+00:00"
+"t": "The roots of Imperial Japan’s wartime brutality",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmdiMUpsNEtpb21TblEtX3NVTjdVQURqN3V2NFVYUmprMmN2NjZ0eFNKLXR1RGZvbnRfaHc0eVZwdW5qSHA1cHAxWlhnMnpnWVhwX1FISXVkQmVhZllaVUpJdFlsa18zV0wzcEtmRnluNFY1SS1OSVJaSG9uZXJydzdxX3N3N0ItbnV3?oc=5",
+"s": "Engelsberg Ideas",
+"d": "2026-12-03T09:30+00:00"
 },
 {
 "t": "RELEASE: Japan Foreign Minister to Meet Pacific Islands Forum Ministers to Strengthen Japan–Pacific Relations",
@@ -620,10 +620,10 @@
 "d": "2026-12-03T11:38+00:00"
 },
 {
-"t": "The roots of Imperial Japan’s wartime brutality",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmdiMUpsNEtpb21TblEtX3NVTjdVQURqN3V2NFVYUmprMmN2NjZ0eFNKLXR1RGZvbnRfaHc0eVZwdW5qSHA1cHAxWlhnMnpnWVhwX1FISXVkQmVhZllaVUpJdFlsa18zV0wzcEtmRnluNFY1SS1OSVJaSG9uZXJydzdxX3N3N0ItbnV3?oc=5",
-"s": "Engelsberg Ideas",
-"d": "2026-12-03T09:30+00:00"
+"t": "The Tokyo Loophole: Why Japan’s Spy Problem Matters for Kyiv",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVVUMWxCbG1hOTRNN19SOUVJbTFIS1dMV1ZlLVNkdmtLYmpQcjBiN3RGaFdpLUlnVkdaN2YyQVhJLVVqX0xQdnJaMWhobkFQeWY0UmtINTRBVDhYd2NxSkFjVkhDTFVtdXRhNnU0TzVFZVZBVDF0ekk5Ym84WmdrRDZiNEs?oc=5",
+"s": "International Centre for Defence and Security",
+"d": "2026-12-03T13:57+00:00"
 }
 ],
 "400": [
@@ -640,19 +640,25 @@
 "d": "2026-12-03T08:39+00:00"
 },
 {
+"t": "Vehicle accident kills 2 US soldiers in Jordan",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVW9aN3pyVi1RVUpzY0V2bl9nQlNacmh5MDU3cUYxMnp5SVJ4T09rZXVjeTZXRjZOZHFkQUxaRzF1cWN5ZFdWc3R2Ulc0Si1zRVZaQUJvYmR6UzRWYkwwUW9pQWl3OGxpODFCTUY4MkFpSVZkNnI0YjFkdFVaaURvSW1aT3dhVzdTcFF1M1BJY2dMeGs?oc=5",
+"s": "Army Times",
+"d": "2026-12-03T21:45+00:00"
+},
+{
 "t": "Jordan expresses solidarity with Syria after military training accident",
 "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jbVAyYmwyVVg2QVJyTmZyX2k5WWlxdFdtM0M1R1RNRWIwbE1ReHVkQlhIa0l0Y1ozRHZTb0daUFlJQlRzWk44ZTIyc1U?oc=5",
 "s": "سانا",
 "d": "2026-12-03T15:27+00:00"
-},
-{
-"t": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack",
-"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZWk4a1kzNXR4TWdEZUczWUxNN3NPRWhUYTJrUUh4LUxmMDZ6VGhGX2ZYcmo4ckk5eGRnSjR0eURsUmlIM3hkdjBPZDhoUTJWdjFPRlhyRTZQdC1vTWMzNUItb1hGWWI0R2xOS3gwVHlkY0dYOE8wSGJsRHAwNXEwYzhDcEVoOE9nbXcyamtOX2F4WkRfRkY5U0lvZm5nUGJ6NC1EeTYyeWZSeHllUnlobUw0ckV3N25obTJESERoZ1FadThpTUluR0ozLW8ycmE1LU1DUw?oc=5",
-"s": "Premier Christian News",
-"d": "2026-12-03T04:17+00:00"
 }
 ],
 "404": [
+{
+"t": "Estonia’s foreign minister visits Kenya, opens country's first embassy in sub-Saharan Africa",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMGRBODROTGhkX1BmOWNGWENZekpXSzVnb01ITDNGdW04OUJTNlV6RWlISVZFTlFOdEk4S0JPdUZpcmxRVzg4RDF2NEhtOVJaX0dLaDBTNEJycXFSRGVOM3FCdEEwRlBjS29VMk0yQjFieFNXWU5WbFNPeG5ia1lCTEVTUzRidEkxMFdRN2tHcm9MZWNQMEJGUXE0a1BpZ3E3bjNrb1NuZzg3X21uRlh5dUpJTG5WbUgwZ095T3B5dGxmUm1S?oc=5",
+"s": "Anadolu Ajansı",
+"d": "2026-12-03T22:48+00:00"
+},
 {
 "t": "How did Jomo Kenyatta’s Harambee policy shape Kenya’s economy after independence?",
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaXliZlg0X2FBeGJjSEMtUU5KeUZnUXR0R0kwU0lGQ29waTZQbEdXd1hEcC05aEtBYm5LU3BDZ053bjZxNlNWR0lYRk5UbVN3VTl2c1RnX2NIMGNuSmk3VjBaaHQybVJwOHh2cEpCdzBLSjhnVlRfQ1QtaWJub2xyd0N0NlRrYzh0MUNXNUptNzRqMUhXVjFEOGpqMkUyci1HVUExcWdPa3VLSnk5TGZMeg?oc=5",
@@ -660,22 +666,16 @@
 "d": "2026-12-03T12:55+00:00"
 },
 {
+"t": "After triumphant Kenya judge election to the ICC, Foreign Minister Mudavadi kills the vibe",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX2pTM1dGZExDZDZYNG81aXlzTkdqT2poZGxFY2JXU3lDRVRzRzNsdzdGUmQ0c21VZTc5MmpJUFZMa3N5UHlsdGxTa3JFNV91UjVZMjdTcmJIN3hXX1BQNHFrMUQ1MU9yVHptLTgzbFhTQl9zNjdLYlU2UGNVaS1GY0kyMkNmRnhpUnhmaVhpby16MFhFS2VCS0xsMC1UcGRraEZFaUZMNU9pM2pBLTg2UFhWQ29nY2NPTW1zTUZmN3FDVGRLTkdycw?oc=5",
+"s": "The Africa Report",
+"d": "2026-12-03T16:07+00:00"
+},
+{
 "t": "Kenya urges ICC to seek compromise with US, Russia and China to reduce court's powers",
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdm14TXNaNlNxcWVxYUdTa2xEQXNsd1VXN00tRW0yYWJ5WmlfdzlVUXE4Vl9xQ1RGbU5YTmJZTXBYQ0pxaUIwY0dFVTZJZXl2VDN4bFQ1S0NSaXdDU25VNlJCSjdFbFdIamMtWVg0dlE0YWdpVVEweWtkN1pobDZSdktSakQtZkpjT1ozYWJyenM5dUNJSmlzb1h0Z0FXR1BacXJLdEV0aEd3LWZBMGF4SGlR?oc=5",
 "s": "Middle East Eye",
 "d": "2026-12-03T13:53+00:00"
-},
-{
-"t": "𝐊𝐞𝐧𝐲𝐚 𝐭𝐨 𝐭𝐮𝐫𝐧 𝐰𝐚𝐬𝐭𝐞 𝐢𝐧𝐭𝐨 𝐰𝐞𝐚𝐥𝐭𝐡 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐧𝐞𝐰 𝐜𝐢𝐫𝐜𝐮𝐥𝐚𝐫 𝐞𝐜𝐨𝐧𝐨𝐦𝐲 𝐬𝐭𝐮𝐝𝐲 The government is stepping up efforts to transform waste management into an economic opportunity through a new st",
-"u": "https://news.google.com/rss/articles/CBMilAhBVV95cUxNMVQxdjVtRnFWaDYzeE5CTkJ3N0d3bmhKVFhrSWh6d1ZWS051REpiVEs4aC1uM3ZzVnp3aEtxQnhYSThlTVlsM181RjZmdW55V09kYUt1ZmpGRG90dXZKVXpkTk5NTHpyQllhT293aDZnemdXOGNudUlXM0d3RjJxMnd3aGUzNk1JOXJGRktBa0NyZWtRb2RLOHJmeWt6aDl0cVlTc2tNNmVIdVNWV1FUbzJGNDQtY0FXS2R2M09Hd3kwZFI3Rk9PUTFldVJZQ01IYVNHb2RjaEthNGt6X1RLa3FWOF9qUkxPSWZ2QnVXWm9NRG90dDR4clE2aGUzcjdtQjQ0ZVV5d0xsSjJnRUw2Qkx2LW9zQzJQSXhvXzJBVkRVUDBOalhRRm1reHVIRnU3cFl4TnpQNWd6ejU0NEQ1QVdDR2IwQU5DWDhZS2k3V0wtN3JzdGdXSExxcERLRjNTYjA3MUhrRU5fVXJLU1ZsNGRZM09KZTRoQ01EbEZRdXQ4eWNSQy0wNWdpVzFsWk53bDhrU0RIS3ZtXzJHeVRRanFPOXhmc2tZRHZoWlRBZkZvZ1JsT200dGNVQ3JxUkJQaF96MXJyYnV6QjRjMG1BeGxVZVo1RG9BWk13dUJ3YllTYWx2SmpibWlTNU5sbzRYcjRVYWJOVVg5cEZ1dHVyeDR5RUh3WHBJX1plY0lqZFhaMlpISlIyRFZyLTJadEpyNkhlcWZlRUlFalVqUXYwZVpCQzlMb0VLSmc4eDlPeWtNQ3hwaEx0c1Y0bkJsbV9GdEFoR1gtSVhRVGpGZHNhV0toSmt0cXFkNXlIaFBSTHQxZXhhZ2tYclNuSHE3TmZZUVlVZzZMQjFZZTJZR05vUG14Wnd1bTRvTnpLcTJCay1DLXZUN0VLTkNRLU1JSmdZbG81cmR6dGZkUnJkQ3dCNGpEMkdfaS0yR0hsZnlrbGlqQUlkSGZUb2ZkdHVuQ044N3d1NGdDaGU3bE94aXVCTTJvQkUydDhRWTFlYVVoUkRyNXhwTnU0NU5lTlF4aVAxVV9PZ3RxNzBVazh6TVkxT19ZVm04c25wdC1abXA1YkNHeDljcXFsbVpfWWEzLW9EajBKRXpMRUY2UWZtOXpUVG9HZ0E2SUI4cVFGQmRNeVgwaDc0QndBSDg3Z0V4Y2ZieUI1a3BybTVKTEJXQ1hOcVktbXBXLUczUkZKclJXNjF4bHQ5OTNPX2owcjg0ZUFxWVJ0WW5HN1FWTDNuRUJGanNPdjkta2FLMmFtczJraWxIVEx2UzRVNmpDenluQXF0SWVYTXBPcXRJcTVPZElpaXZYX0VUeTZ1OGtpTnlHV0RtbXVXUEMtcl8xVTVGcnl6MzZ2SDQ1Z2xpZ2I2VWxsNDlpOVU?oc=5",
-"s": "Facebook",
-"d": "2026-12-03T16:55+00:00"
-},
-{
-"t": "After triumphant Kenya judge election to the ICC, Foreign Minister Mudavadi kills the vibe",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX2pTM1dGZExDZDZYNG81aXlzTkdqT2poZGxFY2JXU3lDRVRzRzNsdzdGUmQ0c21VZTc5MmpJUFZMa3N5UHlsdGxTa3JFNV91UjVZMjdTcmJIN3hXX1BQNHFrMUQ1MU9yVHptLTgzbFhTQl9zNjdLYlU2UGNVaS1GY0kyMkNmRnhpUnhmaVhpby16MFhFS2VCS0xsMC1UcGRraEZFaUZMNU9pM2pBLTg2UFhWQ29nY2NPTW1zTUZmN3FDVGRLTkdycw?oc=5",
-"s": "The Africa Report",
-"d": "2026-12-03T16:05+00:00"
 }
 ],
 "408": [
@@ -698,13 +698,25 @@
 "d": "2026-12-02T05:04+00:00"
 },
 {
-"t": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObWJaWEc3ZDgxQldPN1diYi1NR0M1dm1YanYybk9NTjFkWkN2bkM3dURGbnVXWEtsdGVJTzJ5Uzh3d1VGbzNlQi01N3ZkMGRBMzJTQV9XSUdTd0VSRWdwQnFpZURSSTJ3T1ctbW50N0t2MklSWFdiR3BWZGFVWTRlRV81Q2xSS1J1dWNpNzcxTzN3UkFjdllpck54TGN4RGVwWU9VMjNsTzBnbHJqQmI1Y1h4YkVLMmxhblVhVFFvMkpxZXQ5RG5OWUVNdw?oc=5",
-"s": "The Guardian",
-"d": "2026-12-02T22:52+00:00"
+"t": "[INTERVIEW] Once North Korean missile scientist, now South Korean lawmaker",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFlPeEhKVHZEZzlaelhUZjZjUGlCV19jUy1Tb0Q3TDB0TldHSUVlblBpaDVvaXZOTW55U01sRkFKTnV4Z3oxT1QxTXN5UHRseHptcGt3NmpkY1F0Y2dpbE82QTJqb0tlajdXbnpzWXd6bV9lUDBGWG1wZHUyOHl4VHNIZVZTUW9ZNnBuYk9zN0hiVzlKZTVLaldrNEFMaVFUQk56OXBHbFZpNkVmcTQ4YURUUVp6WS1vcnJHc0szNNIBvwFBVV95cUxQVFlPeEhKVHZEZzlaelhUZjZjUGlCV19jUy1Tb0Q3TDB0TldHSUVlblBpaDVvaXZOTW55U01sRkFKTnV4Z3oxT1QxTXN5UHRseHptcGt3NmpkY1F0Y2dpbE82QTJqb0tlajdXbnpzWXd6bV9lUDBGWG1wZHUyOHl4VHNIZVZTUW9ZNnBuYk9zN0hiVzlKZTVLaldrNEFMaVFUQk56OXBHbFZpNkVmcTQ4YURUUVp6WS1vcnJHc0szNA?oc=5",
+"s": "The Korea Times",
+"d": "2026-12-03T22:00+00:00"
 }
 ],
 "410": [
+{
+"t": "[INTERVIEW] From Kim Jong-un's military university to South Korea's National Assembly",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOW8xVFpFUU1jRXA4aDhTaFlwVlA0OUF1c21jV2ZOeENSY0NRWEFhZmJsaThxU1VqNkQySm5xQlZBWjNrd0s1QncyWWw4RzB3WkFkLUJKLTlZWFphMGFMaVpzTUR0cExsN3JsWjVhaEktT3hlY21MbXllbXJhYm84UTFlcjBQWi1CT3JoS3ViYkhVMXFLdTVCTFJXSTRsN2J3UjkyYVpWSnRRRVZhcUNoTE8yeU5aaUV0eU9GNnNlaDB4aHlRWks40gHMAUFVX3lxTFBvRHdtakVYNkVseUFuRE5heERQWEdlcDBaV043UGZCVkNfNUFRbnB0czNfWjkxbUc3Sk5OeEtKeW1VR3F3X2hBUmJYVHU4bGxXZ2hpNUlSNnFXc3k1dUMta2lQaEVsanF2M1JKT1JGSnhpU2JDYnVQQ0ZLbTVoUlczSjhJWHhEbHJkZTAtWFdOX0x5ZG00VF8tcmZpYjJhQnVhUUMzVVZ0NzhiY1FVSk1ZdHVjbmdBc3Q2R20yR3dpb0g2ZzBUbHNFWUJDRg?oc=5",
+"s": "The Korea Times",
+"d": "2026-12-03T22:00+00:00"
+},
+{
+"t": "Not a bromance, but Xi-Kim visit raised eyebrows for a reason",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuSHBycjQybm53UnhDSEQ5VEVYbXhlX25Vd2dvRnNmUXFLRVdVV1hwSnFGUkhadnQ3Z1laOFJ4QjU4UG9Vb2hCZjBwalg3WlZWd2dLVG9LVmZ1M3I1WjJSSTFTcm9WZ2l2R1E?oc=5",
+"s": "Responsible Statecraft",
+"d": "2026-12-03T17:15+00:00"
+},
 {
 "t": "Victims of Hamas, Hezbollah attacks sue North Korea for alleged military support",
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTG1Pd0E3TEhiallST0ZQMjl4dHpvNFFDY3ZOa3RPNGcxZjFMUE5wVEhoVHZsb2VBbGVYZlZzaHdRc3RBdV9rek8zOUJJVi03OVNBUGtYdXBJbEZXWmJFVW1RY0w5Zm9vdk5oZGV1NjN1WVFYaEZZWlpJdHB2UkJ0R1VEdElvOXJzSGNEbGZNcmlvcWJOeUZMa0Z6c2pfWXA4cnZSb2Fld3RYbnQxTnp0eg?oc=5",
@@ -712,22 +724,10 @@
 "d": "2026-12-03T04:54+00:00"
 },
 {
-"t": "South Korea’s foreign policy reshuffle puts US alliance first",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUXdtcVlxb080LVZZNndtdG9scVRzTlVaMTVYemtud0hEdUx3OG9zMXhrOW8yU0xTWlhpelZSeE1lNm9PYzRxc3U0T19COEs4RVJwREJQNkp2eGQxWVFBV2hjVk1Yai1XWTMzRXh0WU5ZaUFVQnFTWkZiTHJqTklORnFDUHlqc2RzcGhyc1kza1NnVzlweFE?oc=5",
-"s": "Asia Times",
-"d": "2026-12-03T05:37+00:00"
-},
-{
 "t": "EU Heads of Mission meet with Trade Minister Park Jung-sung from the Ministry of Trade, Industry and Resources of the Republic of Korea",
 "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTDdXTjdLOTFqN18xT0tNZVFORDY0bmxKUTBpbnQzYzA3M0p0Z3FSeElDUnhXOHNMZW4wM250enZOUHJGb3JaWU9ibkw0QTZDRWs1VFlkdFZUVzVZUjVIbjE5c1pTNl9zZTh3RnByaXJzalg2X2syREgwekJEVF9FSWVLa2VqcGNYcWhBankybTdoTnRjZUJnTEtFYjgtVmhkUThBeDJtLVdMNkpZVGUwazNRMDVDNmp4NTcwRHJ1WDFwV3NKV0RxU2pvam9zNmJ4aHJlNVdUdW91c3FLazBEWEgwX0wwckU?oc=5",
 "s": "EEAS",
 "d": "2026-12-02T05:24+00:00"
-},
-{
-"t": "South Korea to introduce public AI service on December 15, minister says",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRzlGVW5uVGxsTDB5ZzlMaFpSOWFGRElXOXRYSmxGZTYzb3lfQ2owS2t1OG4wR0ZnZDVwTHprc3gzUlZkQVVIaFhtT2FTSF9MVWg1TDBUN0xLcFRKQVl5dzFYRUZpU0p3V2RhcUV0WTdQNm1XWkRyTWxSd2FIOFBDNlN4UDJQTVZKb0hxZHVHd1YwOHRIcVpfalNfWGRPU3BfdVhQdDV5VkxaNERpV1h4anlFajJDLUt5Sl8zTg?oc=5",
-"s": "Reuters",
-"d": "2026-12-02T02:24+00:00"
 }
 ],
 "414": [
@@ -744,16 +744,16 @@
 "d": "2026-12-03T02:51+00:00"
 },
 {
-"t": "US Army probe assigns no blame over deadly Iran strike in Kuwait",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0xPM1BwQXFjWlprVlg2VW5xUXJXM2p1MTdGRWY3UlVwemNuSmhIS1hiQUxmYS1NbC1UNW9Nd2twaHlGUXdXVE1RNXRRellQY1hGbVJIakVzc1pvazBRYkFzMUs5SHphd1BRQ1UzZzU3WGFwMWt1SGxYa0NMTlFMVjZOcGVmMnB4ZHJYUkRXUUFveHF4S3AwQ2RrNEJDbkIycExXNENqeFdpUQ?oc=5",
-"s": "Al-Monitor",
-"d": "2026-12-03T02:06+00:00"
+"t": "Army defends effort to prevent \"loss of life\" in Kuwait attack that killed 6 service members",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRi1PWVNRVjRlajdHM28yTWV5VlF6alg2aF9seVRTS09YekdEZXB3ZjFrNzhZQ3g1LVgxVFl6dzFXa1dzMFVfYVJodTVuTXROcTJXZzJWWS0wZVdtVTJqR1BidzZZWmFOR0lpOFZiLV9vdVR1QmF6NC1oeHNLSV9CVmRvSTZFZWVTbHN4VFVDeHNUdWdDUUtVd1lXVGFuaTFHMnFLRUllWnJnVURXRjNhUXZ1TTBDLWVIOXhlWGJn?oc=5",
+"s": "CBS News",
+"d": "2026-12-03T12:09+00:00"
 },
 {
-"t": "Iranian drone that killed US soldiers in Kuwait evaded US defences",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZmhjV0RJTTI1X2FmbXpNdnNaeXBXV0h3U0VvVHhmazB3M1NhTTVtamdjUWRmWTZaUHNDcUN1REFLeTdOdVUzZWFYdnFkdXBWZTFjc0lfbEdlN0FlSlZrcEZKNmZxU0JEZzgzYnQxUEtyYzgyVlNRSjlmVHVlTzZIOFVIa2NmZTM1dTRoRzBSTzVVVWpMaXZHUzJiMTBWOVVRa0d3RVZBM2tBdlBxeUtMSU04RWI5V19MN2RHQ0pR?oc=5",
-"s": "Euronews.com",
-"d": "2026-12-02T10:22+00:00"
+"t": "Army report: US air defenses failed to detect drone that killed 6 soldiers in Kuwait",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObUNiZ3A0eXFHdHZIRnVYLVY4Rk1VVEpQUTROc3Mya0otY1dIY3ZVV3dRVm9UUUE4c0FNWHhDZ0o1MndLOS1nY2dRSE4wX2pZRVBCVTVUYXlwbFVxRGxUOUluMjlpR3BLRWtNUlpiY3ByWlNmLXc1bEdhZ3F4VGFkRVBKTUNQT01NX0RORnFZYnYtcUZNY0ozSE40X3U?oc=5",
+"s": "Stars and Stripes",
+"d": "2026-12-03T11:47+00:00"
 }
 ],
 "422": [
@@ -761,7 +761,13 @@
 "t": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
 "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXQzcjdUR2I1dE9NQlROYkNESkdVSWN5RTBGZzg1dUR1VTNaVUN6eXU1Z19qSEFFUXR5WWxxZVFIWmZwTEJHckdCVFdsNUFpa2I4UlEwTnlPVnZ1bkwxc2t1V1BUT1BZT29pNzlLRmZSUlQ0RkIzdkwwT0NxTE8xMkY4a1B6T2xCaFNsamxhb3gzYTZTOUxiXzI0R2dPTF83aUx4cjFn?oc=5",
 "s": "The Guardian",
-"d": "2026-12-03T19:29+00:00"
+"d": "2026-12-03T21:11+00:00"
+},
+{
+"t": "Is Lebanon descending into instability?",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHp2QWJKNnFwdkxxWVlCWl9zSi05YnpyTWxvLWE4V3VYREtYbGNpRXZpSnhHSlRsX0laVE1fc2w0anE0bXk3U3I3aDZyc1dZLUtsRlNxckZNN3ZWeDlwWHd0UlYxbjRUbHdPY1hLX3V1TmVvU2o4SEJfN183RmJWd0djc25jSGpCMWJfbW1TbmduUjNWemZrOdIBngFBVV95cUxPdUh4U2s5SUNKSDVJLUQyLWo4OTBWdWFyczZsQVBrTjBXd1VpdkFuLU9fTGdIcWJwYlRKRG1VWFFMZ2o5TkMwNWlpSXZzQlE2TTBNWjZMX1ZHMzNOUTVaR2N2bkhTNlBHYXNadnk1cndGcEJqWkJaYUtUb2E1SGtSdU9HcTk0ZGI2dUV4VXZRQTZfRUpyd29iVUZVUHc5Zw?oc=5",
+"s": "Al Jazeera",
+"d": "2026-12-03T18:16+00:00"
 },
 {
 "t": "Lebanon court rejects bid to release Salafist cleric Ahmed al-Assir: What to know",
@@ -774,12 +780,6 @@
 "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZVZRN0t1VEJHMlhaWFcwRWMtLVU0RWtyRlI5T1JWNWhGY3I4dFZONEVoU1RwQ3JGeEJVYnZGZnR2SGVSZlExNDM0aEdVdGZwLVQyZzQyUTMwUFZYeGVmOUp4T1QzQ0xmS09kQnA5cEVDcTgtQ2xoVUQ1WDA2NWVQeGJfanJELVFVeWViSEZIcE5Oc0d2d3Jkc3JDQ1BrdDNUdFNtSXFBSnRwREZ3cnZaS1JWYThKUEpVdXc?oc=5",
 "s": "Global Arab Network",
 "d": "2026-12-03T08:40+00:00"
-},
-{
-"t": "Is Lebanon descending into instability?",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHp2QWJKNnFwdkxxWVlCWl9zSi05YnpyTWxvLWE4V3VYREtYbGNpRXZpSnhHSlRsX0laVE1fc2w0anE0bXk3U3I3aDZyc1dZLUtsRlNxckZNN3ZWeDlwWHd0UlYxbjRUbHdPY1hLX3V1TmVvU2o4SEJfN183RmJWd0djc25jSGpCMWJfbW1TbmduUjNWemZrOdIBngFBVV95cUxPdUh4U2s5SUNKSDVJLUQyLWo4OTBWdWFyczZsQVBrTjBXd1VpdkFuLU9fTGdIcWJwYlRKRG1VWFFMZ2o5TkMwNWlpSXZzQlE2TTBNWjZMX1ZHMzNOUTVaR2N2bkhTNlBHYXNadnk1cndGcEJqWkJaYUtUb2E1SGtSdU9HcTk0ZGI2dUV4VXZRQTZfRUpyd29iVUZVUHc5Zw?oc=5",
-"s": "Al Jazeera",
-"d": "2026-12-03T18:20+00:00"
 }
 ],
 "434": [
@@ -810,6 +810,12 @@
 ],
 "466": [
 {
+"t": "Breton Tech partners with Eastern Resources Management Group for Mozambique projects",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGYybFY3VFJOWlEzTkdlN0phUWNVbm1rMkRYakZlNWwzN3JhV2J2U2N5WFRQdkFXTDhKYW1OdHFmZUNVT3hNbTdWYzQ2NjdLZm4yRkZlbVF2YkIwejN4eFQ3elZyZDJpZGxmMDM0dVJTdFFVZllTcS1jb1hjOGplZWQ5TXJFSWxmdHNnaVBVU3Nqbm45STAtYnllbTJ3MXNiYzk0dm56OHlUbE9zRVdiRmZn?oc=5",
+"s": "Mining.com",
+"d": "2026-12-03T22:13+00:00"
+},
+{
 "t": "Mali, Burkina Faso, Niger: How strong are the Sahelian armies?",
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQmxGc2NLWHFXaWtHOEk2eVU5UTJqZFJqSWdtVFNKYk95aHBQNkVWZWFELVRYbW03a2xiSnRzZDdRZ0ZlaC04SFl6MGd5ZHg5QWwxYXUwS08xbkxtaXJjeDdnZFRBeWJEUTRxVGMwUDBnWV9MOXo1YnV6dmk0eWZ4TmFrZkgySGFseFM5NEdSSzdxNTFwSEVRTXY5V3FFUjg?oc=5",
 "s": "The Africa Report",
@@ -826,15 +832,15 @@
 "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRUQyaHViUDV3ZFVIQldhQ0tEcG5obDBWcVRmZmdxbnpTcFhXN2poUzAtVlZRUXhGbl9UXzZEa3lwa3Y3SzFfVllpQXg4b1Q0ZkJuSl9IUjlOalhFS0FMYkY0eGZxYmJJcksxZnd3YmIxNWJUZDRQd05ESWVNQzVQS05udTFjbFRTLXMzNVBULUs0bEhCTXhFUVRrX1QyUXVnQkNfZ1ROZ0xMUzJObjEwaHBsMXdXeE13b2NmMkVsZTkxMmpUSDNJSjFDcHE1ZkpFcDJvSU16dkpjdw?oc=5",
 "s": "Business Insider Africa",
 "d": "2026-12-03T06:58+00:00"
-},
-{
-"t": "Air Force receives seven Russian-made aircraft, including attack helicopters equipped with dual-barrel autocannons and rocket launchers, sent to Mali",
-"u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOUVHLWoySFhGMW1ZYXg2VXF4LUZrMlN5Qzl1NEVGdzFxcDZ3X3dOeVVRRVFEV2JobXpFdkRERU9uVTY2WGZ1ekZmZDJXX1VnNG9YRkhMdS1lTkI2NHVMUWR4bF9TbndqOVpQRklEbzVwc0prbXpYck1WZFlMVWVvWFp2bGFZcG9oWV9GNS1WMURZVlhtdkljLUtTSjZPai0zR3MtNDRtSVdPclVfVkZNYU1Wc2RGT0lqUXZ2Z0F6eVN5d181TkZMb2lTU0tlQmRmYmVXNEZCcFVRMnVHc1VXbXlPeUd3UWxvUWpUeEUzeUxXaHVZR3hvZkRkVzN2TnVMUllEaW5kUC1zU3hXa0NN?oc=5",
-"s": "El Cronista",
-"d": "2026-12-02T19:44+00:00"
 }
 ],
 "484": [
+{
+"t": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2dBdVZ2MlVUd0xTWkVnY1JCTWNOaklyVVJsTUxtY1pUT3c4VFJkM0IxLVRXUFQtcExDS3NOQWR4a1p4V1BNZGN2bmg5MG45UWFNbThYUGhvak5GX3JSNWp3YWp1bW1GcGNUQlZBX1ZmR3pkczRtTENNUDRDTFNKWG5EMTQzZzR6c3lfT0JJWk5KSHpWdW5NOUlTREpyZHJneWE1V1NBVXhFZ3JOTTVPOGJNTmtnR0p2cE1TQnB2UklNOVlT?oc=5",
+"s": "Reuters",
+"d": "2026-12-03T16:00+00:00"
+},
 {
 "t": "American tourist injured in crocodile attack on Mexico beach",
 "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLVZfenR1Z2FIT1pDS094bjlRWmFZOGktWDlIZ3NwcVVoc0dORk1zRlJXQXdEVF9uUmZ2X0RGY0JJRDhHX0Z0SEpqVTB4TGpzYU5MTHk3ZUwwVEx4aXQ3Z2xBWURUY2NDTlJSUWRMb3VJbVBiMTVxYVNpRTN5T2d0eDE0RnBQT2llb2lCUTIzM2tmd1h1OGN5cGFkd1E0YUlGY2V1d0NiM21jNWfSAbABQVVfeXFMTS1HVUk2QWk5RFh2OFUxTXZzdDl4RTZkTUU1SzdKSnZaemRlb0prdDk1LVZ0OEdDWnVzaHA3NzlLcUJHazB5cU0tZlRKckVxZjViRVh1SVJjSklNcDFEMnE2dHZ2Vl9vdFV3UnhhRmZzWE9iYnlqNXpHQ0kxdjZ1dWdJSXBkeFZ0cUZZd3RTbUp2UlRsOEhBenlWdjhJZi0taWcweWJETk1ldm4wLUd4R2I?oc=5",
@@ -846,12 +852,6 @@
 "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUmg2OXE0eEpnMlR0cFc5djlEMHVFZVg1bURHQ1F3RlVkcU9hZmhXMkt5eGN1Ui05M1RQa3B5RFl4N0V4R1Y0VVZzQlI1ZkdMYjNJMDBmZktUWExfdE5QZzhDSEU0bTMwV3VyU05qUnZ0U0w2SU1seXBlRnRNLWRkVkFrblZZNHpPWFN3cVhFbXpLQ0Ey0gGUAUFVX3lxTFB5UkxsZmlEa0JIMEdXS3RDbzA0ZGNQMU9MT2lLcWtjdDVlU3NJWEliZHRwUGswczN1N0JReUZwekhiZmVSZkZLeUxKcTV1LTVoZlVvQnJ5TTdDM0p5UGw2M040OXNPQU1nWGxOdU9YNlFDanRSOFBTd185STFvdDZoRnZVbjBYVElmLW1tdWl6YkVkc1Y?oc=5",
 "s": "DW.com",
 "d": "2026-12-03T19:14+00:00"
-},
-{
-"t": "The Elite Soldiers Hunting Down Mexico’s Most Dangerous Cartel Kingpins",
-"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUZ6TVhBV3haWDNYX1M1M0xCcTdkZ2RmUURRZlowNjgydWdhbEhCSVh3MlVvODdaZHFfYUV1bno3S2EwX3BuRGR1bGtEeUdnY2xPQkVJWGJqSE9kTFlIMzN5bDY1TDBNaUE1MXNnYVFtSndENVhQNXVKeW9ITExZS2ZvVG94M2M2Z19pYUlDSXR4YWxLWDMtMWlzNUlmeGFrdjBMbkZ1SDVkVERuUUE?oc=5",
-"s": "WSJ",
-"d": "2026-12-03T14:28+00:00"
 },
 {
 "t": "Mexico sets 2027 chicken import quota, raising concerns over Brazilian exports",
@@ -874,16 +874,16 @@
 "d": "2026-12-03T11:49+00:00"
 },
 {
-"t": "Norway is providing the Republic of Moldova with 6.5 million euros to reduce energy vulnerabilities",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOFBOeUVOa2RaRDFncTVHSlFoM1Z5RHlVNVVYaGJHaThCa056a1NMMGdmUGJDZzYzY19NS2xaU3NJakZMMldzMnBrc21GMmx2TVFNQkZfeEc4STRZV2t6LVZ1anY5czJrQW5nYUptVnhaVXNsZW1uZmt6NDF1cHR5UlJKUWk1SHkwVHZDSkk3X3R6U3NoNDYtNHQyYy1Yem5qWFBZWWRlYWtfUWdtNVUzTHJVODJwbGlmeFhXWmhvdnZNUENTRmsxNndn?oc=5",
-"s": "logos-pres.md",
-"d": "2026-12-03T14:05+00:00"
+"t": "Moldova Held. Do Not Read That as Reassurance.",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQW5jY0tJY0ZnU1Z1Q1BsWkx4RklGRE1CNXNfcHB2d0EyMkhkU3hGX0hubnVlYzllUDdTQzVhQzlPaUl0TTFiSjdYWWRrNXRvVGRXQWcwTzFTUDFFU056U0lfZUsxMjg1cTNHbndhX3NDWWNudHlpaUNHd052b1hFeDBnajh6Z1E?oc=5",
+"s": "Veridica.ro",
+"d": "2026-12-03T16:38+00:00"
 },
 {
-"t": "Moldova is preparing to join the EU's sanctions against Russian media",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcFRyR0lLZ0R6cXpjR1lHMjRPUVViMU1vTDNiN01nQ3NRNmNzcmFVLWR2Ql9fRU9iZEMxZTJxMWZTQUZnZG9fZXRPSWE4c0hfdHpHeGxBR3BoR0Nza21qN1Iyb2wyY3N6c0pYNngwSnNZTExqU2xza0ZRTWltVHpmQzUxN2o2Qm8yTVFCc0JaUlczSVBKa2NnMWdSOA?oc=5",
-"s": "UA.NEWS",
-"d": "2026-12-03T08:17+00:00"
+"t": "VIDEO | Claudiu Năsui, about the prospects of the Republic of Moldova's economy in 2027: Reducing the budget deficit, reducing the expenses of the Ministry of Economy by 16% and el",
+"u": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNNnFCd0VmZVRRZndGaDRub05uSEJ0X0hBS0I4N1R1OWIyWnViVmktXy1YOVV1RUZ1MTJPZ2V3U0VHNmE0SkNHcWFRZEloTDJWU3pJSGFicDAzMG5SYTZZRFN4XzNUZm1xanJQUTdLVlAzWHNvTW9SNWRnUTVPUXVLV1NLdk1wT01pU1k2VTBudC0yMUpWZHJ6WE90ZnVoV1ZDLXJpdjkxcTFQMTE4a2REYXpIdkx3dEwzczVhb3pZV3FRWmVFWHJaaVhGbkphT3JYbHlRR08yWjhsZVlzR2dUd1BmaVE2NzlZandsTWVNMWs1LXEta2ZCLXVRT0ZyV2dDaTlocDZ4aHlDYWZSczByY2V5a0ZiMTVnYjdkYXB0ekJyUm56TjM2QTFpVG1YZ0RCRnFDYkkxSGdsY0c5cWh5QlZpWTlQMTZnQUZvU0ZuNjVvSEMwWmhBWUF4Y2dmVFdDcmgw?oc=5",
+"s": "cotidianul.md",
+"d": "2026-12-02T18:21+00:00"
 }
 ],
 "512": [
@@ -906,13 +906,25 @@
 "d": "2026-12-03T14:43+00:00"
 },
 {
-"t": "Oil rises for a third day as shipping attacks increase",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMkNULUd2eC1wVlU4YmRNTGd0Z0UtaEgwMTlPR0hjMG5LdmdqTGtGVUI1WTdleGFyR29Ycjl2TjRyYjc4ck1yVW5YdjhHY3NhaDdvNHh5OUkzMXRYUHF5ZFlobk8zWWs0M3Q2VmlPdWhDV3Mya2JQWkRzejA5Qkt1M0hwMFkwN1RKVmxPU2toQ09LN0hrTlQxazc4SEc5aXB1MTNDMk5aeHRuc1nSAVpBVV95cUxOLWpxUURBNzQtZUVhYUxGcXd6TzNBV1dpQ0pZUGhfMTdtcGVRckhEeEJfYkR2OXZNSV9KVzNiMzgxbHE3VHVEMVJGMXhVZXMzUFd3LUhhTHZFQmc?oc=5",
-"s": "Oman Observer",
-"d": "2026-12-03T17:14+00:00"
+"t": "Gulf of Oman now the ‘barometer’ for global VLCC spot rates",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWnY5czZ5X01YVjRYMWZpXzZQODRLSExJVWdHeENnOG1sbC1nUzg2bnY5S1lxN0JDWlpFcDlLSUdONUtDdFdiTkFSaWR2TXZTVWRlNEZydUFEcVVGQURTRmtXdVlhaUhwbzVKY1F0NDlRblNCcjlKZE96UXd3QVpFWlItSGtEd2hVVmxvWkFxbWlSQ0tnWmVMQ3Jnb1UyZDhNbmlNbjZ2ME9hTXFt?oc=5",
+"s": "TradeWinds News",
+"d": "2026-12-02T13:01+00:00"
 }
 ],
 "562": [
+{
+"t": "Why is livestock important to Niger’s economy?",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcENhT1hYdW5XNE1CSFlqSFVnQVMwMlJKYXd1d0NhWGtIX2FDOEo2V1Q5cGw0Y3k2R3J5RlJ2aUxJUUpMSHpxTXdSUlN2LUdLejVNYk0tMHhTVEViM3hXS25FVkZ0aWRJbFlELXdWRXNxRGZwN2lSd01yVkd3Z0dWSDdIRQ?oc=5",
+"s": "Britannica",
+"d": "2026-12-03T18:40+00:00"
+},
+{
+"t": "Niger, the IMF and the Junta's Rhetoric: Pragmatism, Pressure or Posturing?",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVNxbHZQbDVQYjd3bkl0QkZhYWYxSlZzUTFlUHJNSWo4Znk5SW1iaW90eUhoZGZhYXRqblp0eG9VZzdEUWhMb054OVFxeDBCT1BaVkhFMHFOX3BxdFZSRk5lUTRwZy1VVTBjMExDcjJ5bjdNXy1rNU1XUkF1WGVPc21jdmxUaTRIUS1QTDZJWWpmMzhHV3Fn0gGXAUFVX3lxTE1ZU3FsdlBsNVBiN3duSXRCRmFhZjFKVnNRMWVQck1JajhmeTlJbWJpb3R5SGhkZmFhdGpuWnR4b1VnN0RRaExvTng5UXF4MEJPUFpWSEUwcU5fcHF0VlJGTmVRNHBnLVVVMGMwTENyMnluN01fLWs1TVdSQXVYZU9zbWN2bFRpNEhRLVBMNklZamYzOEdXcWc?oc=5",
+"s": "Modern Ghana",
+"d": "2026-12-03T17:27+00:00"
+},
 {
 "t": "Niger cleared for $203 million funding after IMF review",
 "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1MUFxMml0T3NWaGRuUGR6Umo1UzdjY2RuaXJfWTBzUjJOSTJwX1lmMFlhcFp1a09laVJBSThkbUtCU2NYaGlIc3U1VkFFY09BWHFFVHQ1UTBsM0xjOUpkZ1Z3WUg?oc=5",
@@ -924,21 +936,21 @@
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQmxGc2NLWHFXaWtHOEk2eVU5UTJqZFJqSWdtVFNKYk95aHBQNkVWZWFELVRYbW03a2xiSnRzZDdRZ0ZlaC04SFl6MGd5ZHg5QWwxYXUwS08xbkxtaXJjeDdnZFRBeWJEUTRxVGMwUDBnWV9MOXo1YnV6dmk0eWZ4TmFrZkgySGFseFM5NEdSSzdxNTFwSEVRTXY5V3FFUjg?oc=5",
 "s": "The Africa Report",
 "d": "2026-12-03T06:01+00:00"
-},
-{
-"t": "Niger, the IMF and the Junta's Rhetoric: Pragmatism, Pressure or Posturing?",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVNxbHZQbDVQYjd3bkl0QkZhYWYxSlZzUTFlUHJNSWo4Znk5SW1iaW90eUhoZGZhYXRqblp0eG9VZzdEUWhMb054OVFxeDBCT1BaVkhFMHFOX3BxdFZSRk5lUTRwZy1VVTBjMExDcjJ5bjdNXy1rNU1XUkF1WGVPc21jdmxUaTRIUS1QTDZJWWpmMzhHV3Fn0gGXAUFVX3lxTE1ZU3FsdlBsNVBiN3duSXRCRmFhZjFKVnNRMWVQck1JajhmeTlJbWJpb3R5SGhkZmFhdGpuWnR4b1VnN0RRaExvTng5UXF4MEJPUFpWSEUwcU5fcHF0VlJGTmVRNHBnLVVVMGMwTENyMnluN01fLWs1TVdSQXVYZU9zbWN2bFRpNEhRLVBMNklZamYzOEdXcWc?oc=5",
-"s": "Modern Ghana",
-"d": "2026-12-03T17:27+00:00"
-},
-{
-"t": "Global Atomic Executives Conclude Positive Visit to Niger",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWI5al8xcXI3TXRHbzBfQUFZWnBnVTZmVFlwRXNXZkptN25saDFNY2JfM3ViLVpWSXdDclNwYjh2cjdUNkZVRXZxRERlbk0tUHlDMmRVQ2NQY2tPaDVaajhRZl8zLTVCZTJZaFMzLXFfbnFZTGlaWWNaMUVaOGxVOXZNWWV3S3Ita1VkOQ?oc=5",
-"s": "Investing News Network",
-"d": "2026-12-03T00:51+00:00"
 }
 ],
 "566": [
+{
+"t": "Full list of newly promoted Nigerian Army officers: 98 senior military officers promoted to ranks of Major General and Brigadier General",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41cGFKVk9iWmpFLXlOSjVEcFhPRGpBZEh2V2Foc1hyTXZwLVJpRjJ3V3Z6VnI1cXRwNHk5OS1BZmxteWdOUUpqTmx2R2VYWlNBMVBMa1Y4SDBnamtrbVHSAWNBVV95cUxNWE9Rak02THg0VDZ2R0ZNRjROdUxRcVA2cjhwb0RDcm4tMFE1dWJvTnBWTlZENmZXR1VsYlU0UkU2dUlPNGFMT2hvU2JFeHBDelBoQ3k3MEpuV2YyV2xWcTc2X0k?oc=5",
+"s": "BBC",
+"d": "2026-12-03T18:39+00:00"
+},
+{
+"t": "Suspected Boko Haram attack kills at least nine travellers in northeast Nigeria, police say",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONko1bk5hRFR2NUZlaDkwMlljYk01UExOZG9SS080WWtpaHFKUUxVdXp2Z05jRmtqdW9uNGtBTlpaZWsyRjNTQnRLd0YyeXFnNE1hN2ZDNXU5VWo3ODhxY3dMVDJtX0p1RHNRZEhzUXhpRUZYZXJFX21qTUM4S0FveklRcWo0WG93RzZudFJyZzJnc2ZaOVIwNUtEUFJyWVNkSXB4QmgySFhzMGktTU4wbkdYcno5akJBNTdzS21GbVhOWjZScHhmTg?oc=5",
+"s": "Reuters",
+"d": "2026-12-03T13:54+00:00"
+},
 {
 "t": "UNESCO and Partners Advance Dialogue on Nigeria’s Creative Economy Policy Reform",
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ0E1MXhBU05vUHhmT0FJTWQtdVIwdGwwaU5WTTJ1cGFXNFk1Qy1uN1ZsRzgxbmhRT1daaUdmcTlPRzNDRjJhdGpocDBOUUNQV0xHOFY5VnVzM2tRMm5RV0s5YTZJcHgyMHRoVy0tc1NNTG9fc1Jjb2tvdHVYR0FJOVRDRS1qckEwUFFVQ1FUSUt1T2loYmV6dGpjVHdYaUpfT3d5anVUV1pKajlsbXg1SA?oc=5",
@@ -950,18 +962,6 @@
 "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPREI4Y3hZWnktc01GTTk0SmFqcFl3dzZza2Z1VE5RNFhvenlDMWpWbFE3NVNOT0hDWTV2d2pZR3BWQnJTc2dxZXR2TEZmVVJ1ZnFMaEFWeUhiZW9sVmpOM2k3cldWUm5RSnVjSmZ5S0k1NWZ6TnhYSlFqODBpTmFWeHA1MU9EVXcxZmJ1QnYtZzRSOEptd0tqekxhaW1mSkZDUEFpeWhHWHdKN1dOUkRTNmY2djVsa05KUjNNbHdONVBVc3VBTnlQaNIByAFBVV95cUxPREI4Y3hZWnktc01GTTk0SmFqcFl3dzZza2Z1VE5RNFhvenlDMWpWbFE3NVNOT0hDWTV2d2pZR3BWQnJTc2dxZXR2TEZmVVJ1ZnFMaEFWeUhiZW9sVmpOM2k3cldWUm5RSnVjSmZ5S0k1NWZ6TnhYSlFqODBpTmFWeHA1MU9EVXcxZmJ1QnYtZzRSOEptd0tqekxhaW1mSkZDUEFpeWhHWHdKN1dOUkRTNmY2djVsa05KUjNNbHdONVBVc3VBTnlQaA?oc=5",
 "s": "Army.mil",
 "d": "2026-12-03T16:55+00:00"
-},
-{
-"t": "Suspected Boko Haram attack kills at least nine travellers in northeast Nigeria, police say",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONko1bk5hRFR2NUZlaDkwMlljYk01UExOZG9SS080WWtpaHFKUUxVdXp2Z05jRmtqdW9uNGtBTlpaZWsyRjNTQnRLd0YyeXFnNE1hN2ZDNXU5VWo3ODhxY3dMVDJtX0p1RHNRZEhzUXhpRUZYZXJFX21qTUM4S0FveklRcWo0WG93RzZudFJyZzJnc2ZaOVIwNUtEUFJyWVNkSXB4QmgySFhzMGktTU4wbkdYcno5akJBNTdzS21GbVhOWjZScHhmTg?oc=5",
-"s": "Reuters",
-"d": "2026-12-03T13:54+00:00"
-},
-{
-"t": "Election 2027: Lee ụmụnwaanyị abụọ pụtara ịzọ ọkwa onyeisiala Nigeria",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OM2tucmd0Ri11WGtQV180ZFdDMkVYWmVQTXZ1QlZIMWhPR1dzS01mZzllUDR4X2lrNWRENzl4bFhpdG9VQ2xLb0pxY1B5TXNkZGFXU1JFeVZjcnPSAWBBVV95cUxPcUh3OGhCa2wtS2pjdDQ3Z3AzTGJKU21FQ1lnQ28wSHNHVzBVNjl3ODJwR0ZRbWlfYU9pdDBIZFdDOFZsd2hNU3ktRkQybXlxM2Zob2Mxb2pIVFgzMkJTZ2o?oc=5",
-"s": "BBC",
-"d": "2026-12-03T15:54+00:00"
 }
 ],
 "586": [
@@ -984,18 +984,24 @@
 "d": "2026-12-03T11:57+00:00"
 },
 {
-"t": "Meeting between Mikhail Mishustin and Prime Minister of the Islamic Republic of Pakistan Shehbaz Sharif",
-"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ST05CX2lidTJlTjNycnpDS0RJWjRTRVo0ZkFuN2pQd19xTW1oczlLb2dVWkUzYXFCRE5VMndPUWRFaE5lR1RLZWptcw?oc=5",
-"s": "Правительство России",
-"d": "2026-12-03T08:21+00:00"
+"t": "Pakistan says US action over Iran sanctions does not affect UBL’s domestic operations",
+"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtX0NQeVF4Szk3SDZxZVhMQzU1WWZPMGcwczVqTlBXeC0wYUQzUGdhZW9jdF9mSl9RMWJOazgtWnR4bDdUNVZtSG5BZVQ5TkkwbUE?oc=5",
+"s": "Iran International",
+"d": "2026-12-03T19:26+00:00"
 }
 ],
 "604": [
 {
 "t": "Southern Copper says Peru’s Los Chancas start hinges on removal of illegal miners",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMlBjWUdWd3haUVNhcloxOWQ3dV90SjM2RTY5YnBtY0VtWTluNWFjUzUzQkR1TDJNaHJGN3kzendOWkpIb0hmaGVVRS1xRlFSRnU5RWlYX2UydVEwSjBTbDRGdmppYWpWLVoyaEliQUkzQnNoR1h3a2owdUlpejEzN0xLV1RQZUtuQkVRRy1lVE0yNnAtZm0wTU91ZE9HZVVhNE13eWtFNW5DcFds?oc=5",
-"s": "Mining.com",
-"d": "2026-12-03T17:18+00:00"
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN2JuZXplQXdaQ1BwQW04MHdIbmxjXzNIQWd4bDBsbGVSb083MVV5d2xnUzZtcEdvazB6aEdwVkEtVzh1aVJxbTRHcC1MUFBOaWswdXpOT3ZWWms1ZzlPV2RjcjRsSlVkOF9Ha05zZVZETjlmMkhrZFNnTXlzaWlYRzdqWXhHOHZmTGJJM0R3WXZ0WTdZUm1CWWREY1UzNk0xdFhadVh5b0tLeUVlQ00yUHFjZ3BLblgzYVE?oc=5",
+"s": "Kitco",
+"d": "2026-12-03T20:33+00:00"
+},
+{
+"t": "COSCO SHIPPING Ports plans $49m Chancay upgrade",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTGtUNWFCSGhYQjJfVnduQUpJaGRNNUxPNEZIWWNGLUQtN0JZTmR0V3BlSWFRUGl6cUtXcG5vdkhrRWxYRmIwaXBtX2U1ejU3TGh1bF9kNlRUeE5MMm5MY185OUExZVZya3dpTUFQZEVFZUxWckdLRDd0N3RuOVdNMlBnYWFjY1JWX1RhbF9GVTJFaWp5UThGTEF3?oc=5",
+"s": "Port Technology",
+"d": "2026-12-03T16:01+00:00"
 },
 {
 "t": "Assistant Foreign Minister Cai Wei Attends Reception at Embassy of Peru in China for 55th Anniversary of China-Peru Diplomatic Relations_Ministry of Foreign Affairs of the People's",
@@ -1008,12 +1014,6 @@
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0xXa0xsUjJ4M2U2MXVEbjQ2R2c0NnlqaWdYcktNdC12RWhWbXlTT0pjNXFsUndYMU5Pd2JLMks3UFNabG9sOWJ0U3ZJZFhTYU1BdjFRZEtQSVQyVTIyWnEwQ1NYZEN5R185N3A1MGJCVmw4REpEYTRWc3FsaEpBRXIyV1lkNDUtYVYtUUIxUmFJMHU5UzZuMFlmeDBhUTlRcDhnOURNRlpiTEZ4QTBudGpOdlZ6bDA?oc=5",
 "s": "BNamericas",
 "d": "2026-12-02T02:06+00:00"
-},
-{
-"t": "El Niño floods ravage northern Peru as Fujimori government leaves workers and poor to fend for themselves",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfX1BjNGt3MkJRYVIwZ1pHaVpRbFpHa19sdzBrMEQ3c3FwWWpBN1FVWWIzdUpmVUZic2xvanZIZDlEUnhMUldLZUdrRDZicjFwN2hrYlJ3ZnJGYjF0QUpRWWhIODY3OUp0?oc=5",
-"s": "World Socialist Web Site",
-"d": "2026-12-02T02:32+00:00"
 }
 ],
 "608": [
@@ -1030,23 +1030,23 @@
 "d": "2026-12-03T18:03+00:00"
 },
 {
-"t": "Governance Compared: Democracy and Autocracy in Southeast Asia",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZmlOYnRkYmhGUEszc2JBdm1ITS04TWp4NXpRem5zbWtaLXRiMURLaWNXQU8zeG1mRjlOWnJFUndPVHM1YmVCcGk0Y000eENSODlzc0x4SUE1b29GNjdpTXpHMFFhLVNWWDNBVEx1eldrMlA5enUwY29uTGo5cloxTDY3MnY4LUlJX1NGUUZZenoxTFNhNVhKRmlmTVkydDJ0dXNtLVdwQ3JGLUZJ?oc=5",
-"s": "Carnegie Endowment for International Peace",
-"d": "2026-12-01T22:30+00:00"
-},
-{
 "t": "Building energy resilience in the Philippines",
 "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEZaWk96LXJXU1pkTlIxb1NxTzU0OTQyS1IxV2dneHZrc3RZM1J4cHNkNUdtaWZRb0toWWFJNzQzd3hEbEJtaTJXODdPQy1PMk42S0ZmTmtDMzQxV1pPalphOWpvWkMxVVN5bUVxaFlJem5kclNjel9QUWN5ZUFIcDZydWNuVnpGd1R3MjdPMVM?oc=5",
 "s": "Spectra by MHI",
 "d": "2026-12-02T14:00+00:00"
+},
+{
+"t": "Ranking defense leaders of the Philippines, Japan and Australia hold their first-ever virtual meeting to discuss the security situation in the Indo-Pacific Region Thursday (Dec. 3,",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc1ViWllULVk4dmpuV3dXcG91WFN3TVJpbzd2T3gwWXFiZ0RCNThNb1huODhjMk9qOS1CS2tfbnhUd3JoZUtfN0FzU2Vrd2J4UjFpWndQUGN3Q3phc1ZBYWpPbkF5bzVFOWdCRTNzZUJ5dDRPZGptT1BRTEZ4TDY4dVN1SnFva3NmOVNTSkRFbzMwVGZmR3ctdmFxcjI1eFI5LWZ0SUNHbGNySXhWUDMzbDZEUG9Oc3RWbVNfeTFIWmMwVE56eTRWdGczT3NsdkJ2Y09V?oc=5",
+"s": "Facebook",
+"d": "2026-12-03T09:53+00:00"
 }
 ],
 "616": [
 {
 "t": "Ukrainians Powering Poland’s Economy Are Starting to Leave",
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdi1hUVNMeEI0T0p4NWQtQnVOcjBuajFHeHQ1Q29vTEpseFhmY0lGVVlWTURmZmJBcVRJMzlYcXJnNDhqenlUS3kydHhzWFRhbHZheG42T09sbjdkNE9KODF6SU1OWHM2OGR1OWlsbjZ2SWZMUjJCa0FnTEpPbmZzMDJhekRtM0JISVVqaFpiNGotbks1VEw1OGpnV19YTGx0bTktX183YUFEcWRnWG4yUg?oc=5",
-"s": "Bloomberg",
+"s": "Bloomberg.com",
 "d": "2026-12-03T05:01+00:00"
 },
 {
@@ -1062,13 +1062,19 @@
 "d": "2026-12-03T13:40+00:00"
 },
 {
-"t": "Poland foils terror plot by 14-year-old radicalized online",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYmh2ZmdDY3NvdjVDM2NRVUs1bi0zN1RYWTBNNkpMdGlFTUUxaEt2NVhISGZ1QlhTbkxjZHd4aW5rLU9NVTI5Z1czOC1oRUxRWXh1Zkk5Y2Y3UjB5LXJ0NEkzV2NiVlE4OTR4V0lCRWcxYkNWQnR5dUk3WnRnTHQ2R1Izc2ZSOEVfSXdJRw?oc=5",
-"s": "TVP World",
-"d": "2026-12-03T18:10+00:00"
+"t": "Poland Intends to Build Europe’s Largest Land Army: Defense Minister",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnVuR01YS3AydDdFbGdwSXhPdlVmS054Sl9JckVYLXdDTDhEbGdWZTRSbXB2Wm9aNTRGT2ZvY2sxNXNKRmhUbTlBb1NjeXRWcW5DXzZBNHBvQnRJdFVDWVNTM1ppTTZKNFdyamo2NlhHS2dYZ282U1JDMU51Vkl5eldDVVZ1RkJFS2ZNbldrWTM0Nmh2YUtNaEdxMFBWUE5wd2VMTDQxUTZHNlNhTEY0ZjhGQ0E3Q0owSDVledIBwgFBVV95cUxOa0kxSHZGWExqSFlXeGlfcUdZVklsTk5WcWY1Y3FKclBsdEdiVGptbEhrRHFmTVo2ZXFOZnMyTFp0RFRlbDg5WlNRTWNxVFJwckJudEtsMnJPZ2tmc0haLTNmelhEUjhfbDBGeGhKUlZ4SGdMTEN4QzN4U0pBaDFFWFp3bi1BdTVFdnNXLTB5NW1PSWc5c0ZfSWtLaE5oT3pQemxsUGtVbEtmSzRZdHMxRkVsaHZSOWZ1MjFYZEtVcFVMZw?oc=5",
+"s": "Tasnim",
+"d": "2026-12-03T09:08+00:00"
 }
 ],
 "634": [
+{
+"t": "Strait of Hormuz disruption threatens Qatar insurers beyond war claims",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0dQcUY0M0JvNlFRWWJGOTJsWkt4WWxVZnY0emZIbVR3MUdkOTFXTDlITDRxUURSZVRGaWxDSTNXR1l2dWx1bzdsaFAxVmcyMTFfWlRNUGRBVWRrYXFoSjI1OUpXRFNCcXBCNkVaMzhDanZlRWdZU3VKU09zTkh1MGw2Z1RkcHlkTmFyOXo1YnhwUnVWTUI4OHJOLWd4NW9Hek9wbk9xaTI?oc=5",
+"s": "Intelligent Insurer",
+"d": "2026-12-03T16:10+00:00"
+},
 {
 "t": "Saudi Arabia, Qatar sign defence cooperation agreement",
 "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXR3TnZiODBXa1luVENwR1NkMWhqc2xldlR3VkVCdlp5WGdqdXgyZU1IdjlEMVRONDJxVGVzZzZaVVo1QmY4bllCcEhULWZERWpPZHBUbU44QmtJRVl6Ym55M2RTV2FWTXB2X2NCSFFGS0xVeGp1VXU2RHdpQ2dDUDhKVHZOVjRvb0dXemRZdGllbTdMWk9WOUVn0gGfAUFVX3lxTE1Kb3JCa1Q3Y01QQlZ5dU1tWkVBemZwWENXWDlCLTRsM0ZuOW1aTE1QbjZvSlYzMGh1eWtKdTVXMTFQcXJIcVA0bl9RRTk2ZWJDSzRuam1vYjRiZWdEYVI1elZzalZKR2ZCOUg3bGdqQUdfeGZiY2ZvMENmeEVBelVCZUpkeHl3ZWJ6RXg0S1VrZC13MHpWMFNtNHV5RXhGRQ?oc=5",
@@ -1076,13 +1082,7 @@
 "d": "2026-12-02T03:00+00:00"
 },
 {
-"t": "Strait of Hormuz disruption threatens Qatar insurers beyond war claims",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0dQcUY0M0JvNlFRWWJGOTJsWkt4WWxVZnY0emZIbVR3MUdkOTFXTDlITDRxUURSZVRGaWxDSTNXR1l2dWx1bzdsaFAxVmcyMTFfWlRNUGRBVWRrYXFoSjI1OUpXRFNCcXBCNkVaMzhDanZlRWdZU3VKU09zTkh1MGw2Z1RkcHlkTmFyOXo1YnhwUnVWTUI4OHJOLWd4NW9Hek9wbk9xaTI?oc=5",
-"s": "Intelligent Insurer",
-"d": "2026-12-03T15:19+00:00"
-},
-{
-"t": "Saudi Arabia Signs Defence Deal With Qatar, The Country It Blockaded",
+"t": "Saudi Arabia And Qatar Sign Defence Deal In Riyadh",
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyVWtfWGlLUUtiWjRiTm9tOWFzb3NVYWMtbWVSTnZCU3FsV1hPWllMQXNNR01SbHR5a2htZzIxNFAwYkUwVFhlSWFzUnA4bG13MWhjOEhyU2V0T0RMaWtpcTFaS0tvSHBIalllMm9vTGM2YUFy?oc=5",
 "s": "https://houseofsaud.com/",
 "d": "2026-12-03T10:03+00:00"
@@ -1102,22 +1102,22 @@
 "d": "2026-12-03T12:20+00:00"
 },
 {
-"t": "Romania’s left-wing labor minister signals support for switching to progressive taxation",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2ZSUXlPYzdVYUJ1NGlYLWlhQWRjVGdIY3BlaVZzaE8zV2w0TkV1RjZFVDhoWGN5a0t2RXlkVE5YT3JfWFU4WGNKSWtfcmpRSGN1VXBnMU9xRG0wZmJfeXQ0d2JlcHdGdzdmNVJWR2kxM3pOdWsxRTk3ZGx2Z1ByYjhSZ21oUDdxMHVBZ1ZXRTdmZFdpTHpsOHo3Mm12LTUxaWc?oc=5",
-"s": "Romania Insider",
-"d": "2026-12-03T07:36+00:00"
-},
-{
 "t": "Romania’s low R&D spending stirs anger in scientific community",
 "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcG54cWV5VnRpQ3FfMmVGY3pMcmJLUEExVENLTDgwTDJHRFdzNmFqWWJ1dkNiZHgweEV4dUI0QTUyTmVLOTdMTWticHktRGkwX09Nem5QVmVPTzc4eThPT2NyZXc1ckxxMHFQOV9JOGdnUmFjSnY5Zk45WWZBRkZ6Y0tmSkdjX3Z5LXcwZ0ZJSFJ5aDEw?oc=5",
 "s": "Science|Business",
 "d": "2026-12-02T15:35+00:00"
 },
 {
-"t": "Romania and Bulgaria Deepen Black Sea Security Cooperation as War Threatens Commercial Navigation",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xRkRXVlRCR0dRNzZTMGdlR0FCWEEyZWl5cUpZZExMVFlGWkdNdkR1QVFyOUFNVi1LQVMzQ0tLQ3JCUTYxLTJSS3pXQjMyVkE5ZFRDREs0dWxiaEo4aEc0dmVBLVlFMUE?oc=5",
-"s": "EU Today",
-"d": "2026-12-03T10:59+00:00"
+"t": "Romania’s left-wing labor minister signals support for switching to progressive taxation",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2ZSUXlPYzdVYUJ1NGlYLWlhQWRjVGdIY3BlaVZzaE8zV2w0TkV1RjZFVDhoWGN5a0t2RXlkVE5YT3JfWFU4WGNKSWtfcmpRSGN1VXBnMU9xRG0wZmJfeXQ0d2JlcHdGdzdmNVJWR2kxM3pOdWsxRTk3ZGx2Z1ByYjhSZ21oUDdxMHVBZ1ZXRTdmZFdpTHpsOHo3Mm12LTUxaWc?oc=5",
+"s": "Romania Insider",
+"d": "2026-12-03T07:36+00:00"
+},
+{
+"t": "Romania Seeks to Tap Greek Experience to Narrow Budget Deficit",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQamtTWHRLN3ZOM1FjRXlwdHRiejJhM0tyLWtmTlc4c1ZGZTluelRzMFE2U1hXb3c3QzVSX1pLNnBteVJJeHpkRmNVSkJHZVN5YzVmLVNCRDZDa2FVT3JieDRGUTROZWljOExfcVgySHM5RjdJRXdnSWNfZDk1OTRBWnFKWmYwaGF6d2ZyWTVJbUhrVk54WDIyaWlPczZMRlVGR2JxczdPVTc5eWJBdWlvRlZyWQ?oc=5",
+"s": "Bloomberg.com",
+"d": "2026-12-03T14:18+00:00"
 }
 ],
 "643": [
@@ -1125,7 +1125,7 @@
 "t": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
 "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVkdZRlo1UEg0bktOLWFxVU1HRnR6NlNGTUdXQ0dOdE83TVJvQkgwWkNXTXlzRnZSZXNpZ2YwRlRLRFZSWFRIZHdkWDBmV1FmUjlyT1JPYjlzZ28?oc=5",
 "s": "BBC",
-"d": "2026-12-03T16:49+00:00"
+"d": "2026-12-03T20:08+00:00"
 },
 {
 "t": "Key Indicators Reveal Russia Is Not Winning Its War Against Ukraine",
@@ -1140,13 +1140,19 @@
 "d": "2026-12-03T18:44+00:00"
 },
 {
-"t": "Russia’s war against Ukraine could spread across the globe, US warns",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHBZdVlsWV9DMTZELWZvakdENVZURldDRnh6eUYzaWV3N0M4MG1qMHZDWHRNS1FRSXI2MUtPazJ5RmZxX3JUUTdiS2ZRZEI3MndicmNWRnVSZjVXdkxzbWlYSjRaV2M0WEwzV0QwLU5XMzNoM0FSelh5QWlMc2hxVHRKM0toYjY2dG0xSkRGSzZUQQ?oc=5",
+"t": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
+"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw?oc=5",
 "s": "The Guardian",
-"d": "2026-12-02T21:56+00:00"
+"d": "2026-12-03T19:39+00:00"
 }
 ],
 "682": [
+{
+"t": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fTm9WaE1BdWdldGRWTFpJdlhiVnhjWlUxNDN5SE45a2xMSmtkVDloX295cnJZWDhOWWhzaVFQMDVNS3JpTDhPWFJkQ2NCX1lSQjdCQm1Wbk03ekE?oc=5",
+"s": "BBC",
+"d": "2026-12-03T19:10+00:00"
+},
 {
 "t": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
 "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
@@ -1157,13 +1163,7 @@
 "t": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
 "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4M1VXUU5QSjBURmczcEQwaUZxMEtkZnc4eS11dzRacngwbDhjUjh2aWdjU1R0X09qVGpLNlBRZlZrR3dhUThkbDl1VGY4SGExamJJOXhxYThkYllPbWVtWThUdnpoNExhWllPMFptdFpUYndSbVZOdndNZGdqQQ?oc=5",
 "s": "The New York Times",
-"d": "2026-12-03T19:45+00:00"
-},
-{
-"t": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MWW9zY2tFU0QzZkpnVlBBS3FNTF9YMkNCUkU1NXYwa1VkSUVfUGY4MEpJbXZQYURhWnZhbTBQR1JDOGJTNHgwSkVCS2c1Y1JfOUlyQXozSERFR2Fna0E?oc=5",
-"s": "BBC",
-"d": "2026-12-03T19:10+00:00"
+"d": "2026-12-03T16:57+00:00"
 },
 {
 "t": "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits office tower",
@@ -1180,36 +1180,36 @@
 "d": "2026-12-03T13:25+00:00"
 },
 {
+"t": "Serbia’s SNS to boycott Dec. 27 presidential election after Vucic’s call",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzU4cmpJczg1YmZGLTg4bTQ2RWpxWWhIek9kdFo4WW0zcXVlOG5vSEtMUGZLN0FPbWFCVGxXakpmLXk5UHVSZmt2WkF1WEoxeDlQeUE4bFBack1GMWZObzA2dVpwb2NadDdPcFlESFhoMXNiV2tQR1pKUmlmY2tnZVJqSWZDQkQzZHFvYV96V0dpaEZlUVdNby1HOFNzVHlmc01TOC1pSl9PSUxVakphZw?oc=5",
+"s": "Anadolu Ajansı",
+"d": "2026-12-03T21:35+00:00"
+},
+{
+"t": "How Serbia’s youth fought back – and won",
+"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZUjlxYXc5TE5zd2U2UFZyVVA1dVhlM2syeTlvV2MycW5qY2RRZDRNY21ZVDZuYUFxbVczUU1xcEJFc2xsYlpMV24wd3hSZnZ4?oc=5",
+"s": "Le Monde diplomatique - English edition",
+"d": "2026-12-03T19:31+00:00"
+},
+{
 "t": "Serbia's NIS asks for new U.S. sanctions waiver",
 "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWnkza1pGSTlOX2pwUlpycFdwZHItakpqdU1jck5UV2RiMXZnZlMzdTlNR0FhdDBEeG80cXhkZ1pqSmZhRFhyNzhncHpBX3ZTV0xkWllHemJicjNkbnlxdGt1cWpyNlUyR3I2RUZzTVlJWk90S1lIMXhFVDAyUnUxMTF2cUg?oc=5",
 "s": "SeeNews",
 "d": "2026-12-03T11:28+00:00"
-},
-{
-"t": "Serbia's Russian-owned NIS oil firm seeks US sanctions waiver extension",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRUxlVXhOMC1WYkwxSHVETkl2MVZuemw1NThLbjBYVVB1ZUsxd1VFLTdXaUlKQ0Y0WDhfRW5pbVlqUHF6N2lsZDNwVENoZmF1VjZscnRzNk5WYVFCWmZnazBlTDFWNTZzOFotbW9uT05EenVPUnMxY0wxT0VIMjdmcVJ1dmwxQjJ6UkFoQmcxeGdZaDJUeDFRaDE1ckNKQlBhOHh4c1pUZGp2d3B5TTJyVS01ZUdfNUxXWVlnV3FQYw?oc=5",
-"s": "Reuters",
-"d": "2026-12-03T08:50+00:00"
-},
-{
-"t": "Serbia after Vučić: A new political chapter and prospects for Serbia’s European future",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWnJNQ3BfckRFbnVQX2N5THVzYVgwUTZKU05Xb1ROUG8yR0pyQVVrZ2syenFHaVBKUGM3UW4wMElwWjJVem1HSHptRC03SWhiN0hFYVdGN050Qm1zclI2ekw2ZmFTSFd0aG9mNDV2UV9HZGlZclNacU1LX0FBd3YtQ3d0OEkyX1JDQmVlektwbXMtX1lfVGZtWXJDaWgydGRCQVBjcklKWHNwbHhieUthOVYwMmx2bnVX?oc=5",
-"s": "CEPS",
-"d": "2026-12-02T02:38+00:00"
 }
 ],
 "706": [
+{
+"t": "Trump carrying out most intensive US aerial campaign in Somalia's history",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSXdVaTFrMVkxZjBOd2FXOGVfdkx2VlFjYkpFaGY0ZWNzd2pNTG1OTmJ1UWVqUGFlc0R0UGtoQURUUGR2U2IwT2s0cEVRZWEwZXh3Z1p5UW0wcXlpNGpmSFRTV211NVFrWGs0Z1M0cUQwanNwRG84dDVsLVpMV2VYaDdyYnZWVG8?oc=5",
+"s": "Sky News",
+"d": "2026-12-02T13:16+00:00"
+},
 {
 "t": "Somalia Expels UAE Ambassador: Port Deals and Sudan War Fuel a Regional Power Struggle",
 "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83ZS1nNzhZY3FUb05UbjctY3lmSjZYLUVSMWgtR3RIX1Q2QWF6SXN6R09GYm56aUFlemcySVBKUkxmVzVKRHVzVHM3ZllKS3ZBQ3gzOFd0RDFnWk11WmFSLVR6SW1BT3ZaaXc?oc=5",
 "s": "Savage Minds | Substack",
 "d": "2026-12-03T12:02+00:00"
-},
-{
-"t": "Former president warns political greed threatens to tear Somalia apart",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNG1oaGplTmlzbWdwVGNWT2NhZ0FweDR0VTFVSzdWWWZoeE5BVnlTRmgycUw5MGdYaW9uMUpMS2gzaW9oeE1pZVJTZGxQSmZFS0ZjMDhFeVprQXR2NmQwekRvZU5oNW0xaUJ0cUM0SHAtd05GX0drMUpFaTJkNndoQVhIY3ZPbXI1R0tBSk0wRzg1SjFEajF0WS1KR3U2MFRoZVZ0Slh5UzdiMWlEa08xYg?oc=5",
-"s": "Somali Guardian",
-"d": "2026-12-03T16:38+00:00"
 },
 {
 "t": "Somalia’s Tourism Minister Attends OIC Tourism Ministers’ Meeting in Qatar",
@@ -1218,13 +1218,19 @@
 "d": "2026-12-03T12:32+00:00"
 },
 {
-"t": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSmFQTWxTeFhHckRmMTM0UUNWLUQyN3pRODdWQnh3aTJDeldVbXFRTEVQWTNwTWQ0RTdISVpOU01oWUdlSzd0NHBlam4wSW5kZGtZLU5BMEdPR0VmY3lXSnRBUmVwRkdWZFc5dEhZVGEzdW5ydEY1Y3MzbG5ySUlaa1R2U3hnZm5WWDhFbWtUcE5wM25oSHNBeS13MUllMThJckdodzVPcTZJWlXSAbABQVVfeXFMTl9JcWtkejJ1eVFBVWYzVnZNbTQtZWJtUmtvQ1BkN3ZkQ005Z1ZGNHRITUxuZFU4b2tScjZEbC1uRzVoUnQyMDlQUWUtamhMRklRYnc0WDFhd01jc3g0aHJpUDdjM1BUWEVlZDRxalFPZ2pqNTlqdjhzLTF5YllTMVNlOVhYaEllaFllVmhaeGdDRjlkWS0yX0N0U0Y2eW4xb2NLdDh5cE9sejF5VkhzU00?oc=5",
-"s": "Al Jazeera",
-"d": "2026-12-03T00:22+00:00"
+"t": "Somalia denies plans to sell Paris embassy after former PM raises alarm",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT3Y1eS1zY2ZJeHJsd3BnbHZjcklobFN6R0NLSGdFc0F2bmgwb3A2LW5ZYkJ6eElENkZJZkFITTBLclBjRWZsME92ODZrUUo5N2hNMnE1Uno5Q0NaZ252VHEyV0lNXy11LWVsUjhBcm9DQVVRakpZOXk1N1hfNXFiZnZCM1NBSURSRlg3ZXhvYlR2UGY2UzJjNE5jaUtVdlhoZ2NBZjdkOWNPeF9OdkNPeVp3NFQtQml6RlRyQUN4aw?oc=5",
+"s": "Hiiraan Online",
+"d": "2026-12-03T22:26+00:00"
 }
 ],
 "710": [
+{
+"t": "Draft Amended B-BBEE Regulations Propose Reporting Relief For Public Bodies And Extend Duration Of Investigations By The B-BBEE Commission",
+"u": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNcnBZTDdLZzJiQ25TQjZpQ21XYnRLNm44MEJXMHJnZW9CMVdfODJDVUUtdmRzVU1XajlWOVdHSm95blBQOW5fZmEtLXFmQlJPYnBOaWh4NFppQXFla0ZnZ1g4Uk1iZ3VGdmtZRXllZ3NkR25pWmdRVll4MkpFa0Z4R0J2NTJoa0UyUFVROGhDSjU1eUJMZG1BQldtZFN4dF9MMjNFZ0dIaUxTNl9jQTBfTnRkTEJpQUo0U1F3T0NQR3U4bi1rYzF4MFpZRkFUT1FoaW0zdmloMWptbzY4YnM5ZmRVVjkwLVkzVm5aVzk0cEw3cjVMWGQ4SEZ0SGpKTXRsb256VU1YRFFHbXJxMUp3V3lqWGhwZXJUcDlZSmNpeG1PbGxPTXBVLXZGaVBHVDcxdjlhUU1HdloyQQ?oc=5",
+"s": "Legal 500",
+"d": "2026-12-03T20:19+00:00"
+},
 {
 "t": "South Africa celebrates 30 years of partnerships with Germany, EU",
 "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWGRrTGtLWGRWSmc1UGtVVjVmM0trXzhtWkFCM0MzOXhEcHEtWkptLUxHd1NPcUF4NVQxSnJRa0pkU2tBYUhlX2cxNFpaUXRuZ1M1WkU1bVNuQl9OdlI4RUhWRk1fUlN5Y1U2YzdKMGV1ekNJSXZsaGVPLUk2bjZHdEY4QTJNOTROQ2tTUTBiWDNJX0lrNVViQnVDOEpGN1dNeThMbE43WlZheU95N1drRk5qMkJxc3ZlRTI1Z3VmdVRkeG9JS2V0VFcwS29QRkFvdDVRLVhFNWhhQQ?oc=5",
@@ -1238,30 +1244,24 @@
 "d": "2026-12-03T12:59+00:00"
 },
 {
-"t": "Under Pressure: Tackling South Africa’s Water Supply and Sanitation Crisis",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObVNBNGxLTFR1WHlvNEdUNE1GbkRhZzBodU9Ya2JGRk1KWEs2d1cyamZFaFZIbDdfWXdxYUEyQ0xDOXYxUDllUGRlbW56N0FyamZqZmZkLTl2SWNXWU16a18zSVZ5SU11eElBMk1SN0Z5ZUNwN0dfS3pxTDZaaFYwZXB2SExFUVpqWWtiQ2lQb1FIMWc5c0ZZblFwYjJWVVhLaXd6MUJXdFowMl9walNlUm9GOGw?oc=5",
-"s": "ReliefWeb",
-"d": "2026-12-03T06:44+00:00"
-},
-{
-"t": "Water crisis costs Africa’s largest economy 2.3% of its GDP as household supply disruptions nearly double in 17 years",
-"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaEM3MDg4dmpUeWFWYXVhQjdtZ3pOQjlvZmhWUDBRSHFwSVJKY0lPMURJM0h1RjlnUXBpdVByZmtFN1RiZzQzQWt2OUlkaVJsQmh2eFVXdFhvd2xIOUpXZkkteVMxX2doTlBodGJacUgtaGJHY3E4VHM0cXd0cE1hSE5kVVNZcUxya3RqdGVESDQ5LTFWVkpybmhSR2tkYkRzX1d4b1Z4SXFYZWpJX0JONEI1eVE2RWhYTExrb294X1A4Y0Vza0tEakVLNWMzUQ?oc=5",
-"s": "Business Insider Africa",
-"d": "2026-12-03T07:16+00:00"
+"t": "Protect households, not fossil fuel subsidies: A fairer path for South Africa",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzYwbTNaa1l6dFVoMTFyOWZTb2ZhQ21OcWhTSVEzcGhtZ1Vjd2cyMVdoSW11U00yTjBGWVl4M1htSGhfMDRVeG9kdnlpVHljN2hyUEh1b3BoQjY1bkFyMC0wVmJZU0xoQTMtQVFYQlVCUWR5VVVhdEI5dmM1cWZ0djBTckpKcUxEa0JZbFhTSkJ2QVkzS3FvRzJQVUtOOHNlSl8yWTFkX2hzbnJrWVZuSVk4eWMyNnF4NjB3?oc=5",
+"s": "Mail & Guardian",
+"d": "2026-12-03T21:12+00:00"
 }
 ],
 "728": [
-{
-"t": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSmFQTWxTeFhHckRmMTM0UUNWLUQyN3pRODdWQnh3aTJDeldVbXFRTEVQWTNwTWQ0RTdISVpOU01oWUdlSzd0NHBlam4wSW5kZGtZLU5BMEdPR0VmY3lXSnRBUmVwRkdWZFc5dEhZVGEzdW5ydEY1Y3MzbG5ySUlaa1R2U3hnZm5WWDhFbWtUcE5wM25oSHNBeS13MUllMThJckdodzVPcTZJWlXSAbABQVVfeXFMTl9JcWtkejJ1eVFBVWYzVnZNbTQtZWJtUmtvQ1BkN3ZkQ005Z1ZGNHRITUxuZFU4b2tScjZEbC1uRzVoUnQyMDlQUWUtamhMRklRYnc0WDFhd01jc3g0aHJpUDdjM1BUWEVlZDRxalFPZ2pqNTlqdjhzLTF5YllTMVNlOVhYaEllaFllVmhaeGdDRjlkWS0yX0N0U0Y2eW4xb2NLdDh5cE9sejF5VkhzU00?oc=5",
-"s": "Al Jazeera",
-"d": "2026-12-03T00:22+00:00"
-},
 {
 "t": "UN chief warns of famine risk in Horn of Africa",
 "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUkFMVDFTbjBlQ1ZtVWR3Nl8tZWV5YUxoSXhncjlYdFhTTUcxckpMdy1TOEptZlJ1ZEM3WEloRi1xc1lDQ0EtaHpfbXVVeFRnWks2bDdzYVgzSnpkVm1TdHBMbXZWWlNZTm5Wa1RRTExjMTVoZHYzMWVhWEFjNkxHSXlmb3Q?oc=5",
 "s": "Morning Star | The People’s Daily",
 "d": "2026-12-03T19:08+00:00"
+},
+{
+"t": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSmFQTWxTeFhHckRmMTM0UUNWLUQyN3pRODdWQnh3aTJDeldVbXFRTEVQWTNwTWQ0RTdISVpOU01oWUdlSzd0NHBlam4wSW5kZGtZLU5BMEdPR0VmY3lXSnRBUmVwRkdWZFc5dEhZVGEzdW5ydEY1Y3MzbG5ySUlaa1R2U3hnZm5WWDhFbWtUcE5wM25oSHNBeS13MUllMThJckdodzVPcTZJWlXSAbABQVVfeXFMTl9JcWtkejJ1eVFBVWYzVnZNbTQtZWJtUmtvQ1BkN3ZkQ005Z1ZGNHRITUxuZFU4b2tScjZEbC1uRzVoUnQyMDlQUWUtamhMRklRYnc0WDFhd01jc3g0aHJpUDdjM1BUWEVlZDRxalFPZ2pqNTlqdjhzLTF5YllTMVNlOVhYaEllaFllVmhaeGdDRjlkWS0yX0N0U0Y2eW4xb2NLdDh5cE9sejF5VkhzU00?oc=5",
+"s": "Al Jazeera",
+"d": "2026-12-03T00:22+00:00"
 },
 {
 "t": "The convergence of the 2026-27 El Niño and conflict on acute food insecurity",
@@ -1270,10 +1270,10 @@
 "d": "2026-12-03T06:33+00:00"
 },
 {
-"t": "Swedish court to rule on Lundin’s South Sudan oil war crimes case in February 2027",
-"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXFkYWdpR2JJdXFCeG9kZWNHc213dkZ0WnZGQTc1ZEJrTHA1RFhKdVYzOU5rbUdvb0NaTFhDX04tcUg5bElVeXQ1SkZ6MEdvSWdkRGlIbXRKVFFMR1g4ZFVPSUFLeDd1cHZSSzY1M2NuUWcwNl90VzhSSFdMYUhUVS1BNjlPMld6ZXIyQ2prVFR5cXpxa0dTUXJidFl6NER4cS1nMmpJNE0wcWk4N1E?oc=5",
-"s": "Sudans Post",
-"d": "2026-12-03T10:13+00:00"
+"t": "United Nations chief warns of famine risk in Horn of Africa, seeks $2.8 billion in aid",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUzJsdFVSR1FTQU1yM3FQdGx5NFNFRzZZSXVLOW1CblQ3MUQ5NE91ajlpMks4N1c1S3FPV1VFRm1Ec2F2bVJrQkVZSS1wazhPblZiZTg5N2xYY19zUHVGWTFiOHhhTDF1eW5NbENZX0lmdzhvX0MwWk1MeDFTMTRRbS04NG9GTERyaDJaVUNxcHJ4bVZmSW9Ub9IBngFBVV95cUxNdzdneTVDSnZvS0dPZDBjZndSLTgyS2dXN0tBRmt2UUZndkw5ZmZiRnlXMERMRHRsYTA3T0hUaFFaOERfQUtIa003dFNpWkdBU01rTzRYc2VnNnZkdTdIMzFQUENfUzYwYXpuQklMSUcwT1pPSFJ5d1YxeDFld1MyMXlHZjc4am96UVRZYzNvZ2RPSmF6eXQwRU9rb0Itdw?oc=5",
+"s": "ABC News - Breaking News, Latest News and Videos",
+"d": "2026-12-03T08:48+00:00"
 }
 ],
 "729": [
@@ -1296,24 +1296,24 @@
 "d": "2026-12-03T17:36+00:00"
 },
 {
-"t": "Sudan welcomes UAE exit from group seeking to end country's civil war",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjBYNVJBMWFHRmRyWi1qLUl1NTZBbnpieVQtUHNkQThnR3ozS3JrX1VFOUotMFNGNERxbnBFQ2tWYkhibWtPSk9YajQ4c0NZOFZTdmJjU21jaEx5YUZ2Z0stVTRpT0ZpdzdaMURzQmFGZEgyZnF4X291TGhaTmpLeXJhTUZuT0lVc0Y1d1JWZ0lUMWVxVHF2NGlCTG1nX3pvS1pDdG9tTFUwV2c?oc=5",
-"s": "RFI",
-"d": "2026-12-03T15:58+00:00"
+"t": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWXzVjWno5Y080MXBBZnpia2h2b3BLdkRzLWdNa2cwTUJVVFRXNHYxTy14V0l5dTFMXzFQd1BqaE5LS1k2azQxWkJ0N19Bd1p2WUZ2MlViOA?oc=5",
+"s": "Welcome to the United Nations",
+"d": "2026-12-03T21:23+00:00"
 }
 ],
 "760": [
+{
+"t": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fTm9WaE1BdWdldGRWTFpJdlhiVnhjWlUxNDN5SE45a2xMSmtkVDloX295cnJZWDhOWWhzaVFQMDVNS3JpTDhPWFJkQ2NCX1lSQjdCQm1Wbk03ekE?oc=5",
+"s": "BBC",
+"d": "2026-12-03T19:10+00:00"
+},
 {
 "t": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
 "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUnREcEx1eFVwSkp3dUstNGlENmRBRUxrYmtGN0hPYktfOXEyb2lIUmE2Qjh4OWVFZXpFQTBjNFF1d1ZpcHRwQzJSUFRvdWd0WjVnM1FWWC1JSEJIaHFyLUd4VUl4VWRsZmFlUnlBenpYNnE4MXVfRUFYalkzR2VFUW12VmhVeVdzSFhQV3FyekNhQkdsN2t5cmVEUkIyZnZRQ05vbVVfZTFWQ242N0lJQ1I0Qjh3TnZNUFBRYmNIRUxwTVk?oc=5",
 "s": "France 24",
 "d": "2026-12-03T18:29+00:00"
-},
-{
-"t": "Two years on: How Europeans can help Syria’s transition hold",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNXzlrUHMxVlF2aFJlbllDV3VIR3lrY1RWVU1oNG9IMzhWSTJuU3J5b1dnMkJzWEt6WHJ6Y1BZWHdPbWhoRGppWXBOUnFWRlhMNDFwdWZqdnZiQU8xQlRDS0d6UndNWmZGZzJvelc0RGhLdjJ6WUNpcVZ4NmlybVJ1NXRtSm1tS2VZdkIw0gGQAUFVX3lxTE5lYkNOVWZSTDdXN2xwT1lhTVVmX0hHX3RUMjFXSlNmNzYxWmhBZUZGN0JTdE9DbE92cjJ4eFBEZU1YWV95VlNUOWNCYjd1N3d4aDMweTNrcW1oenUyNDlmUU8ydWRNaGdLQW9PNFVsemlRY1JfUnY2d3hHNk1tNnZNUUJQdnR4S01jVnhyelJpQQ?oc=5",
-"s": "European Council on Foreign Relations",
-"d": "2026-12-03T13:33+00:00"
 },
 {
 "t": "EU commits €175 million in humanitarian aid for Syria in 2027",
@@ -1322,10 +1322,10 @@
 "d": "2026-12-03T10:49+00:00"
 },
 {
-"t": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MWW9zY2tFU0QzZkpnVlBBS3FNTF9YMkNCUkU1NXYwa1VkSUVfUGY4MEpJbXZQYURhWnZhbTBQR1JDOGJTNHgwSkVCS2c1Y1JfOUlyQXozSERFR2Fna0E?oc=5",
-"s": "BBC",
-"d": "2026-12-03T19:10+00:00"
+"t": "Two years on: How Europeans can help Syria’s transition hold",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNXzlrUHMxVlF2aFJlbllDV3VIR3lrY1RWVU1oNG9IMzhWSTJuU3J5b1dnMkJzWEt6WHJ6Y1BZWHdPbWhoRGppWXBOUnFWRlhMNDFwdWZqdnZiQU8xQlRDS0d6UndNWmZGZzJvelc0RGhLdjJ6WUNpcVZ4NmlybVJ1NXRtSm1tS2VZdkIw0gGQAUFVX3lxTE5lYkNOVWZSTDdXN2xwT1lhTVVmX0hHX3RUMjFXSlNmNzYxWmhBZUZGN0JTdE9DbE92cjJ4eFBEZU1YWV95VlNUOWNCYjd1N3d4aDMweTNrcW1oenUyNDlmUU8ydWRNaGdLQW9PNFVsemlRY1JfUnY2d3hHNk1tNnZNUUJQdnR4S01jVnhyelJpQQ?oc=5",
+"s": "European Council on Foreign Relations",
+"d": "2026-12-03T13:33+00:00"
 }
 ],
 "784": [
@@ -1336,22 +1336,22 @@
 "d": "2026-12-03T18:28+00:00"
 },
 {
-"t": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSVRlUWgzdnZXYm9qN2RZbXlFUWotN3RRY1pyVGh3bVlpaktTcVgxeV9udlVNWmxuVDVENTNVbjBsY0xEMWRScDcwYzVQR0xfampKRkJGVElNck1lUVNwaGRCWVRsRHlLNVFfbVctTTBPdW9lQXhLQzRhek02OC1CYlhqcVU1cWFuTEN3VlBETmFCV2JrRl9UNE41aGI5NlB2Mkk2QWtDSjR5LUZDbEVCedIBtgFBVV95cUxQVXFlMFFYQzhKQmYtSVVNYk1CXzZkNW1tdmpLTFBKMnZyNERxSUdNcE04Qnl0bFpnNVBIMlhMZlpuQnYyVVlvSVlaV1ZLVl9vdS1RYWhPYVJKYjlGMnE2c1Q4R1FNSzNseFZOVW1RV01qbVB5SFVuTzRJcTZJc2NSSUxmZGctQ2EtbW90b29RWTF6M0NFMEt3ZTlsSjkxeTlCT21lSHBmdnQzSUVKdWtjY2QxRU50QQ?oc=5",
-"s": "Al Jazeera",
-"d": "2026-12-03T16:47+00:00"
-},
-{
-"t": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4M1VXUU5QSjBURmczcEQwaUZxMEtkZnc4eS11dzRacngwbDhjUjh2aWdjU1R0X09qVGpLNlBRZlZrR3dhUThkbDl1VGY4SGExamJJOXhxYThkYllPbWVtWThUdnpoNExhWllPMFptdFpUYndSbVZOdndNZGdqQQ?oc=5",
-"s": "The New York Times",
-"d": "2026-12-03T19:45+00:00"
+"t": "UK ‘blocking Emirati diplomat’s bid’ for UN secretary-general",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNDIyNzM5aEw1S1dSLXBHRGtieTZJR3gxamkwc3c2YTBPbEZQMEhBOFAyTjBnem9BazZpa3VEOVpEX0hrUDlHVmotZEI2NWc2OHpIY2V1eTNBcWI2ZzYybTBTbEZOTjNKVnVNZkdkTy1GVDBxcVQtTDV2X2UtNXhqRUhSU2tsWHAwckU1ZVpDeWVQbUVKRGwwd19BUVhOYnNsMngtOUdzQkJkUU5nMVlBbA?oc=5",
+"s": "The Times",
+"d": "2026-12-03T18:45+00:00"
 },
 {
 "t": "UAE pulls out of Sudan peace group as efforts to end war falter",
 "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5",
 "s": "Reuters",
 "d": "2026-12-03T07:32+00:00"
+},
+{
+"t": "Sudan welcomes UAE exit from group seeking to end country's civil war",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjBYNVJBMWFHRmRyWi1qLUl1NTZBbnpieVQtUHNkQThnR3ozS3JrX1VFOUotMFNGNERxbnBFQ2tWYkhibWtPSk9YajQ4c0NZOFZTdmJjU21jaEx5YUZ2Z0stVTRpT0ZpdzdaMURzQmFGZEgyZnF4X291TGhaTmpLeXJhTUZuT0lVc0Y1d1JWZ0lUMWVxVHF2NGlCTG1nX3pvS1pDdG9tTFUwV2c?oc=5",
+"s": "RFI",
+"d": "2026-12-03T15:58+00:00"
 }
 ],
 "792": [
@@ -1368,19 +1368,25 @@
 "d": "2026-12-02T17:49+00:00"
 },
 {
-"t": "Former economy chief puts Turkey fund scandal’s cost at $245 billion",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHp6WXR2OXp5SEpTTEJkSzRhUWZMOGJKMTdmVERwMEpDVWRuNE5ILTI4ZHgxUTJDZzhUaTkwX21sdTNJejJXcEpYc3RYU2JCa25PWWJvUE0tVEFsZko1Y1g0MVRqLS1xUXJaQ2ZjeE5ZcF8xVnpqeTl3dm5yMUZfYm9tWUFGREtnU1o2cVdMSnBPZ0RkMHdkU29QeVRuTHpQTTZXd04taERaZmZt0gGyAUFVX3lxTE0zbEEweVd1a2d3N2Nfc2duMHQ2bWJJNzFNZm5wdkhWS01pdER0TXFGSjVvQURlbm5Cb2VYR2Nkd3IzR3lXblFoUzE4bGZLdHkwZW9URHRTRVJPZ1BkU3paWjY3MDE3RG85YU1CMXI2ZktpejZXOVV0UjF4WUhWaml0bWYwWWVoM3VfMXJNOEpvRVBWRkJMYlp1aW5WcGNUS3ViRVNLYlFHYmJraVpxdlppNUE?oc=5",
-"s": "Turkish Minute",
-"d": "2026-12-03T13:54+00:00"
-},
-{
 "t": "The Pentagon confirms that Turkey has inspected 6 F-35s",
 "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQU1wR1lfem1Ray0zeXc2X1dYSzE3bFJac0s5Wm9xaFRDeW1iWWw1bnUzV0kzeGRxc015dHVsXzJSSFR1dUowczVxS3puNUZLSm5QX011N2kyZE8tOGZoNFFDRHhfUWdIQm9CSHllTmhwLTAyMGUtWE01MmRrcWUycEVuWFlmOUxZdDFDWEVWcjlaSTZmRnhvYU1UR0RrRmJJdDZ6cmxBNzlhX0tULXZXX0ZLTnpXendO?oc=5",
 "s": "eKathimerini.com",
 "d": "2026-12-03T19:15+00:00"
+},
+{
+"t": "Former economy chief puts Turkey fund scandal’s cost at $245 billion",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHp6WXR2OXp5SEpTTEJkSzRhUWZMOGJKMTdmVERwMEpDVWRuNE5ILTI4ZHgxUTJDZzhUaTkwX21sdTNJejJXcEpYc3RYU2JCa25PWWJvUE0tVEFsZko1Y1g0MVRqLS1xUXJaQ2ZjeE5ZcF8xVnpqeTl3dm5yMUZfYm9tWUFGREtnU1o2cVdMSnBPZ0RkMHdkU29QeVRuTHpQTTZXd04taERaZmZt0gGyAUFVX3lxTE0zbEEweVd1a2d3N2Nfc2duMHQ2bWJJNzFNZm5wdkhWS01pdER0TXFGSjVvQURlbm5Cb2VYR2Nkd3IzR3lXblFoUzE4bGZLdHkwZW9URHRTRVJPZ1BkU3paWjY3MDE3RG85YU1CMXI2ZktpejZXOVV0UjF4WUhWaml0bWYwWWVoM3VfMXJNOEpvRVBWRkJMYlp1aW5WcGNUS3ViRVNLYlFHYmJraVpxdlppNUE?oc=5",
+"s": "Turkish Minute",
+"d": "2026-12-03T13:54+00:00"
 }
 ],
 "804": [
+{
+"t": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
+"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw?oc=5",
+"s": "The Guardian",
+"d": "2026-12-03T19:39+00:00"
+},
 {
 "t": "Key Indicators Reveal Russia Is Not Winning Its War Against Ukraine",
 "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYWxBS0lSMHp3LVNHMEpYd2NhZ09BeVZTYzlDb2pxWWpPZ1YybFhvM1Uyc2ZveHExNEV5UTRtWnlVUDVLTnljOFRFMlJXM3Aya0hWWm1PMXNiUE40Ynd1UzdqSUxpSVZ1UURUZGdDTDN6QXZ2MUhXSFlGYWVjVEdLYlc4aDlyeUVncy01Y3JadHJaeF93bHU5YjVzWDRROTJ5bXRfRzhobzZtd3YtOG5SRG1DMzFnQlB6VldOcE5BQ0s?oc=5",
@@ -1388,22 +1394,16 @@
 "d": "2026-12-03T16:33+00:00"
 },
 {
+"t": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVkdZRlo1UEg0bktOLWFxVU1HRnR6NlNGTUdXQ0dOdE83TVJvQkgwWkNXTXlzRnZSZXNpZ2YwRlRLRFZSWFRIZHdkWDBmV1FmUjlyT1JPYjlzZ28?oc=5",
+"s": "BBC",
+"d": "2026-12-03T20:08+00:00"
+},
+{
 "t": "Four killed in Russian attack on Kyiv shopping centre",
 "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXg3c3RKUDVwV0RSZGRmNHQxZW1CcEdhNVcxRmdFcnJiRDFxQTl5amUyZGl5VThyZVg1VkFXMVo1ZjhTSlp3SDdmVmhQRjFPTkV0dTUzT21wck1QcmtEWnQxemJ5azRiWnJkeTVwZnVEbE9XRmJfM09xTFFLVldlWHFfVlRDSTdmdUlLSm1xS1I0bHo5VjNjcWR30gGfAUFVX3lxTE1aMVpCMjdzbldnWms2cS1KbkVyaGhYVEFoYUFUZWRiejU3YkxKX3JhZWFrQnFER0VxdWVKOF91UjdBZGlKS1JyQlMtSENIbEo1ZjdsV21hTkVRLUtPTUEyOEtPc0RBdzNMZ3RoQmNLMzJUeVNTNVpwNHFoUXZ2NjR6cml6ZW1TaldjVi1sZW9LTzlhQ29MOC1ZbUN6ajAtRQ?oc=5",
 "s": "Al Jazeera",
 "d": "2026-12-03T18:44+00:00"
-},
-{
-"t": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVkdZRlo1UEg0bktOLWFxVU1HRnR6NlNGTUdXQ0dOdE83TVJvQkgwWkNXTXlzRnZSZXNpZ2YwRlRLRFZSWFRIZHdkWDBmV1FmUjlyT1JPYjlzZ28?oc=5",
-"s": "BBC",
-"d": "2026-12-03T16:49+00:00"
-},
-{
-"t": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
-"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw?oc=5",
-"s": "The Guardian",
-"d": "2026-12-03T03:07+00:00"
 }
 ],
 "818": [
@@ -1414,22 +1414,22 @@
 "d": "2026-12-03T11:51+00:00"
 },
 {
+"t": "Egypt, Syria Restore Regular Direct Flights After Years of War and Diplomatic Estrangement",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUsyTG9GdzMybHJHRUF6NlgxMFkzWkxZZnVwREhDWk9aTm95c2tfcXNLTk9kM0hzVlhDRWZmWnZyM0V2OUhjT3hmUGVXWmYtb1pPb3VWb2pWSUtWNTU5bHFydkNRZGU1Z2xCcXhXVUc5dTBlellxSnVCX3c2OTVmcUM2SDBkRlp4Nk1pNWtQQzNjOUl6dno3UlpVT25WYmtJbkFRR3Ntb2xGMkdLSnhzcFRTQ1hNeXBDVEx5em9TNThDODQ?oc=5",
+"s": "The Media Line",
+"d": "2026-12-03T21:05+00:00"
+},
+{
 "t": "‘Authoritarianomics’ in Turkey and Egypt: Lessons from 2026",
 "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdXpkQUc0c2tuZll4Vmh4Ym80czNLeVlRejRySWdZeVVzUE1BblRGdi1jN1hKdlB6SnM4MnBLYWE3RDBkLTctLWZMWElJMmlkM3hOejZ1amgzZGZxTVpReF9hYmZDZ0RxMzFiVGFWOXc5SDJkcktMbE4wVHlGclZid3N2Yi12MUZDTGNQMzVR?oc=5",
 "s": "Chatham House",
 "d": "2026-12-02T17:49+00:00"
 },
 {
-"t": "Egypt’s Military Options: Could China’s Advanced Weapons Shift the Regional Balance of Power?",
-"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRDNyYUFHbTltbmZSR0dlNC1jRXhfZ1JHWlF6dHpUU01EOWhNRXhNekRGQndDc0FORno4aE1ScnBjNlpBOVQ4SXFpVzhldzE4bFRJSUkwRFh0S2tSLVRnWW9PTkxQNWE2TlpHUXhSZkxIQU1vaHdXYmMtQmE5eUpkdU40SzJHWExOLVZNdHJhYmVpTVczYUpUbjNic3c5OGF4YTB0WlVXeGZ4NUppb01wTFk0RWp1a3RfRHVvSFNmRjBmVE52aG00?oc=5",
-"s": "Modern Diplomacy",
-"d": "2026-12-03T05:00+00:00"
-},
-{
-"t": "Badawi Calls for Greater Industry Collaboration at EOG Roundtable",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEtMNGlRUGQxYVNNa0FNWmNMUWppUUlUem9admNxMU1sTUlBejFVY1BuTFJqTDBrZ0gzYU5tUmVkcnhDLUtjYk9fSlRGNm9sYmp1eDczRkdON1NCaVB0Y1VzSjlDdXRxQ2NjT2M1ZERGOVhrRTdUWjNPRWJNX3liLThvT0hMSHkwampQb20wV3o1STZlS3FVWmlWeVk?oc=5",
-"s": "Egypt Oil & Gas",
-"d": "2026-12-03T17:33+00:00"
+"t": "Egypt's sports minister meets Turki Al-Sheikh: is a breakthrough for Ismaily close?",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV0sySmlrS3NFQnIzZFdiMmd6TlpYa0VIa1lCZmJjTmtpaDZPMHRlcG5HZ05rR2g3SHc1SVpjVTJVbDM1elNVak9uaWpFZExHTjdzWnBxem5oUjI4NWZPLXhMemVRekRQLXRSSERLOWdhSTNrTzNYMjNPOGMyblpsUkthbHZLNmVyNThsSXhwRnEtaXdDSG1wbUJFZnBUQlBpMzh0dFoxMjB2M0RBTG5jUVNGZ3VabFpkMjIxME5Kdm9WVDBabFd4MnFocXNEMkU?oc=5",
+"s": "LiveScore",
+"d": "2026-12-03T19:45+00:00"
 }
 ],
 "826": [
@@ -1460,28 +1460,28 @@
 ],
 "840": [
 {
-"t": "As clock runs down, Eisenkot overcomes another obstacle to forming Israeli government",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2ZxWFE5SXZKckpzd1paZVZ0UTd6X2EzQ2h6WWdQcklsVmQ5V1Uzc18tbTY5cE93Q1VzTjZIZXExOUI3a0dXVW56TFZkV3VwdWE2QS01cF8teVNOV01GNWtEbXdHd0RSczd6Y3pRbVNyN3c4TFA5WWtnazNRTmtCM25vTVNyNVdQZ0lvX2dBanhNbVJSaklZdkgwSGpPV0ZtUHhhT0ZhWU5zVnlsaXp6RWdpWlpfLVRZ?oc=5",
-"s": "The Washington Post",
-"d": "2026-12-03T20:06+00:00"
-},
-{
 "t": "China’s Expanding Counter-Sanctions Regime Is Blunting US Economic Power",
 "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmE0VlFWbkQxbElkUHBmNk9wbm94ejlvcWFKOXdNSHZoU3IwVVgzM19Wd0VnbXI0MEN4Rll1UU05ZVMzaEVRd2x2SjQ0bVZ4NHBjRWYwbUlfTTVfOFZVNTNCTHR6YVZoaEZiVW1sQ2s2UE5PS3pmdzM1NzFTSmtsdkNwUURyTndYU09fSl9wZS1ZbjBUbE5USW1Iekd5S3cwZ2ZJTlk5SQ?oc=5",
 "s": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-"d": "2026-12-03T15:11+00:00"
+"d": "2026-12-03T16:48+00:00"
 },
 {
-"t": "The Risks of “No War, No Peace” between Washington and Tehran",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOTZ2LWVlS25VS3hBRGlFRlRGTWxqRTZYQjRHazM4RnJJWjlNNHVBakw5T2VrQjNSN1NSUGM0R01OZ3lLaTRoNG5lVTl6dXVVSjVldThnUXlISWMxeWlrdmZqWFVzQTVnUWdQb1ZhbGRoWlluTWdpejR0MEl6Vjh1TjZVR0s0RUVJOEpvQmlYbkVpeVRSclZiWQ?oc=5",
-"s": "Arab Center Washington DC",
-"d": "2026-12-02T20:18+00:00"
+"t": "As clock runs down, Eisenkot overcomes another obstacle to forming Israeli government",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2ZxWFE5SXZKckpzd1paZVZ0UTd6X2EzQ2h6WWdQcklsVmQ5V1Uzc18tbTY5cE93Q1VzTjZIZXExOUI3a0dXVW56TFZkV3VwdWE2QS01cF8teVNOV01GNWtEbXdHd0RSczd6Y3pRbVNyN3c4TFA5WWtnazNRTmtCM25vTVNyNVdQZ0lvX2dBanhNbVJSaklZdkgwSGpPV0ZtUHhhT0ZhWU5zVnlsaXp6RWdpWlpfLVRZ?oc=5",
+"s": "The Washington Post",
+"d": "2026-12-03T21:36+00:00"
 },
 {
-"t": "Telegram alerting Washington, D.C. to Pearl Harbor attack recovered 85 years after surprise bombing",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUREeXg1RDZER05EZkloTV9fSVpNUmhmcXhXc2kwcTlWS0luZnV3T0d0SFkyVDdFZ0Q3ckxmcVVLUVAtMFRsYk9RUHNJZlcxM25nZjV2bzV0eVhvVGV0Y0xRRHRPc1RqcEkxMnJzSm5vbFNYaUtsRFVTak1yRUZmXzFRdWJYSHpOay0wd3MweVljcGdocWVZbA?oc=5",
-"s": "CBS News",
-"d": "2026-12-03T17:43+00:00"
+"t": "Clock ticking, US senators see path to deal to avoid government shutdown",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5",
+"s": "Reuters",
+"d": "2026-12-03T22:00+00:00"
+},
+{
+"t": "Washington certifies election results as court weighs blocking I-638 school sports law",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91RlVOeTVWcDF4V1ZsUFkzTzlDb0RGODVRWVA0WEp1T1pTZnQ1c1VYaVpJQm1pTjJBNWtlcFhpZk9FSmN0MlZRTHhVSXlCdjJtNVZZc0hsemsyQnhrRUdOallRZEdNWnlPdEYwQUpKdF9JeEI3Zk5rVjB6d3Q?oc=5",
+"s": "MyNorthwest.com",
+"d": "2026-12-03T21:00+00:00"
 }
 ],
 "854": [
@@ -1498,10 +1498,10 @@
 "d": "2026-12-03T06:58+00:00"
 },
 {
-"t": "Beyond the Foreign Ministry: Power and Diplomacy in the Sahel",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN0xiLXBURHY4Yy1sdkpQbHBSVTJvZHBFR3hjNUpwMjNyWDVLdTFZcXRPTnlwckRNMF9Kd0NuNnJYOUpYU3N3dU54SkV1YkRWeHk2QzgzNEk1eGJZZWJrbEdqYzI2Ymh4QURYN1ZMaGRtMUV0Y05xTXR3STVRbVRjOWdTcEtqZWdqbVltOUlMZG0zQTQ?oc=5",
-"s": "Clingendael",
-"d": "2026-12-02T08:43+00:00"
+"t": "Minister Calls for Revival of Ghana-Burkina Faso Committee Over Bagre Dam Operations",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVEZIaWtZcVB1bFk1MnNHZEdDZ1dWV25ESXJpUWVhdkZFd2ZLcDhGc0x6UjNwRy1lQm9KUTZlMUMxSm1fM1IwTnc2XzRaODJrdFJjM0lXREdkLTg3UVRRV2xMRUZseGpRVUdCMllsRnROd3lDZUYtd0hQWjZpdFc2b1dKd2lTZThGMnFONldaUGxmRmEtclRGX1l30gGYAUFVX3lxTFB1NGRwWV93bkxCMGJxV2VzSXd6dHhONUVneEFKTlJVWEFKb21Pdm1raEItZDRKTEZhbXZGNlBmTTZ0SENfZUtKckJ2V2xCTDNGbk9tSkItNzNMZVpfa29aeEFzWEdRVTdaWU1xRnR3VFhYblMwSEhpcWFpQTlPcXc1ZlZPVHlnUXZsTG56YjZrZ3RvQmhNb3Bt?oc=5",
+"s": "Modern Ghana",
+"d": "2026-12-02T18:24+00:00"
 },
 {
 "t": "The United States Mobilizes Exchange Alumni to Expand Trade Among Côte d’Ivoire, Mali, Burkina Faso, and Guinea",
@@ -1512,31 +1512,43 @@
 ],
 "862": [
 {
+"t": "Doing Business In Venezuela Under OFAC General Licenses: What U.S. Persons May And May Not Do Without A Specific License",
+"u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPX3VTa21DS3ZTMzNsTWk4M3hoa2JWOGhoYXVBYW1PeEVrYjBlYkZBa3NESTRIcTNyRnFxczVQczVkZnZJQTR3YTE4TTdMcGVDMEJJcW5QQ3dOam9qUlNCSVBoaGxqX2hybE1mVnhLXy1rQmpVMDNvMnFSNGxFUExlVTNlY0FKR2VieUh5enRqMGJZLVBGLWVxVWdydE9jMzh3VlRCclBwVmJfOTVWczFra1l5MFpXbkdkYnQxdjc4MXNCUmhEZGR5a1otWGIzYUFfOFhKWHlqSjZIbnQzQ3NqV0s0WmlSYnBMSXg3MXk0OHkyeVB0aHhwSlNlWGZIOVFwOXN3MXhhRk9TeXRSamthVHlkZ0RQZw?oc=5",
+"s": "Legal 500",
+"d": "2026-12-03T22:37+00:00"
+},
+{
+"t": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTkdDd0ttZGZYVVRkS19Jc3Q0RjZPWmE0WUt2X3pYXzYtVmtyUEVIcExjNVFxNGloS1JIS0VrTmsyTG80Zmc1X0ctWFFLdmJqalVPN2xGNWtNblVIeTB6Nml3ZV80LXFLZUNSUllpSV80UXVUa3hnc2Qzc3BWYzcxOC1Bcy1pQkp3WkdCcGdrNUZabWJ5eEc3bm11VXgwSkRRajhPMnJQVVXSAa4BQVVfeXFMT2RvaHptRjdDNFhKekNjenluZUpoSzVhMDRZR2RQSUc3LWdrQkZnLU5uTVAwOHREMlF1ZGRZRE1TSkFGX1pERlVUNFExVURxWF96VFdWNm9JSUlDT0ZUTzYzSWxFVk1BRHoyMWM0c1UzQUpwQ1ZOazRYX2dUeU9pNnV6WTdIaGs4aFg0NG5paElFRkFwQ0tQVEluU0c0dnJCVVFyNUpLTzhuNDlSajFB?oc=5",
+"s": "Al Jazeera",
+"d": "2026-12-03T22:50+00:00"
+},
+{
+"t": "IOM Venezuela Flash Appeal: 2026 Earthquake Response (July - December 2026)",
+"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONmNVXzJqU0g0VkJ6bllIR3lHaUlIT09XQl80LTF2U09hcnZRdmI0d21LZ0tQbFFiV3V0WXlSTXBsTDNvRWptclJfSks0dXIzMUpiU01QME52UVRsYjhDcDhsLUZuZ2VjNWlrTlhydHRVUVlsNE5tci1ZSWFlQjg5TUtJMlJYdHZYdEc0cWxBWUVIYVg0dEhtZnM3eXU0RmVRdVd3QUhMVzJNblQySWctcWlRNS1yLU1BM2xwRjQ0LVNxeEJtbzR3OGhYMA?oc=5",
+"s": "ReliefWeb",
+"d": "2026-12-03T20:49+00:00"
+},
+{
 "t": "Venezuela's minister says 'let him come' as González plans his return",
 "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblhDdlpvRGIwV0NZc3hVYVFmcWFPWXVhci0zZTdGbGJRUXNvNVhqNldUNXpxMUhESWpIa0dXOUM0MlV3eE1aYktNQnVDcDNiV2JmWkZuTTZQdW9uTXZjRS1XR1dBN2NHSXhlMTZpQWxRNzJZY3hvc08wY3FvQTlIeWpObVVHaUhyeEk2aVdzM0YwaXZMY2ZBUXY0Zmt6UlBucU5ELThZaGw4VlVueEt2WWZpeWVvel9qOFgwMWRtd0hzWVV6?oc=5",
 "s": "Euronews.com",
 "d": "2026-12-03T08:31+00:00"
-},
-{
-"t": "Venezuela’s Oil Revenues under US Control and the Implications for Energy Relations and Nation Building: Q&A",
-"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZEJ5OHhjOUFPbkloVlNkc1pzeTRRRnh6YzZ2dDNRbnJ0dGtrZEljbDRHbmRielc2TUhwTXlna0QxR25fSDQ3MzMyVDF6SkJFY2VTcF9ZcFVlZzQ1Si0wd1I1T0p2TXNXd1hqaHJiSk1aNUVzZ2UzTkZhVlNLQjJPXy1aangydjRsOEU2NG5MaVRkdGZxNkdldVJIVW9KZTJSbUdMZGEwSmVfRWxDWERqT3NTNlVCbktHMHQxdkZJd0h6RVp6VEdKUHRfUHNQcmhkNGJuMkNuMlczOGFa?oc=5",
-"s": "CGEP",
-"d": "2026-12-03T15:41+00:00"
-},
-{
-"t": "This Is No Time to Restructure Venezuela's $240 Billion of Debt",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQThtRU1tdjI1cmRtSEJVOWhtN2hNa0tMdUNwQ3NidG1tcTI2TmJVOHhMd2dsZTJnQlVLVTU1a0VaV21kRGNBNGJIQUFrTEliZE5VbEI4YjdDWjZCT1VJbWRRd1o1NVU5N0FnaUpPQTBtcDJBQ2xYRVhySFR3ZWdkVjliaXJtejBxVThKR3dwcXNHTFhJN1B4X0VGZ0g5MDJBUkdiNnBxWjVoLTN3WnpuVUNZWWJBOGl4ODBSQXhwUU4?oc=5",
-"s": "Bloomberg",
-"d": "2026-12-03T10:30+00:00"
-},
-{
-"t": "Sweaty nights or mozzie bites?",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLXI4ZXF1YUQyUXN2ejdqSTVwaDVENEFlQTM5UmlGZDZNOE5rblNIVXBCR29nQ2Rnc21DUmZrXzFhM1VMZEE3RFNkNG5EOHBVU2VhbmRBcUJqTmd6ZDlKQWl6TFhueENJcG5Pb1Fac21CdFNRMTVsemZsSU5FN2VTbVZuaWRiQQ?oc=5",
-"s": "The Economist",
-"d": "2026-12-03T13:57+00:00"
 }
 ],
 "887": [
+{
+"t": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fTm9WaE1BdWdldGRWTFpJdlhiVnhjWlUxNDN5SE45a2xMSmtkVDloX295cnJZWDhOWWhzaVFQMDVNS3JpTDhPWFJkQ2NCX1lSQjdCQm1Wbk03ekE?oc=5",
+"s": "BBC",
+"d": "2026-12-03T19:10+00:00"
+},
+{
+"t": "Yemen in ‘dangerous downward spiral’ as war spreads and attacks on Saudi Arabia rise, UN envoy warns",
+"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbE5YcHNlYU9yVURTMTdYQUFFdjVhYmhjbld5NUJkSlNWcXprSEZtUHBtbU5zVVV5amFxejNIRXFmY2gxXzFBamxIbV9sUjVPVXB0ZXFPcThoeUtZQWl2SDREREdTR0wybjlOYVRrblZnNHc4REJkTk5ENXhkczdqTTlRUTdRZFVLc0NleWl6TVd3SVVXYVh1UGxzakduTm1FaEtPR3kyekFJbUVUZ1huU3lqdHJ2dHRNOWtTdUpGV2RvMmhRMlotNkJRN2NnR0NpUXMzSDZSODZ0MmVQ?oc=5",
+"s": "アラブニュース",
+"d": "2026-12-03T13:56+00:00"
+},
 {
 "t": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
 "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
@@ -1544,22 +1556,10 @@
 "d": "2026-12-03T20:03+00:00"
 },
 {
-"t": "Yemen in ‘dangerous downward spiral’ as war spreads and attacks on Saudi Arabia rise, UN envoy warns",
-"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbE5YcHNlYU9yVURTMTdYQUFFdjVhYmhjbld5NUJkSlNWcXprSEZtUHBtbU5zVVV5amFxejNIRXFmY2gxXzFBamxIbV9sUjVPVXB0ZXFPcThoeUtZQWl2SDREREdTR0wybjlOYVRrblZnNHc4REJkTk5ENXhkczdqTTlRUTdRZFVLc0NleWl6TVd3SVVXYVh1UGxzakduTm1FaEtPR3kyekFJbUVUZ1huU3lqdHJ2dHRNOWtTdUpGV2RvMmhRMlotNkJRN2NnR0NpUXMzSDZSODZ0MmVQ?oc=5",
-"s": "アラブニュース",
-"d": "2026-12-03T05:00+00:00"
-},
-{
-"t": "Yemen’s Houthis claim 4 attacks against Saudi Arabia",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXNLMUZlUXR0TGZtVUxOT1pGQ0ducmJVb2dKWlpLV2JoMk9KUHVoZXJ0Y3M1MWtiVWM1WDVoLTl5QnRJUEZpSU5iRnB1VXFpNVF5Q3Azbl9qSTU0R1FxZ21MSG5xQjBMZ3JadHAyb2RtdW9LTXFTZ0ZDZGMtekptV3hSRzBhS0pxX1dLMS1uQ3h0TVBQY3RyamhXSQ?oc=5",
-"s": "Anadolu Ajansı",
-"d": "2026-12-03T16:48+00:00"
-},
-{
-"t": "The latest escalation is compounding an already dire humanitarian crisis in Yemen: UK statement at the UN Security Council",
-"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYmc2RVlkQmNzSk1HeFhYV0Z3QlFyN05XMHB4ZWZkdUgzaEQwQ0xjck9pVmVDLTVVNWY3SzJXYTFTMERhbW9FNDkxQ0dDR1lheC0wZTVvX3V4MWZWYkM4QnIwallyU1JrX0V0STFWWVBtNUZZbm1qVndKNGhjWHBoU1dCR0gtQ09qS2dKdm5ON0ZOaVVSV21kREkwWEJ2WHZoMnhrZmF4bTFxdHExM0p3ZUEyYk1LWkRYUGhhejFGWTVxbTlJM3hMUm1qV2JiUE43eUpzWGE2SFFnMTB6WW9pUXdIWUlCUmcydW55M3ZxaE0xZw?oc=5",
-"s": "GOV.UK",
-"d": "2026-12-02T15:58+00:00"
+"t": "Houthi rebels strike central Riyadh for first time in years-long war",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMVI0V2JBZVN1YUdIZkQtb2VndE9rRkdfMjdHY2VKZFpUV1Bla2lwcmNLRGNJQ0dXYWNvV3dUQmxtdDZybF9hVzRJVXVWRjZxa0w3eHJROUE0TjRWMlZ1bTl2X3E5YzF5UHEyMndCUjhwTWNkU3ZiNlNlZTF6R0ROeThvb2FZZG03ek0xYW9UdGJuN011Vnc4UV9fa29yTVpMOVlJSHRKeG5QRDhpeFJrSERsZnNuelhj?oc=5",
+"s": "France 24",
+"d": "2026-12-03T22:39+00:00"
 }
 ],
 "004": [
@@ -1582,10 +1582,10 @@
 "d": "2026-12-03T11:52+00:00"
 },
 {
-"t": "Labor accused of failing veterans as Afghanistan War hero awarded Victoria Cross",
-"u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNMFZ6TGczSV9fVl9UTUJiTXFXdXBWaWlhTjVoejRweWlaVkhxSlBuN2hjMVNFSkV0cklPa21fNDJkLTlLcGlralZHLWgxUGFrRnJpb3JkN3RkRElKZmxCc2tScGtURTNfVllpLXdhNHJINEowRDV0XzlsMkZEOU9UQkdJRFZzWHc1TVF3ZUtJeFlzbkwyVFlVR1ExeHJIeVptcERfYWppSjNwZ2xqNkJoMWNDQzJxb0ZWRmVNOGhTQ1dpakRFc3ZHZVJWeVVCN0NpY2Y1ZVRMeUtuTEo2S1dYNWNtT2phY29Da01MS2ZiQ0JfdmJGUUN2dXU5R19Kd2p1VGdwQkM1UUI0cWdUZUtHalFfTHNmdTgzNXY1U05hc09DTmZ40gGqAkFVX3lxTE5wYm5NRXBDc0RJVTZYc0xBTmJuTHVEWTlwNGRYVy1qVjhrcWp2UUw5QW1VOXRTUHU1eEoycndmaU8yV2E0U0tZM3JadEVQaXM2QzBwdTlodEs2T0poNkVoZl9WWHpuRzJTei15N0czREhaamdrZXJQVjZPQUZSZ0RDUlEzakRlUG5QNTd1QVhWMGdSWU1jbzJvRzBBcVFXeEhPQVRwc19GQ213Xzc1dDRqc2NLN19pekxqX2xvOFdRQnpFWnUtNDRlX3BCc2FPSjhGX1NlUDlwbFJzNWRyRzY1WHBlMWI0eFI0dHp5bkM5S0NFMmNMVDU4OERSV2FmeFVBc1l5LVh3Rm1KTEFvNXM4b2ZrX3piZEY4U1lJei11bE5jSFVGOWJER1E?oc=5",
-"s": "News24",
-"d": "2026-12-03T18:00+00:00"
+"t": "UN says people with disabilities in Afghanistan face ‘longstanding’ discrimination",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdzlSUE5UX3VqemJwaFlTWnh6WF9QTk1aVXFJS1NWVkVudFVQb3Z6ekZCNDlvQ0x6UzVnSUJ4WG45TkozOHdNa013M3NkREVTSWFTOXhETkMyWHZ2SEFRQWRHbEtvMXdzQmFtcW5RZ1hfelRhQnRaVlVsdHkwWHNiT2JCMllvWTFVQUJra3FtUVZtMERJYmZ1TmFVQ1I2Q1JmZ3BGbFhSbkNKVlYwUTRRNGJOc3E4dEYxc2Q40gG-AUFVX3lxTE50WnhpNEpZQlRvYXVvM3pjUGNyNnk1WkhkSERDUGI0WGFTTWxuN0NkRE9JRVJBODZtcVNnUzBVTXdWVGJFS3AzQmVsbGJMV3d2QmZRbENKWVdCNnVyc0lHaEhyME9tbkFhazJ2S3FyX255Y1A4Y3VlYThHNEtNU0k5b3Z0U1B2b3B6cTV2bFMzbEY2NGRoYWNLYl94UUlyN1BvWXFzU2ZoVEFqaW1sSVo5VTh5NHhzV21XYWIxeVE?oc=5",
+"s": "VOA - Voice of America English News",
+"d": "2026-12-03T21:21+00:00"
 }
 ],
 "050": [
@@ -1622,36 +1622,36 @@
 "d": "2026-12-03T11:12+00:00"
 },
 {
+"t": "Possible new mines and energy minister in Brazil likely to prioritize Petrobras and rare earths",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU3ptZy1Jem9kWmtLcnZWVlZBTTlpZWNYY1hMMlJNUjljSEgxYWQ2amZkZmU0c1JiTTV4MzJXQWo3STFmQUYxS1BGRUROdkVLSHpBVkxHdGpMdmJxMUdmWnppSVFpYlFvUFY0MXI5RWJaVWZmNDA3b25IY1VnUU1Cd0hWNlRHbHlGYUY0MWd3aklJZEFTa0tjWUYzYllsdWllNFg1ZUFhTUVZR0xudU1xUjVJU1V6ZkdZRHpDMUlxbmRVNXlIaHVaRUJ1b2FVazc3dGdN?oc=5",
+"s": "BNamericas",
+"d": "2026-12-03T12:05+00:00"
+},
+{
+"t": "Brazil's Lula set to name Costa as mines and energy minister, sources say",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcVl5VnpvWWxxZTItZXVMS2lkWkVGZHp2eDY3YXktbVlSdEJWOHoxSmUtTmRsTFJQV1otNVpoVWZMNXNPOHRXNHhLTHVISlppQWl2WkN2VWU0c29iOUtCcFpQbmJLOUtkRFQtMHBzdzVxZnNRZmpqZTc2Qk40dk0tVGp3cDRCVjlCU2l0MUxJOE1NX3ZDdy1INW8zVlh1dHUzV2ZIc2ZlTTloUkl1MEEtNHhfZDQ0NWhXNmJV?oc=5",
+"s": "Mining Weekly",
+"d": "2026-12-03T06:53+00:00"
+},
+{
 "t": "Brazil posts first quarterly economic contraction in five years",
 "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNjk5X01RdTlKRVh2VEZvSHF5OGV1VHEya2tSSGNzTy1HVmZrSkNpLW90TXA3em1XQUV0dW81S3VseU5TSllFVGRGeVI5ZWpLaFV4ajhWR0FHTHJoazB2cjhVdFJ1M2RQSGpsUkdjajUtYUE1YkRxTjJHdGJBZ2pDaXhtSGVMX0lZazJSZHVsYVd5U1Npc1ViNE5jcTV4NEp2dzVQUDZyU2FUR1dQbXdv?oc=5",
 "s": "Plataforma Media",
 "d": "2026-12-03T10:03+00:00"
-},
-{
-"t": "Healthcare workers strike in Brazil as Lula government imposes austerity",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YX2RIemxrdDRCSUc1QUJNQXBoUFJoTG1vYTdtaVNkTlE4QUhuUUNlYmlDVjE5N2R0alpiVUtLSGNyMk5kTDAyVFZuZ3VhelR6SUo3V0x4LVJaSE1TNEI4bTN6Vm9Gbm03?oc=5",
-"s": "World Socialist Web Site",
-"d": "2026-12-03T02:39+00:00"
-},
-{
-"t": "Brazil’s Lula to appoint former chief of staff as mines and energy minister",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUVMT0JldGFUUkEybUhDdDdDcE9kdUxoR3hzem5nRE01SmlJTEhCOXZ0X1VfRG9zUDlzVDJZbkF1SUMwRlg0Ml9hdEtIT3dMNWtDdXVJa2RfM0ZSWmRYUEpVUF8wclhxeF9XYUZBNnI3NnhtZEhjZUttYjJNSnEyeDhsdkNCOS1MTGQxaFFJWFJyRkp2MHlvZWo1UVFPZ1E?oc=5",
-"s": "Mining.com",
-"d": "2026-12-03T18:53+00:00"
 }
 ],
 "032": [
-{
-"t": "Argentina's government says conditions still lacking for mining projects to reach production",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS0VMLWI4M0J4MUZ5UHBzUjBmX3NKNTRYNFI3RmI0VnJBNVhOenotVTdLN1FVVEVXVll1MGxEUmJGVkZaT3JFM1djZndrUnJjUDVxbnhMTG1xdHI5WUF0eHZrSC1qcVNtNXFnbkJ5MnRQcTNPYklwdGJTY2M0UVA1eHdtdTNoZmJmSURxYzlvelA1eTFMZlFyb28zcHFmSXNWc1hfaGh3d2I1VEhKY3l6NmlRN3REcElqWE9nV25iVVAtUjJq?oc=5",
-"s": "BNamericas",
-"d": "2026-12-03T12:05+00:00"
-},
 {
 "t": "Chile, Argentina face renewed tensions over Falkland Islands",
 "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzdCbzlWeFR0NGxzRmNQbzJ1di16c2w4TGpwNlBiald2MW9VanJBSDVTVk5Zbld3clRmWGJwZ05QekFhazFBYlF1dTdxeks3c0VEbDN0SkxLOXJmTGRyai1jaUs2NGZrc21HaktudEg3cXlPRGFNWTl5djNzZ3FMckZxLVZ3dWROVThwcEM1RmNHX3hQTmZKRWlfTWFRSU5hbTdMbHJGTjLSAa4BQVVfeXFMTjhTUl9lM25pdG1FTjF2aVlVYXlhQTdIYzRuRlFwUzdoWmFvbElhREsyRWVVZTFMRlFFcWhhTl9NZFh6NWxKeXp6WDdTTGIwdjVUR3l2NkxrT1hVT01KNVJpTnUzcjQ1UUNiaDJOQlFaZC1uQ3g1S1FFcnBzMWpNV3VGdU9vUzZaTG5vUjU5WEpqdWV0ZzFIQnFzVzgycWVYS2hOQU9tbm91a1hxUlVB?oc=5",
 "s": "upi",
 "d": "2026-12-03T17:52+00:00"
+},
+{
+"t": "Argentina's government says conditions still lacking for mining projects to reach production",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS0VMLWI4M0J4MUZ5UHBzUjBmX3NKNTRYNFI3RmI0VnJBNVhOenotVTdLN1FVVEVXVll1MGxEUmJGVkZaT3JFM1djZndrUnJjUDVxbnhMTG1xdHI5WUF0eHZrSC1qcVNtNXFnbkJ5MnRQcTNPYklwdGJTY2M0UVA1eHdtdTNoZmJmSURxYzlvelA1eTFMZlFyb28zcHFmSXNWc1hfaGh3d2I1VEhKY3l6NmlRN3REcElqWE9nV25iVVAtUjJq?oc=5",
+"s": "BNamericas",
+"d": "2026-12-03T12:05+00:00"
 },
 {
 "t": "Argentina Dusts Off Old Tool Kit to Stem Month-Long Drop in Peso",
@@ -1668,28 +1668,28 @@
 ],
 "036": [
 {
-"t": "ABC ombudsman to investigate Victorian election night coverage after Greens leader makes complaint",
-"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX080T0ZNUVJUU01hVl9yMURpUjJqOVUxSDFDYzFUWTFWVElMWUEyanFER1lQMTUxZ0Rsb21obExHTU81alFJcXNSUmlKRmQ3cVZSXy00c3E2VW1aME9YRV9GMEI5WElBS01kdHoyV2ZvWHRuOTg1bS05ZXd2aVFZendxZXRnRkl4X2Z0T1JGaUdnZ2J4TFF0NlAxc0tpbV9SeDdQQllTWWlJV1pRdGhGNmNzcThRaTBGWFBDbkE1MlRNYWFQNDIzZVVBbk9Bdjg?oc=5",
-"s": "The Guardian",
-"d": "2026-12-03T07:31+00:00"
-},
-{
-"t": "The rules of war are under strain. We must defend them.",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOHdUYTFyZVo3UTlyZmQ2RzlpeVA2NzdkbjNFanFKOW5HZ2YwbmJsaEgxVjQ0d1J2VXZhQjM5Q3RLUzRFTjNBa2hTcWVXVVd3SmxvMXZwZEZGRURwdzJ1OVpaMm5DYVpJbHZQeXhKLTZweENZWFVxTWY1VlVmcGpwcU4zUDM?oc=5",
-"s": "ICRC",
-"d": "2026-12-03T09:30+00:00"
-},
-{
-"t": "Australia to See Reduced Government Revenue as Economy Slows",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHdzS3ppLVVCRHpmX1QzeU16R0wwdDFWUlA3OEJ4bFRuN1BzTFN1Ui1jbW5fS0V0aTY5eDVXNWpRdXNINWdMZ0puX2tOQ3pCMzcya2lNVk9SdW15NFJjUnl1WUtFX0VnMkxCVkNNbmV2a2tuem5iRGswLTExcU8yaVI1UWd1cGg0WXJZQ01UQTVhX0hpNVB0SjU3N0JpVWxlMjlTbW9FMUVBc2lGRnpDWA?oc=5",
-"s": "Bloomberg",
-"d": "2026-12-03T11:30+00:00"
-},
-{
 "t": "Tenth Australia-China High Level Dialogue",
 "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYW9rQ0xLUURyUEFQbWZwNThkV1VCYlA4bFNoblgtS3VMcGV0UnViNG02d282S3Y3RGdiYno4eFJpZ3kxcGRHaU1XdXNpcTVzcFEtYXZVamYwVEVUUjA3U2Z3YWVXcmo4a3VZenFjRlVHQ3FjeENwdGl1OUo1S1VubldUYWZocHVOUFlaWGdfcEc3eEZZVHF4R0hEN2g0U2NuVUNPRUhCMWUtRWRnQUdN?oc=5",
 "s": "Australian Minister for Foreign Affairs",
 "d": "2026-12-03T19:27+00:00"
+},
+{
+"t": "Australia to See Reduced Government Revenue as Economy Slows",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHdzS3ppLVVCRHpmX1QzeU16R0wwdDFWUlA3OEJ4bFRuN1BzTFN1Ui1jbW5fS0V0aTY5eDVXNWpRdXNINWdMZ0puX2tOQ3pCMzcya2lNVk9SdW15NFJjUnl1WUtFX0VnMkxCVkNNbmV2a2tuem5iRGswLTExcU8yaVI1UWd1cGg0WXJZQ01UQTVhX0hpNVB0SjU3N0JpVWxlMjlTbW9FMUVBc2lGRnpDWA?oc=5",
+"s": "Bloomberg.com",
+"d": "2026-12-03T11:30+00:00"
+},
+{
+"t": "Australia XV take match one of two-game set with Men's Eagles",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0h6clZOdGtydUpvUzVBd0F5bmhueWx3ektlc1Q2UV9nMDQwLWRwN1hCdHc4eF9XLTZxeXNoUjdGaHUtN1JvdklnaC1lWmRjRGxWUWxuVmFMNjFIOWZYS05aNFNHQWRPMVJ3Z3lDQkhIX05jUE9lRUVYV2VoN2o5NFVmVGkzOU56R1RGOXduUmJBUlRnSV85U1ZVdw?oc=5",
+"s": "Major League Rugby",
+"d": "2026-12-03T10:39+00:00"
+},
+{
+"t": "Enjoy Christmas, because next year you might be unemployed – for the good of the country | Greg Jericho",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYXVidkV6T2FvbjFiVWdKWUo3eXlMd05GVGJQVEFFMDYtTVNwLWlYU3Z4UTZCVnVVLXRGaHY2WXdUUjRkMmRSZl9aZFVPTGNzbi1MZ3JOUTBhb1Z6XzBUQmJmLVVVYzZ2T3RHTHFRVjNsd2dZc25IZlp2TjJyUFM3UVhNVzB5LVdwOUh1aF8zRmtLbjVWM1kwUTBZWjFlTWpMQ0k5MFBfMDNoRmpwc0tCVmNGdkhjTHp3cGJ3dnBDMjJhM2M1VExDQ0FYN2ZLUUE3eEtyUzJ0ajNsaU9nYlZ4UmtxOUl2eTBPckdzbw?oc=5",
+"s": "The Guardian",
+"d": "2026-12-03T01:24+00:00"
 }
 ],
 "380": [
@@ -1698,6 +1698,12 @@
 "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXJteHdaUXBKX3lqMXlSdEJnSld2M3pKZzkxMTgyS2hwcU9lMDc0MkdBUkkwa1BIdlFZMjdxUTFzLTNqUDZ6bHJsY0V5d3J6NEJOZjB4dWxCazVLamh2cTVYZkhvRGRXaGpPUmVoRGlJR2xObkh5V01IYl94YlQyWEpSSkxhTjVISkhXMFJjZXV4dUFOTHhmODhWa0xtamJ3SDFvcWRVSW5CRENY0gGyAUFVX3lxTE9FNm9DdDM0N01iYk1Qb3FHcmE1SkNaT1M2S0VmWFVHcHljOS1lYlhuWERDXzhfanFsUGI5Y0VQWUhNQnl0djRLSzlLRmpWMVhtRl9za2VhcE93cGFua052RkN5VlZFRUtEZ2wtTEw0RmZ0SVJyV1VfVWRmU2FGTHBUS3gzcGZlaGFhSWlDcngzTGw5ZWlVQWN6U0cwWkR0ZjhJNVhlTktpaXA4am5ubDhiU0E?oc=5",
 "s": "Al Jazeera",
 "d": "2026-12-03T09:18+00:00"
+},
+{
+"t": "INSIGHT: Italian election to test nuclear revival, with renewable and storage auctions likely to stay on track (part 3)",
+"u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY2V2RXdMdzMyUjB3ejR5dWY5TjNoR0poQ3NXblk3TDkwdVVoNzUyeWNKM1BxZkpHNmxBMk9VZzJDU0tiRGd1c2VHbUpsbFZrT2d2MlNSVlBFMlJzQTI4ZDNSVmFwRFpMSmUtSFhCV3RSZzk4MFJrcHJjbWxFc3pJNXBVQTR5dnVfZ245SVUybVhGT1N0Nl9TYTBSZ1hCUlR2RVU1MzJqWEs0TGo3RnlvaUZ2UlFjeWVYQjdZOGdvT1hWemZ4enlhWEl6WENzNWtUdlg1REVERDUxSVF6OVZEYjU0UWxTNE9UYVBhUW1NSWcza0ZfOTFSOTNIbklsOWlnZHUxSnJmcDRoNGc?oc=5",
+"s": "ICIS",
+"d": "2026-12-03T18:13+00:00"
 },
 {
 "t": "Saddam Haftar in Rome as Italy seeks to contain Mediterranean instability",
@@ -1710,12 +1716,6 @@
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUHp0aE05YnBSenNBcDN6aE5GbFhtRld2cTctOGg1S1NoM0s2ZDBpSllMQzUzQmlFS0t1SlptSWt0YllBczRtVXJzUDRzVlk4a251cWZKUDd0NEZvVEpYcGdjeF9MWXJMTnJOUjg4cjY2Wk4zTTZ6SkNsQ1E0LWI5TkhpZk1kVWY5dy04OW5zYzRERzBwMkw1Ql9XeUVEZEZTelVGTUlHMzk3LVNIZlBBaUpR?oc=5",
 "s": "Anadolu Ajansı",
 "d": "2026-12-03T10:41+00:00"
-},
-{
-"t": "Only four EU countries meet deadline to implement law protecting delivery drivers",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU01MOUllRnZLMUFwaTA4MjVmTkF0NmNmQUdsdjRROWJCZ2kwcVBUV2FnTFR0aHM4LXZoVXpDV2xsUVRVTjZWakxVZFJpT0g5OVE4YlNnVFVzTTNsNG1yMHlKWTlhM25wRXFnNGo4QUxxRTUxOTFsaWJwMC1lYzF1UWszdjZuVkVLUnM1WEhwdzFXVnZld19pVi1LMFJDM1ZEaDFYOExJNnR5VkFjVkp0QnZB?oc=5",
-"s": "EUobserver",
-"d": "2026-12-03T17:45+00:00"
 }
 ],
 "724": [
@@ -1732,16 +1732,16 @@
 "d": "2026-12-03T10:46+00:00"
 },
 {
-"t": "‘Very discouraging’: Immigrants in Spain worry after the election results",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1ZGMzgzZnV3OE82Yi1QRnFnbW1RcXdFaTZoSU9tZnlSazdxZk9nQzkyWWpQelZCZ040T25ncVVMckRPTGZaLTFBQVhZYjZoZFllcVY4emEydTBpNnZYNVRMQ0VmTjAwdWdqMzd2VnAxM2tHdy1jV0c2SUJia05UUFY2ckprdzFGME1sSDJKdw?oc=5",
-"s": "NBC News",
-"d": "2026-12-03T17:23+00:00"
-},
-{
 "t": "Spain's PP and election-boosted far right open talks, eye government by mid-January",
 "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONXZXdUZmekxWc1ZmQ2NUTlA1WUgwcURkU0xtcGZqQzkyLVkxS2NvMFFiWHRjLXpiRG8yLUtYa1h6VnpKWUdYeXNPZF9sTjQycFJYM3pEVHkyVGdhcmJIZ2lwWjdCMUdWcXdzNDdTR2JjNElZMHpBNHBoWHpDakxYSW9IOGgwTXRScG9xZHJDNXFuOGJiT09Sb0xMQllmLUtoemljU1VYamxyRHpaejNZcm5sQWRrNERZSWJjbTdxZkFwa19KeTZjVA?oc=5",
 "s": "Reuters",
 "d": "2026-12-03T15:25+00:00"
+},
+{
+"t": "‘Very discouraging’: Immigrants in Spain worry after the election results",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1ZGMzgzZnV3OE82Yi1QRnFnbW1RcXdFaTZoSU9tZnlSazdxZk9nQzkyWWpQelZCZ040T25ncVVMckRPTGZaLTFBQVhZYjZoZFllcVY4emEydTBpNnZYNVRMQ0VmTjAwdWdqMzd2VnAxM2tHdy1jV0c2SUJia05UUFY2ckprdzFGME1sSDJKdw?oc=5",
+"s": "NBC News",
+"d": "2026-12-03T17:23+00:00"
 }
 ],
 "528": [
@@ -1752,10 +1752,10 @@
 "d": "2026-12-03T14:32+00:00"
 },
 {
-"t": "Orange the World 2026 - United Kingdom | The Netherlands and United Kingdom",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1pvSHZDTWhzNnFoVHloem1oUXZsSVlBYV90MWRoUGlOMGxROVVHN0pHOWhHZzI3Z3hpbWhEN3pQdlQxdkswZjRsZzU4dnFhVWVfb0c1TGVRaVQ3T09GaDRwdVdfMkltSWMtbVFtSHhZNVMwb0dLenVFald2YmJDaw?oc=5",
-"s": "Netherlands and you",
-"d": "2026-12-02T18:05+00:00"
+"t": "NATO Secretary General meets with the Minister of Foreign Affairs of The Netherlands",
+"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMjk0NEV5eXh2UEJMTHlaX1M0SFd1enBmdFNPalJyNFdCOW95SF9pa0xIUkVvb2JaYTdQakx5M0E0c2VlR1hNTU5LaWVScnlpZUg0MExaQjNhaTlsQmNub01Ya3dxTEc2aEJ3ZlhGblI0WGdhZGpfNlUyQU1CSGxMdEFTbFVTRHlWOVNSQi16aXgzZzlfR3RQSWo0RTRHSXRKcFJnbmRUN1draU0xdU9qa2dfZ0JOMEFvSXpDb012VnRUa1pvSV8tSG5nUkZLUktQU1BfTmVNYXJtN2JjelE5OWdn?oc=5",
+"s": "North Atlantic Treaty Organization | NATO",
+"d": "2026-12-02T00:13+00:00"
 },
 {
 "t": "Ministry of Energy and Water, the Netherlands and UNICEF join forces to strengthen water security, climate resilience and recovery",
@@ -1771,6 +1771,12 @@
 }
 ],
 "056": [
+{
+"t": "Belgium calls for ‘respectful’ dialogue with African juntas",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeHRCeEVmUWN5TUhuYmpkYklMTnYweDFMMkNBOU9FRk5CWW5pbEREM3lwMmFyeE1FM3d3RW81cDBfdFgyM01FM201WFROREU3dkQwRHVueXg1WUhqUFotbmZzSFNMSkdPWVlQaDhoLVVnV19FelV2WU5pN3dFWUp3WkR6Zm9EOF9HdUdKUTlKZk5jYWF5U0N0clRfVDY?oc=5",
+"s": "Arab News",
+"d": "2026-12-03T20:28+00:00"
+},
 {
 "t": "Belgium’s political crises are 'not structural but political,' says former PM Di Rupo",
 "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2pwbXdtd1d1Y3hGaTdGazRNWFYwaTdpaTZOMFBpYUFUYklYVHpLVTdMcVJVY29ZdVNHeHNzTlhPdjlCTE1WbGF0Z2xDbkZUa3RKeWdQX2xwd25UWkdLUFA0OUUtcW9XVFFRcGZrYmtwaVJ2Y3RTOFdUTzljRU8yX24teXUtUU81WlRBVXN4Nkd4ODJKVWl5TTFpNDJUT2Vna1gyUkpJUnFSWWx5ZTVyS2ktYUlYRGNudkpRWUgtVG9GcTZBNGc?oc=5",
@@ -1788,12 +1794,6 @@
 "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM2U1M0NCNGR0eVVsZno5WVFBRjlmV0R2WnYxWjRZdzFqNWNMSFJfWjBOUF8tTlo2dUJFSkRERzZ0QzZtVFVYN3dSeUpiRTBnbXVSalhqRUlrYmZHQ2xiSGdnN19teUJnUFJzZy1NQ1o0cmc5QjJsWkhEbWlRenUwNkpNakZSZVo5aDJrTjJIT3Mwc2dHQW1kRkhQdzZsakduQzZ4blkzdUxVelRwckU3VGtOallnaHhYMFVXMmFn?oc=5",
 "s": "France 24",
 "d": "2026-12-02T10:11+00:00"
-},
-{
-"t": "Belgium Hit by National Strike as Budget Crisis Deepens",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU0RBcnBXZTV5RVExVFNDWFZlazd2TlA1MEd1WVBFS2xrS1ljaUZLSUluTjdRbWtWbmRJNDNwcThhcldFelQ5a2wwRlNiUVNiaE5sWFowY3RjNjY0bllVMWtSd3M3c0N5bUN0ZHhydmZnQWpQQ3d4Ulo3RlNXMGI1WW1TaFBMMmNENDRwcms4Sjc?oc=5",
-"s": "https://globalpost.com/",
-"d": "2026-12-03T14:15+00:00"
 }
 ],
 "752": [
@@ -1805,21 +1805,21 @@
 },
 {
 "t": "What can immigrants expect of Sweden's new government?",
-"u": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQaG1wS0dENzRhTEttQy1WUHBpTkU5aDhyekZHRW8yRE9qeThCMlNTbWlraWRfeTlNbm1oaUg2SzRxNC11MXM0SUMwOUMzNkc5SWYya3BUd1Q0blluWjB2OFpSWGdBb01aOE8xekFvbjVIdXphTV96bV9GQ0JLQW52Uy1saGVCeC01Zi1ZT2FuRk92Y0xDMEtocVJEQlR4NDV1Mml1Tml6dzc1Vm1MVl83X2NHb21CLVlmMFVLZHpqaHREWHlNS2dIMmpKSTViNXF0aFdjdGZXT1BydXMwUm1namMxT29tUFJ3dDg0aU14eW9BQkllWlZiTjZzQmRCZGIwX1hmdFU4eDJqZHVFak43cnotOHVOVDZKSzBwUTBWeUJ2eVYyc01pVFhCV0kyYlJ6aGNrNEIwMGVQazZpOEx5TXUwZEh5Ul9NWlZTMUU1bDV0V3BvUjRHQnRhWVVhM3ozYTZ5aERfSlFwVlpVNjBYSG52aHNNaTN1T1JWU25ZUVBZWnZiaEZ0dHdpUlRsMnU2bklV?oc=5",
+"u": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOc1lrSm15aXNVWTRfaDIzc2JGejN0R0JBSGgxM0VOMV9MV1BPZkc1QmtheVFsUWJvdXdXX3VIZXoxQ0pON25UZkJLal8zQ0ZFeGpUX2R2MmVrOXM1OEVfS3NzTUFzbXpMQ2xJLVFWMTAzOHVRU3hMcFE5Wk12VENXWVBOX3J6OXlab0VkazR6b2xFaDlORkwwd21KMkc2Z2Z2bG9lMFA0UHBXVUdmRmNLMkVha3V2aUw4aENIQXFnNGtFbVluRml6QWU1aWJpMkdqclFJMF9NWWpPeGNaUWlVdS1LM0tXd2h4d0ozQVl5SkY5Qjh6cmF0d2pzQTJJdF80aXVIcDZOeXdZMzhhNktaQWNiREc1Zm82MEVycmd3ZzFxSjNtbi1JZEFYUDBrWVM2RUlQRjZLdUx6Mk9jRUVSSC0wdFZ1S1NtYU9XdzZZRzB2TDZ4ZllJMVg1ZXQyVV93Y0luazhNOWJWazVHczhOdThacVBkQW5kYVBEbmRuREdqekhzdm9NV3h1QzRQMHBYdkZF?oc=5",
 "s": "The Local Sweden",
 "d": "2026-12-03T15:25+00:00"
-},
-{
-"t": "Sweden Democrats decline to back reelected Premier Kristersson’s budget proposal",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXh0dFVXTUVwZXVFMG40SDdoS2pxanFOaERERnJxMlhhZEY5U205UXFfZ0dvak11aEtlNXRCN3RLSXd6U2p5bkRpVThGTXdoLVpPSXNBTGsyUTNnYTBuSW5MZnpzSUFTV1RhWjlFdXpFVkNoRTFob0E5bGFqb0NQQUpuei1ucEZGZ2JraDgwcndoOElfUjE2M1NfdXdhczVGSVE3QUc4WXg4UTc1R0ZWNGVQZy11YWs?oc=5",
-"s": "Anadolu Ajansı",
-"d": "2026-12-03T11:09+00:00"
 },
 {
 "t": "Sweden to review potential additional government support for Stegra",
 "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQXhRRmlsdWY4YVhGdXhpcTE3YW5MQXJGU1Etd0RYbkswM0Flai1xa2k1S21EbjRNZTFRZUplUy1PczNpWC1NeGY3cUNxS25zU1k5MTc5eUZXUzluMklHcm1TTGx3SGphOGVCWW1hZ0xubUdWU25zX1lTRlZ6RHR3WDQ1d3BnTER6QlVzdXE3UGZvSVRk?oc=5",
 "s": "EUROMETAL",
 "d": "2026-12-02T15:47+00:00"
+},
+{
+"t": "Sweden Democrats decline to back reelected Premier Kristersson’s budget proposal",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXh0dFVXTUVwZXVFMG40SDdoS2pxanFOaERERnJxMlhhZEY5U205UXFfZ0dvak11aEtlNXRCN3RLSXd6U2p5bkRpVThGTXdoLVpPSXNBTGsyUTNnYTBuSW5MZnpzSUFTV1RhWjlFdXpFVkNoRTFob0E5bGFqb0NQQUpuei1ucEZGZ2JraDgwcndoOElfUjE2M1NfdXdhczVGSVE3QUc4WXg4UTc1R0ZWNGVQZy11YWs?oc=5",
+"s": "Anadolu Ajansı",
+"d": "2026-12-03T11:09+00:00"
 }
 ],
 "578": [
@@ -1830,10 +1830,10 @@
 "d": "2026-12-03T17:04+00:00"
 },
 {
-"t": "Norway ousts Nobel Peace Prize chair in rare move",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fZlFBMDA2SU5WQXFsaTVHMzVnT2J2UnRGcGY4Z2hreVVjQ0t2aTU1MjNBQ0tuQ0dSV2JxaHl5S0Z3V1VBOGJWRkVsd2hEWS1MSHF0UkFZOGdfVDg?oc=5",
+"t": "UK helicopters chosen by Norway's navy to deter Russia",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GVkEyQkVFRHA2bWN5OC1JZ1VONVNzelN4eWNBWDRtRUJsX3FWLXIxM29xMG9IYjI3YTY0T05rdVk0eFZkY25kU3g1LWR5NGt6dlY1b3o0MEdMTm8?oc=5",
 "s": "BBC",
-"d": "2026-12-03T15:17+00:00"
+"d": "2026-12-03T17:36+00:00"
 },
 {
 "t": "Norway’s ruling party ousts Nobel peace prize chief in unprecedented move",
@@ -1844,11 +1844,17 @@
 {
 "t": "Norway’s Green Party Threatens to Oust Government Over Budget",
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzBzUFhobHp4anRyX0JGdURDS0JMR0E4TXFCdDgtQzRUai1sb2RsZDYzdFpGcGZtSmRUOE1zYk5EV2M3a21NYU1WaDNnMDdVNEJaR3BhYU5UTDNNdTg2WHRLQTVzQ1VRb3VrOFczOHZEc2JLbkxzbEVHdGJ1amE1VW42am1sbkpzS05MRlpKR2NnV0FaZ2FpZGZJbVBBWm9rQjRaSzdWNFJQejdab2NuWHpB?oc=5",
-"s": "Bloomberg",
+"s": "Bloomberg.com",
 "d": "2026-12-03T16:29+00:00"
 }
 ],
 "246": [
+{
+"t": "Why Is Finland Buying Up Private Jets for Its Air Force?",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdXdmSUlkZDhlUk51bXZuNUMzVHNnXzZMYksxYmRtdnI1SUVxZ1NQUDdRbVBMZm9FWHhXWjFDSzZ1eTJwT3REbnc2ckpCeGRZMjlPUWQzcDk1Tmw3NnJzYnJrTlFmdDUyTXJKUS1HOWFDdnk2RWtNN1BDd0tjSkd0b1liNzh6QTFVRkFMenBjTzZVb2RiMDdmWVZMVEhGZw?oc=5",
+"s": "The National Interest",
+"d": "2026-12-03T20:33+00:00"
+},
 {
 "t": "Minister Tavio to visit Riga",
 "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWTRGYXRoZGVVcXJjenFneDJ3bEJfUy10b0FRTWZnSEswcGtaNWVQQlJLUFRDUGt1bGx2OWhBZzNQSUhQX3JXT21JMGRxUEQ2ZjVEenByZ3hISWo0bHFEczQyMzFIUFd1dTJ4bTNyMkNoZ3pXb2dlQld4c1o5SXZNQmVZak5vMUN2d05tQjhDaVo3V08yejZmRnBrbVBvb0ZZQ3ppb2JBOUpmUWxKMmZmSDhLU0tWTlZWS29WeTJWQXluSnJ0bWZEaA?oc=5",
@@ -1866,26 +1872,20 @@
 "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa3NsSElzd3RITVJ4Yjc5Mk9GZHZRSHoyb2hkLW0wRDJ3RzRybEdpVWRKaXhVeExJWW1tTkxNdWdxLUVfY2Z3LTNHcFBrb3lKbGdULV80QmdPYWFtZ2pFbksxWXdTYWRsN0R1T2hNU0I2a2V2NTdEX3JwQThvelBLXzR5YUtOYUlzLXNZbTM0SkNzTUd3U2VYajBxRWtpSnNld1NtY0ItUGdWT0xlTS0zWU9hamVKdmducF9Tel9oUGx4MFNDWXc?oc=5",
 "s": "Anadolu Ajansı",
 "d": "2026-12-03T11:15+00:00"
-},
-{
-"t": "Yle poll: SDP support dips as Finns Party, Centre gain ground | Yle News | Yle",
-"u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1uUzlUSEJGWlktNWY4cURqeTQ4MTNsUVZQTkFoV09QUW9ncUNfZ3NjTTlreUY1LVdaNWxYRktsN093dw?oc=5",
-"s": "Yle",
-"d": "2026-12-03T07:32+00:00"
 }
 ],
 "208": [
+{
+"t": "Denmark joins French nuclear umbrella as confidence in US deterrence falters",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzQwMDExRkZXNmFualB2TGdyV3RkcWhwTWJpbDVhcFhPaDQ5TzFPQnJtX2ZhZUl5X0M2M0FQMW8weE43WkxHMThvdF9SeGdEREdqemQ0UTVNZHRXd2FGSkZ2ZG9rTW53Y0NDUGdFWERKeGxJa2NrdkRRRGRuZmRyV25TWE5pRGY2aHFuOFVndmYtRm1ibTdyY2k3eWY4UQ?oc=5",
+"s": "France 24",
+"d": "2026-12-03T13:04+00:00"
+},
 {
 "t": "Denmark to buy long-range attack drones and Danish lift drones",
 "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSkhFVFh5c0tNZFVNemRjX1N6V2Q4clZ5enkxTUJ4WVpGQUFIQVp2WXFhcEtJUm1kRlEwM3NESG9DOE9YYldKaGQ5TVJ0cDl6MUdDTUhTWEhoa2FIWmhYX1dXQnlFV3hDcWFQUTl4MkZOM2JFM05uU2RxSmNTdXNXVEhhUFp5OWhZM19PSmdZWE0zcjFfOU9EQlFfWWR5QUdvQ3U3R0F5eWk?oc=5",
 "s": "Nordic Defence Sector",
 "d": "2026-12-03T08:51+00:00"
-},
-{
-"t": "Denmark to join French nuclear umbrella as confidence in US deterrence falters",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzQwMDExRkZXNmFualB2TGdyV3RkcWhwTWJpbDVhcFhPaDQ5TzFPQnJtX2ZhZUl5X0M2M0FQMW8weE43WkxHMThvdF9SeGdEREdqemQ0UTVNZHRXd2FGSkZ2ZG9rTW53Y0NDUGdFWERKeGxJa2NrdkRRRGRuZmRyV25TWE5pRGY2aHFuOFVndmYtRm1ibTdyY2k3eWY4UQ?oc=5",
-"s": "France 24",
-"d": "2026-12-03T13:04+00:00"
 },
 {
 "t": "Denmark signs up to French nuclear deterrence as US ties fray",
@@ -1902,6 +1902,12 @@
 ],
 "300": [
 {
+"t": "New Ambassadors from Greece, Albania, Costa Rica and Montenegro.",
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLXVmUmt3c1lOTl85THBUc05UaFVac0hFYUN0bnhCU1FOdzJhTENFMUN0LXBvMDRPYzJldkRXRVg4YmgyY3NEUExBREZ1eUNNZ0Nubm40aGx5QVBSdkRqampwM0EtR2Vob0JzM2FyOFNmRy1zdFNrb2tkTFZWSEhLSDljZ3Z1SE9idWZ1MlRhMVRfZTY1NTExdHpkM1ZXVWJBd2lZa0pGWnpMMFdWckUzSA?oc=5",
+"s": "Government.se",
+"d": "2026-12-02T12:44+00:00"
+},
+{
 "t": "Greece Targets €1.13 Billion in Military Savings Under Dendias Plan",
 "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORVExSURmS3JpczRMZDBBUXpXd0UxQ21PblhONTRFcWM1Mi1XWU5KeGd4dlJIQldQNWhMWGwxQVo2NV9TcWFVaTlMR05YbDJmZU5RcExXQlNGN200bDRWX0Q0ZEtPdDJZTnBjMTlHcGZncS1wbmpUREdmbjZxUlJ3dUJiLU9Tcmtqc2VJYjlBek0tS3JsY0h6YVU5eGczcXY5OUE?oc=5",
 "s": "tovima.com",
@@ -1914,16 +1920,10 @@
 "d": "2026-12-03T18:53+00:00"
 },
 {
-"t": "New Ambassadors from Greece, Albania, Costa Rica and Montenegro.",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLXVmUmt3c1lOTl85THBUc05UaFVac0hFYUN0bnhCU1FOdzJhTENFMUN0LXBvMDRPYzJldkRXRVg4YmgyY3NEUExBREZ1eUNNZ0Nubm40aGx5QVBSdkRqampwM0EtR2Vob0JzM2FyOFNmRy1zdFNrb2tkTFZWSEhLSDljZ3Z1SE9idWZ1MlRhMVRfZTY1NTExdHpkM1ZXVWJBd2lZa0pGWnpMMFdWckUzSA?oc=5",
-"s": "Government.se",
-"d": "2026-12-02T12:44+00:00"
-},
-{
-"t": "What was the Fourth Sacred War, and how did it bring Philip II into Greece?",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORW1aRzV3VWdQTnlObGxRY0lXWm5WdjBDQlBBcUdvNzlxY1p4VzZaNGkxaEs0SVFfVk1oUVUtRlRMbmk3U0RKT1c4Ukx5dDE5alRCQXdiTDZldkZnWmVmamRlTjg1LWZJdFFIZzUxMUU2Q3QzSmxEa3c0aUVOOGhIZzctekItSHJIVzQ0TnZWdkRoaGRtVUEyLU85OGlLa2NVV1NZaUR1bFVudUVNNUpn?oc=5",
-"s": "Britannica",
-"d": "2026-12-03T12:10+00:00"
+"t": "Greece to build first air raid shelter in over 80 years: minister",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFNNMHBvdXBtcURBd2NmTnJCZm1nLVBIaVJwMVN2Mjk2ZHZVOERIaXp6bHgxRktvUmRzejlSNGN1WUp6cmlsMURQdXEyY1FMZWE3bGJpV3dtNUprb3N3T3pHcWZxYXRDTEcxMG5lME1uNkZEaTBxdTZqNTBoelM3V2V6U0pOcEc4TnJxYjFrVm9UQnhjazdCYTZqTHpjMUw2ZzRmQ2s1V0tBYnQzcm8tUGs5LWU?oc=5",
+"s": "Neos Kosmos",
+"d": "2026-12-03T22:47+00:00"
 }
 ],
 "348": [
@@ -1942,7 +1942,7 @@
 {
 "t": "BYD CEO Meets Prime Minister Magyar After EV Backlash in Hungary",
 "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnAzUUdEbk80QTIyRUhENTE3TGwtdjU4ZGtBZnIybW9uMmVWYUliQnhjNThEdHJCS1RJMUN2YmM3NDJkME0tcU96YnNsSTBCbi1SejFpbkw5SFlza0h6VDhTZV90WmhaekkxLWFWNzRqU0Z5cGRGZ2tGWWwtUW8zZDZVaEludVE3dHFJT01tdkcxMVdITEhvdDhENWtzUzhERjFGTlcwWW9OcTcydDF6bWpYYlRyZw?oc=5",
-"s": "Bloomberg",
+"s": "Bloomberg.com",
 "d": "2026-12-03T10:00+00:00"
 },
 {
@@ -2006,16 +2006,16 @@
 ],
 "756": [
 {
+"t": "Ukraine's foreign minister meets Azerbaijani counterpart, OSCE chief, EU's Kallas in Switzerland",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMlQwRTE3YWRJb0FnRFowN2x1M09NekhmWWUtWmlYMVVJYXc0RHE0cmZjX0xNZDV2dGRGV1BfZXRPTGRJbnE3Q2NHbWN0bGQtdUVFLXFMMGJ1cmVxVTh5MGctVHVIVU1NajNpSkliaFdMYnN4bEpxLWJtQ05hUjNBZVdBdEdaWHhBbzlBZWpZblZRa1BvYWQyckRwR3dzVDVlYmd5eWhqWGs2UjlzOWw3a01EVnh1bXo0cndOam5lT0p2RTFKZGNULUxaWHdNTTQ?oc=5",
+"s": "Anadolu Ajansı",
+"d": "2026-12-03T20:51+00:00"
+},
+{
 "t": "Russia-Ukraine tensions flare as OSCE meets in \"critical state\"",
 "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZHhFelBfa25ZR0dHSVZGVkpvRlMxZ3Y5ZFJYLTkzS0JfZFdqU2xqRW5kN2JoRGhUdWlNOXA0Vk9XRnVyMmxjcmliTE5HeUVvTHNqTFdDcFlHdGxJNkk3TWhKN21pY1c3YVZyNi1NdnhaZGpDbFBJRHhtangtRUo1dENFVmI3anN6OERyMTlPVFBwMFJybE9qOFdGSnMwd3RVUWRYUnNYVktLNzd2Uzh4RzQ0VVhRclot?oc=5",
 "s": "Reuters",
-"d": "2026-12-03T18:52+00:00"
-},
-{
-"t": "The OSCE Ministerial Council in Switzerland",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oUUNKM0E3eHQ2OWpUOGlNTm9zcWkzVng5dV9GX3FqeVpyRG1PRlA1N3B6Uy0wNmVwSGxSMmtsSUp2YzNjZGxqczNZNGc3Z1NoLTNBcFdJNllGQXdPYmx5MW9JUHR0czF0Nnk0VGdUeXJXZUZPMThmOTZhNFhMUzQ?oc=5",
-"s": "Valtioneuvosto",
-"d": "2026-12-03T13:12+00:00"
+"d": "2026-12-03T19:04+00:00"
 },
 {
 "t": "Switzerland's Olympic dream wins over parliament",
@@ -2024,10 +2024,10 @@
 "d": "2026-12-03T11:11+00:00"
 },
 {
-"t": "OSCE meets in Switzerland with future clouded by Ukraine war deadlock",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV2lZTzlFajdadmxPUGxUaTQ5ZlFVTG82bVAtdWJfbGQ3ZFZvT2poTDdsR3JmSjVtRV9QT3ZuWUpuMVp6YUZpTmx6Z3pLZmp6UHNUTVhTY0RGbHRmYVRtbDlHUjdnUy1qbkpEcDhXd2J4aHRGbXg4REduWjBZMmc0bjdXM0w?oc=5",
-"s": "Yahoo News UK",
-"d": "2026-12-03T06:03+00:00"
+"t": "The OSCE Ministerial Council in Switzerland",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oUUNKM0E3eHQ2OWpUOGlNTm9zcWkzVng5dV9GX3FqeVpyRG1PRlA1N3B6Uy0wNmVwSGxSMmtsSUp2YzNjZGxqczNZNGc3Z1NoLTNBcFdJNllGQXdPYmx5MW9JUHR0czF0Nnk0VGdUeXJXZUZPMThmOTZhNFhMUzQ?oc=5",
+"s": "Valtioneuvosto",
+"d": "2026-12-03T13:12+00:00"
 }
 ],
 "620": [
@@ -2044,24 +2044,24 @@
 "d": "2026-12-02T13:50+00:00"
 },
 {
-"t": "Portuguese economy expected to pick up pace at end of year",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3NZeGQtbUR0a0p5bW5yRDdmRHdpWFh0SUFtNEZXWFg3X0Q3eGdIb1R0VGw3SEMtLXNRZVItWjAzdVJuTHlFZUdxc0Jvb2VvblV0ejdvaDVEMl85MGFDV2oxSUlfWWR5b08xemNTR19tdjUxUURQNW5IZVdGOTAtQ2ZZMkxfdmEyNm1rU2E5VHlvWF94Ny1vOXJDbE1FdGlBRUt5WGVDbw?oc=5",
-"s": "Essential Business",
-"d": "2026-12-03T17:02+00:00"
-},
-{
 "t": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
 "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnFvZllsU21HbGdCYkw4NGJ6RmR5Ykk2cm1TWTZ3a0ZtdnlmN0VKZ0pIa2VjYjV6TTNpbC1HQmZ6TmhGWlJHOExjeG1YTGlFM3EyQjBoTDg3d1J5SHgzalkxMkpVV3VfRUNSaDVSNFFFZkNiVVZoa0lYMUR3QlI5T0dUdExCazhhaHlGa0EwendfenFfbFg0UzRyX2RMVlhtdkw5Rg?oc=5",
 "s": "European Spaceflight",
 "d": "2026-12-02T15:39+00:00"
+},
+{
+"t": "Portuguese economy expected to pick up pace at end of year",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3NZeGQtbUR0a0p5bW5yRDdmRHdpWFh0SUFtNEZXWFg3X0Q3eGdIb1R0VGw3SEMtLXNRZVItWjAzdVJuTHlFZUdxc0Jvb2VvblV0ejdvaDVEMl85MGFDV2oxSUlfWWR5b08xemNTR19tdjUxUURQNW5IZVdGOTAtQ2ZZMkxfdmEyNm1rU2E5VHlvWF94Ny1vOXJDbE1FdGlBRUt5WGVDbw?oc=5",
+"s": "Essential Business",
+"d": "2026-12-03T17:02+00:00"
 }
 ],
 "372": [
 {
-"t": "PM to 'make sure everything possible' being done over NI budget impasse",
+"t": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
 "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IcGRRNmd5LVpJTGNITkc3S0dJZ1hXV2o3WXNsVFcwU01OSkRiTXhkLWI3RjFZVVJMbFkzaWtCTnpweWRxRWFNUzRaNkViZVNFNjZLM0JwNENwT1U?oc=5",
 "s": "BBC",
-"d": "2026-12-03T17:04+00:00"
+"d": "2026-12-03T21:36+00:00"
 },
 {
 "t": "Archibald reappoints member to the board of Tourism Northern Ireland",
@@ -2076,10 +2076,10 @@
 "d": "2026-12-03T08:22+00:00"
 },
 {
-"t": "Compass Group UK & Ireland named as a supplier on Government Facilities Management and Security Services Framework",
-"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2FBV2pELWhDVGtsbVctMy1ZVGhxaTY1eV85c1IydkNHTEk0MFh6NUJVbTJOX1hVLXJZa2tzMzktdUx3Sy11SHlFeUt4VjVWeTBBMHNxS25KeFpoMmhaMzB3bFlzVDB4eHJMVzY0WWp5MmliT1p6ZzdSWjFDSURKVzJQT0R1SnJ5V0pXV01BeVRja09QOUhKcFJKOGR3YjlkM3VpQVFBVnNYVndCd2hBOG53ZmJPSktMWGN0TlNhdDdKdGtfNWpQOU1PREwway1Pa0R5VExodXcybm1CR0lfSlA1RHgwZw?oc=5",
-"s": "Compass Group UK&I",
-"d": "2026-12-03T13:16+00:00"
+"t": "Burnham urged to ‘deliver fairness’ to Northern Ireland ahead of budget meeting",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc3dDQllJYS1iMjR3U3ZGdDBRZmh0cldRWTNoUlFnWW40SGJqdU8xTDNITHBtc1lBbjkxS1VRT3U0YWtLU1BNaGR5NnVrdWJiTFZRTGpVZmp0dWxEajlVQkdhLXVSZkR1TTN2SkxlTkJzcDJwS3NOalMyTnQ3anRGWGlCd29Zd0U2U2NIN28tWU9YNmtyZ1EwV2hxdlhMZjRocEpBVTdpWDIzWjI2aFNPa2V0V2hsNzFLZDBpV3Vn?oc=5",
+"s": "London Evening Standard",
+"d": "2026-12-03T17:46+00:00"
 }
 ],
 "440": [
@@ -2116,16 +2116,16 @@
 "d": "2026-12-03T15:36+00:00"
 },
 {
-"t": "Minister Tavio to visit Riga",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWTRGYXRoZGVVcXJjenFneDJ3bEJfUy10b0FRTWZnSEswcGtaNWVQQlJLUFRDUGt1bGx2OWhBZzNQSUhQX3JXT21JMGRxUEQ2ZjVEenByZ3hISWo0bHFEczQyMzFIUFd1dTJ4bTNyMkNoZ3pXb2dlQld4c1o5SXZNQmVZak5vMUN2d05tQjhDaVo3V08yejZmRnBrbVBvb0ZZQ3ppb2JBOUpmUWxKMmZmSDhLU0tWTlZWS29WeTJWQXluSnJ0bWZEaA?oc=5",
-"s": "Suomi ulkomailla",
-"d": "2026-12-03T13:50+00:00"
-},
-{
 "t": "Mr Viesturs Vitovskis, Minister of Justice of the Republic of Latvia",
 "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXltdkkteHhNbjVuaW9GU2NZNkZaa3BNMmFPWWRzbFN0YzNlTGJPTkFEcHhGeXhSbkFTR3NRbGFTaHVoVDZxeFdjRGcxbk5LZ1JjMVZ2VTQxQ09BdVR5dnNYVG9IX0N1cVJiSnJ2RkNuSVZlblI3Ym5pYmVFSGt2V2ZIc3JXWHRIc000MC1TQ0RPdE4yZ0M0?oc=5",
 "s": "Eurojust",
 "d": "2026-12-02T08:00+00:00"
+},
+{
+"t": "Minister Tavio to visit Riga",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWTRGYXRoZGVVcXJjenFneDJ3bEJfUy10b0FRTWZnSEswcGtaNWVQQlJLUFRDUGt1bGx2OWhBZzNQSUhQX3JXT21JMGRxUEQ2ZjVEenByZ3hISWo0bHFEczQyMzFIUFd1dTJ4bTNyMkNoZ3pXb2dlQld4c1o5SXZNQmVZak5vMUN2d05tQjhDaVo3V08yejZmRnBrbVBvb0ZZQ3ppb2JBOUpmUWxKMmZmSDhLU0tWTlZWS29WeTJWQXluSnJ0bWZEaA?oc=5",
+"s": "Suomi ulkomailla",
+"d": "2026-12-03T13:50+00:00"
 },
 {
 "t": "Latvia tightens Russian border security due to hybrid attack fears",
@@ -2154,10 +2154,10 @@
 "d": "2026-12-02T09:56+00:00"
 },
 {
-"t": "Estonia Closed Its Border With Russia. Here’s What It Means for NATO.",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEItVmVDZkcydGlSRDlnM0tJS2Y1V2xtRmQ1cUxwdTVuZjRRX2ZYNUExVUxodU5vV2FJc1p3aXI0YjItdTJaVnN4VG92Qk94ZGRqdWlaUEFQZ0RLUFBMUWF6a29aanZoRUxwS3BYb2gxVUlLN0wtbXFVbjJKQjY3bG8xSjlwOHMwdTVvTllHTXphQ2lWSmFwcUR0d2FvSTJXS25yY0I0OVJaMHFiVDJtb3lB?oc=5",
-"s": "Council on Foreign Relations",
-"d": "2026-12-02T23:09+00:00"
+"t": "Estonia Admits to Paying for Think Tank Study on Russian Attack",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOXVETG51bmJEbEVsZFp6dHdvbWtUQlhkN2p5ei1kR2ZJY1cycDEzRUN1TXhWRFJDN3A1OEdjakdtYnRJN1kzM21lOVBnVHBMM3VpWTM4ZDRHNTczdEJoV0s5TWZhYUFPLUhodmRQS2FBTVBVeFJ6ek5zR2JqX3d3SzlVcGRWMG9wNWhNOEllUmlqQ2Q3c2N5OFN6QVkyVldoU1MwRHQwZjR3a2pmSHo3cU81Y1E?oc=5",
+"s": "Bloomberg.com",
+"d": "2026-12-03T19:27+00:00"
 }
 ],
 "051": [
@@ -2166,6 +2166,12 @@
 "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYWVCSTBkNklTMXhhbXlMX1hsMjJiR2YxWW40U0QwcjIyaFRFOHBjWi1RV1VmRHRoWHhyVUU5b3pmb0VIekU5U1F1MzNCU2c1dFJQSTFyOW1RMXA4akpoZEo0UnZESEp6Zl81VVpQbVc0MHRSOFhaUzBhamhiWUxjd0tiRmJwMWdNRHI0ZQ?oc=5",
 "s": "JAMnews",
 "d": "2026-12-03T16:02+00:00"
+},
+{
+"t": "Russia to hand Türkiye, Iran border security to Armenia by 2029 | Daily Sabah",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQczlrS0x5ZXNJUHVoT2lQMF93T2x0ODVVS2ZmMU41WWMxR0RiWDB6LWdTbVN4QVVlVXFmTm03QTFZM0hIaTdYVWxLeTJtTS1hakpvREFpTmVhLUpUSWJzbXhUZnNnREp6ekJkQl9PNUlXc1VYYi05S0h4X3BGMk1xVnV0RmwtRlEzZ1lRdWI4OG41cEc0RmtpLWotcUJFVVc1QzB2NHZydktmd9IBqgFBVV95cUxQczlrS0x5ZXNJUHVoT2lQMF93T2x0ODVVS2ZmMU41WWMxR0RiWDB6LWdTbVN4QVVlVXFmTm03QTFZM0hIaTdYVWxLeTJtTS1hakpvREFpTmVhLUpUSWJzbXhUZnNnREp6ekJkQl9PNUlXc1VYYi05S0h4X3BGMk1xVnV0RmwtRlEzZ1lRdWI4OG41cEc0RmtpLWotcUJFVVc1QzB2NHZydktmdw?oc=5",
+"s": "Daily Sabah",
+"d": "2026-12-03T18:52+00:00"
 },
 {
 "t": "Pashinyan and Putin seek common ground at meeting in Moscow",
@@ -2178,12 +2184,6 @@
 "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFJvU1RZNTVnZ2YzTnlybGNnZkRPeGNCTlBvaEVmS3JES3BoRGFVYWpjQmM1ZWpLUTZpUi1jQ0NoY280bldTdTJxVDZ1TS1ibEJJb01KcGlEcDZkSWxOVHoxSkxzbUU5V3VJcnBtaDBXQVpzSmNpMW1BelZGelJISjg3TFNwcUF0WldwTXVxbjZLQVBUWHdITll3eVAza0tHeW5FZ3J1bkpkUmhFeWY4cWh5YmM5RzZOTVdKREc5TQ?oc=5",
 "s": "UNITED24 Media",
 "d": "2026-12-03T19:54+00:00"
-},
-{
-"t": "Pashinyan says Armenia no longer needs Russia’s military base in Gyumri. Why is it there at all, and why is it now more trouble than it’s worth?",
-"u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNSDRGTHRWTGhEaDJnZDU5STllX3lvZldyeUpGenNBVVdJckJaT0xXSS1vclBfTnFNYzMwRk1LdmJwOEFvVms1Q19JNTRUaGFwX2JMUUw1a2RLVFQ4TWNDenkwQWlJS00yZkpFS281Nk15RGpaZTY2Z05wY0RYcEJZcV9ydnFpU0Z4cWNWcEtFNzJVdEV0RnROQUlhcVRPTHduZTdDVWJnbkVRVnVYdjhidFFwMDh0TkRSNnp2bC11d2hneXg5ak1MZVNkS29TN3dKek9rMUNSOExqYzN5aUFKSlFBYUZvSmFIR1J5YzJ6OWxvSlBmMFd3MUg3T19LaEJnM1drTG01a3c1OHNNWnfSAZMCQVVfeXFMTm9rVzFFLWZtMFNDZ04wenFjRUwtUnVMOVZVMG1hOTIxcmE4aG9RVk5UZDJqREtUU1F6dUtmZk1Fam93ZDdETFBwZnpwak1vZ3hxYWFRemVaOVI2SWdVR3RIRmpvMUZTVEpLTzFyZTJRV09NWkk1U19kcm1NWW1XTXJxXzE5bmlXdU9oY0RvanlIQk82NXdkVjc0THZTQXdZUGVTaExjVDVKZXB4Z1kzcmFmLWxqb0pqZ0VtWDRsZ293TUFGN2tJRnpwdjRFS1psUnVqWlBKY2hBRUJVMXlUNUxpQlVwY0U1dDRWWWZDS2Q2NGI0amhldzFnNTZLX0M5MmQtUzh1cDlGbmk3WVZNdy1yNWM?oc=5",
-"s": "Meduza",
-"d": "2026-12-03T19:12+00:00"
 }
 ],
 "031": [
@@ -2221,7 +2221,7 @@
 },
 {
 "t": "Kazakhstan cements position as Central Asia's largest economy",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcU8tM3FMRzFWcDVmR1ViU2MwWncwYk1iaU9CMnVCUVV4SUlMQ3hvRnhLRF9CNlIxVkxOUnY0cEYxQ0ZVYVEyR0hCUEhYY0J0dVMwTVptdHBQcVpZdC1rTHlrb3l1MGdPbmJ0ajlsRktPMkQwY2piNVlveG1ONjJhYzVjUFVrYWk2Mnh3eVdCZmtpdlozSjZueDVR0gGaAUFVX3lxTE5zTzFfVmYwSVBqSHlreWFzbU9IMUs2ZDBFQklsbnNLbWc5M1BOR3pqR2RzVS02N0xzbWVMaUN3QU9EcHprUmVXWUlwMnZNOUJDOGtoYzNUNDNhZ2xHbVl3dkJyYU5uYTI4UEgwQllILWszRVNqY2xta3pDenRDT0d1NW1YS3ZQNmFZT19ELUpmSjBkcVdDQzhxY2c?oc=5",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc08xX1ZmMElQakh5a3lhc21PSDFLNmQwRUJJbG5zS21nOTNQTkd6akdkc1UtNjdMc21lTGlDd0FPRHB6a1JlV1lJcDJ2TTlCQzhraGMzVDQzYWdsR21Zd3ZCcmFObmEyOFBIMEJZSC1rM0VTamNsbWt6Q3p0Q09HdTVtWEt2UDZhWU9fRC1KZkowZHFXQ0M4cWNn0gGaAUFVX3lxTE5zTzFfVmYwSVBqSHlreWFzbU9IMUs2ZDBFQklsbnNLbWc5M1BOR3pqR2RzVS02N0xzbWVMaUN3QU9EcHprUmVXWUlwMnZNOUJDOGtoYzNUNDNhZ2xHbVl3dkJyYU5uYTI4UEgwQllILWszRVNqY2xta3pDenRDT0d1NW1YS3ZQNmFZT19ELUpmSjBkcVdDQzhxY2c?oc=5",
 "s": "Qazinform",
 "d": "2026-12-03T18:16+00:00"
 },
@@ -2298,6 +2298,12 @@
 "d": "2026-12-03T09:12+00:00"
 },
 {
+"t": "Opinion | Antisemitism Moves to Thailand",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42RERXQUxCelRuVWpXcFpvNHRkRjRueWpacEVoTlY2SU1TcXJRbjFfdmlTNDRhX3dQTlZMZ29zc2ROc3A3ZjIxWjQzWGIxOUQ5dnZtNm5hZXFHQVlCOXdWOXlYQnhlTE40QVVYYzFNSFpRbW51NHc?oc=5",
+"s": "WSJ",
+"d": "2026-12-03T22:28+00:00"
+},
+{
 "t": "Ericsson marks 120 years in Thailand with new Digital Thailand report, charts path for the next phase of Thailand 4.0 with advanced connectivity",
 "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxObTFmNVBvOUdIZzFrN0xLaHh3TnlleWlNS1BENDBkdHczaGdKQzBlamMxUjFaZGpQNHdLZEw4TFpMZER3dkdmWDl0MDZsRmR2ck1pUnBldkduZjNVdXV1VkVRbXV6YUxtNGJmNTZ1MkhZdFZ4OHpaVlZzbWNuTzZfNmx4WC13N3lLQVNPSnVBWVU3eFJlQnRYeWlLWV9pa3VuQzZpUnNQN3N6Z3h1RXZ4bUNpUzl1QmxnVk1ESUFuVFNkZXBfN0xlTWVjdUZxbDlnc3FBUVJEMUZ0WmhaVjBBNVdhSnY0R1J6NkJzbUpzcDhnTEdIR0pnalpjbkJuWHhfVGE0MnVBQzcxZVFsTzk5TzZibmt4dXVGSnYyQnRR?oc=5",
 "s": "Ericsson",
@@ -2308,12 +2314,6 @@
 "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTEkxQjBUWFpOVk91c0ZCaVZ3TmgwbDdIM1Y2VS14eEVDWkdPNG5iOU9VM2ZRTGtfb3ItdmRTMmxacWFTOVhNb1RtSWlha1ozNHRQbjE5VlhaWE9IaWdibGJzOWp1WkF0eTZPcE1iUkdYX0RTVmlqVGJmeHdQczZDOVI1dkhGRkR5cWhMU3Zkd1hac3BkRE1PT3NpelJ6NmxZWmRmckRRcTJ3ZndqenfSAbMBQVVfeXFMUFoyTnBCR2VOb2ZjbThILTQ1bkRQZDhtQnRLVDZWVkt0UDU0RVdQYTFfSGZJeFBDQTl6b3R1RmZIUjY2ZW1HOFFheGhzTlQ5dVVyRWYwU1BrYmJqOU5hbmpDVHl6aE9TUmczOUg5LVB6SHZaMWJkQ2w5VU9PSXhNejhKWXV5ekJtU3VFcEk4VVJqNmE4UTh5b0R6S3hSVGMwbUdQQTZUWEVOaGdoeWM5bWR0Rjg?oc=5",
 "s": "Al Jazeera",
 "d": "2026-12-02T08:23+00:00"
-},
-{
-"t": "Vice foreign minister celebrates Taiwan-Thailand ties",
-"u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EQ2JzQUhuSVBXbEI0ZXI0Wm5RbE1nZDdnRGF3TGk3cm8wazUxR0JZUThTOU1ITko1UFVSYVl5R3VHNE12N2c?oc=5",
-"s": "Taiwan Today",
-"d": "2026-12-03T03:57+00:00"
 }
 ],
 "704": [
@@ -2336,18 +2336,18 @@
 "d": "2026-12-03T11:21+00:00"
 },
 {
-"t": "The Vietnam War: A Trauma That Lives On",
-"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fMFBnbmJsS2otVm9wSXA1cTRtNlA0NUxlcmhOR0ViZFIyTGVBY1NGNTFvM29uRWh1djNHWFVUSjVWNXlrZHJJNGhBTzNQZjlRdE5GdzNlcFlFbG15YlFOdGJ1RWM4dzZYV0RrMnVidGI5NkR5cWszWnBLZ9IBe0FVX3lxTE1uakl1eF9ydktUdFBCUndUOW9DZVdDWjZHUGoyenJ1NWpMSDJCOVlIekI0TWFuWDNrTzBpcDI4dzU0ZHZ6eVNtS3g3M3ZjUjJEdDAwVmdWQV9KWTN0VUNrazRVRUlsRnlPNHlndGl4Y2Q2UFY5ZVRlcURwbw?oc=5",
-"s": "DW.com",
-"d": "2026-12-02T02:24+00:00"
+"t": "John Wayne was known as America’s cowboy. His legacy is complicated",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdVF2WWlzWk9jRk5md2dTWnBja2dOY25SODZSUzlERlJZMWtIT1hkS1V6elpLNGc3R3hJTmRTYTlWVldYVmRvRGxNMUtMN3ZCdFQ3SUdVQlZwaUxrMG5JbTBJZWM3QlNkU2p0NWRWQXZQdC1mQTFERFRBdDUyQVpnTUw0NXF3T0trTWN2dU9sTDFFQzBBbVlPNFV3cVRGS084a01sMHMtbnlNZkU?oc=5",
+"s": "USA Today",
+"d": "2026-12-03T20:17+00:00"
 }
 ],
 "458": [
 {
-"t": "Malaysia Under a Cloud",
-"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NNG9vcHVScmlGYm04eXpiWnpBS3l5bHByci1jTW5KNmxPaGJPYlRSZGE2QmtDb0hENjMyTWcwZW56LVlmdnhVYTdGbkRueDBHTGFvZ3ZRTFV1dmNFYXpRc29nNTdHQQ?oc=5",
-"s": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-"d": "2026-12-03T13:53+00:00"
+"t": "Malaysia to discuss concerns over growing Mossad activity with neighboring countries",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPczV0Qk5MQTVfcHJvM2JKdU51LVBuWGE3N0NISjdmUEtnWTZjaDBGZ09aNVpJT19WRG9rNmY0WWZoWWJ0bzFiVFMtN0VRRFJvZ1huNFhXOHE2ckFRRDRSQ1IzR19ONEswWUszeFlZOFJ5YVNWRFRTdXRDRFBsYWQycEx0NGhaVmh2TVNGem5NWkdTMG1vcGFyVklHZ0M4UENVN2t4bUJTd0VHQTNsSW9wYWdXNjJHZVItUzNJSjA3YXcxY3ln?oc=5",
+"s": "Anadolu Ajansı",
+"d": "2026-12-03T21:16+00:00"
 },
 {
 "t": "Malaysia publishes plans for increased carbon capture and storage",
@@ -2356,16 +2356,16 @@
 "d": "2026-12-02T12:48+00:00"
 },
 {
+"t": "Malaysia Under a Cloud",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NNG9vcHVScmlGYm04eXpiWnpBS3l5bHByci1jTW5KNmxPaGJPYlRSZGE2QmtDb0hENjMyTWcwZW56LVlmdnhVYTdGbkRueDBHTGFvZ3ZRTFV1dmNFYXpRc29nNTdHQQ?oc=5",
+"s": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+"d": "2026-12-03T13:53+00:00"
+},
+{
 "t": "Malaysia: Thousands Face Deportation to Myanmar",
 "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMWNNREY3VnZSWnlURVBKQ01wcHAteWltcFpici1aUkFUd1dKejF4WTJNMktadGZkSzJZWklTYnFiTF9wMlVOQ1Q1bmM5X3NJekEtUmVXZm9SYy1WZVNOSUJfREotTThFcWY2ZDVtYnJ0aURKZktZVUtPVVhnVW0xMjZUTl9pb2Jwa2c?oc=5",
 "s": "Human Rights Watch",
 "d": "2026-12-03T00:15+00:00"
-},
-{
-"t": "Malaysia Court Clears Ex-PM Muhyiddin of Sedition, Report Says",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnd3VzktRDc3dUxzRHRaTExxVFhpRUlNcG01MXczU0VPMXpiSEM5VjdIZFl3MGxhNFAyb3E4SXk4MGlPb1Y0ODNvS2txVzVlUHVIRlZwTGZpcjlHbUZmOTk3M2xvcV82MDh3YlRzOWZMLWw1T2Q3VzRLSU9adjJLakJZQms0SE9KdGh6Q0VyZHVITE10V18tLXd3c0ZFSDg2RlJOMldPbTh1bVl5N1FQaDNISUw?oc=5",
-"s": "Bloomberg",
-"d": "2026-12-03T05:05+00:00"
 }
 ],
 "554": [
@@ -2376,16 +2376,16 @@
 "d": "2026-12-02T04:02+00:00"
 },
 {
-"t": "New Zealand's Black Foils crowned 2026 SailGP Impact League champions",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2tIbmxVMkpIaXNLSnh4bGw3NVVQNi1TRlZOQ19nQlZ1YV9ITElrTnFVWTVJbnlBamwzSm1Dd2VNRUQ5RWxFX3RRREFFdGN4M295Nlp1UWR6emkzdzhBcXlLamZFSEk4X2NCdHBUczVzZzUwbFg1eU8xdk9GY0RlZFVRN0twUQ?oc=5",
-"s": "Sail-World.com",
-"d": "2026-12-03T11:54+00:00"
-},
-{
 "t": "Graham Norton named honorary New Zealander of the year",
 "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVpXbHhYXzQxenpUY1EyUzEzbm0tOFpLamJFTWxyQ0lkMGNkV2psZUlQX0FsUm9WSDlId0c0eGhDU3EzTnI5RmhSOVc5T1p5WU1IZTZTckNIQVRFeUk4NVdZdmZhZGtDTnNaRHVtTWtmcWljS2prQUt1RnU0bmpvVFdkMTBGMnl1RHIzQ0h2QTV3ZEF0dVVQVUlQdW9zdw?oc=5",
 "s": "The Drinks Business",
 "d": "2026-12-03T10:43+00:00"
+},
+{
+"t": "New Zealand's Black Foils crowned 2026 SailGP Impact League champions",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2tIbmxVMkpIaXNLSnh4bGw3NVVQNi1TRlZOQ19nQlZ1YV9ITElrTnFVWTVJbnlBamwzSm1Dd2VNRUQ5RWxFX3RRREFFdGN4M295Nlp1UWR6emkzdzhBcXlLamZFSEk4X2NCdHBUczVzZzUwbFg1eU8xdk9GY0RlZFVRN0twUQ?oc=5",
+"s": "Sail-World.com",
+"d": "2026-12-03T11:54+00:00"
 },
 {
 "t": "New Zealand Permanent Resident Visa: NZ$1m Investment Route Ends May 2027",
@@ -2408,16 +2408,16 @@
 "d": "2026-12-03T05:38+00:00"
 },
 {
-"t": "Chile reinstates key permit for $3.5B Collahuasi expansion",
-"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcFBtM1dhTXktcEJrTU1nRHJkNjJhaGdZMkJnMkhmdWRjTTg0cTRuUjU3VVA2WjZHZ0RrdEtoN3l6Zk0zcklQNkwxNW01d2kzbV9LRFpPOTF1a1Vfazh5Nnp2Z2JDSGc2Y05xT0wxNXNyamRUckdZT3ppTlk0ZlM4X1FPUzZmTXhS?oc=5",
-"s": "Mining.com",
-"d": "2026-12-03T19:07+00:00"
+"t": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iblZCV3g0Vl92ZldZSmNlUmlyQWt0YWVpTkJJVHowTVZnM2lDR0EwSTZ4OXFadk1BLXIzMnVIRktDb3FBNGEwaHdRNVVhMnFVN1J4aWM3NmdrV1ZnQlE?oc=5",
+"s": "BBC",
+"d": "2026-12-02T16:57+00:00"
 },
 {
-"t": "Chile's Mapuche live between resistance and change",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN011RGtsMzFJaEx5MGhWODFnV01IZXhMTFRVendPZ01ZdEt2YktSbnljc0lPUjRjYWlGTnhpWHBMbTlrYWFJMUVUcEtQdmNZbkNlZk4yYlQ4RlFMeDE3T0J6NExncGtoYnp4NGl4NERMeHRNeDNjUVdxZzRrNGwxU1VuR1JZTWlqWXc?oc=5",
-"s": "DW.com",
-"d": "2026-12-03T08:57+00:00"
+"t": "Why were most ordinary Chileans excluded from government after independence?",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0p0RUVLeXdyMHlVZGlDWTlMUVZuTUwwMF93bV8yUTlWSEFPVGE2UmhXLXVmYkFnVTdzSjNBOE44S1ZiZFZxa1l1SjkwWFJIRkxwdVBIdm9rNHRqU3M5WVpnTDNIUlV5ajlSb2ktbmRnTGo2Zl9mZEQzel9iNWtBaHlNMjNxRGZiR3FDLVR3OG5rdS1NajM2RDFnWm4zZWVVNWJwMGxkOUFkcGZD?oc=5",
+"s": "Britannica",
+"d": "2026-12-03T18:36+00:00"
 }
 ],
 "068": [
@@ -2448,16 +2448,16 @@
 ],
 "012": [
 {
+"t": "Somalia, Algeria agree to accelerate bilateral cooperation, establish joint committees",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPekNPdEdUYjhuY3VlQVVZWkpqZm04Njk2d0xvVGcyWTRIT2pQTHQzSlhxSFQweVlxOWd3RHRYME5CNXB3OVZJQkwxX080U0g4V1dZWEJCempkRVBWb3dmSHhQUkhKNTNCa3J6bXdCaHFWRzZYUDRRM3RzMV83V1gwMGlqTzg0dGZ0aFZXTEdKVVhSVU1aM3phVDFyOGZnX3RWVzFRVHNfWERUSUhzUE9xUDFfT09UNHNlb2VWNE05dUpVT2NJcUFIdkFneHFFaG5HbEtOY2RR?oc=5",
+"s": "Hiiraan Online",
+"d": "2026-12-03T20:51+00:00"
+},
+{
 "t": "Algeria seeks to boost integration, reduce import dependency",
 "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORjhfRjdLUmpDRkpVSV9CR1NpU1RQU2REN1hseTZPbWtHNm5RNjNpUzRVU09ldklpV3A0a3lETjBaOTJQd0FWNHJNSUs3U2ZON0V0X2Rzc0czckk0VVM1RkR4d0N4azVkZWk2RXc5Y3RVd2J6dVVBM1hGUDZrVEtobHFlbGpiV1NVOFdsR25GVGkzS25lMVRTaldwajRSNVVQNlZVZTR5aUJ2ckszMTBaWVNMcExKUnhkNy1KOFlB?oc=5",
 "s": "وكالة الأنباء الجزائرية",
 "d": "2026-12-03T18:29+00:00"
-},
-{
-"t": "Somalia, Algeria agree to accelerate bilateral cooperation, establish joint committees",
-"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPekNPdEdUYjhuY3VlQVVZWkpqZm04Njk2d0xvVGcyWTRIT2pQTHQzSlhxSFQweVlxOWd3RHRYME5CNXB3OVZJQkwxX080U0g4V1dZWEJCempkRVBWb3dmSHhQUkhKNTNCa3J6bXdCaHFWRzZYUDRRM3RzMV83V1gwMGlqTzg0dGZ0aFZXTEdKVVhSVU1aM3phVDFyOGZnX3RWVzFRVHNfWERUSUhzUE9xUDFfT09UNHNlb2VWNE05dUpVT2NJcUFIdkFneHFFaG5HbEtOY2RR?oc=5",
-"s": "Hiiraan Online",
-"d": "2026-12-03T17:39+00:00"
 },
 {
 "t": "Will Israel Fight for Morocco if War Breaks Out with Algeria?",
@@ -2466,13 +2466,19 @@
 "d": "2026-12-02T18:22+00:00"
 },
 {
-"t": "Geopolitical tensions create opportunity for Algeria’s LPG sector",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcmtxTk9lSzZPa2p2Q2pURmpuTkZyaGVra1pYenkzNE91eFkwbVhKRzhXVGhBNlY2dWVkdUdpV252T1h1Smg3azRFbGU0U0xOeVpVZm9yY0N1eGpOeWJLY1p4OUZwU2JVYmdkUDhQMGtLZm5kMXdoQjZrYkM4V0dITUZmUnhUM2JrRWNsdHI2MGJDWVpzUjROT2ZOYU9OZlJhZjctRw?oc=5",
-"s": "Hellenic Shipping News",
-"d": "2026-12-01T22:03+00:00"
+"t": "Ugandan students stranded in Algeria as stipends dry up",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaHk1QkZjbHZaRi12cTB1TUJuOUJRM2ZlWjg0SlVUbVU1Szc2Y3lDU0p0UEhCZUdUR0RfR3RWUmp1Q1IyYVd4bUhiVVFONUVWbFBucl9OandsZ2hzS29CTlJTTHd5dDFYWGlEb0Z6ZG5MaF9RNUp3ek12Wk5taWp0R3ZMdFpUQ0JZeThEZks0TQ?oc=5",
+"s": "Uganda Observer",
+"d": "2026-12-03T19:18+00:00"
 }
 ],
 "504": [
+{
+"t": "Morocco, US strengthen military cooperation",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96RVFZYS1HVjFtdkRKcGFyM2lESmItZ1hSYXJxUFExcEF6V3BvbG9qeXZLWDAtbEhmZkhhNXEtRHJ2RlFFRWxmcERhQ2FxZExHdVB5RVIzbk1GT3dSVVFORkJOR2FHcFF6bndEN0V4dmk?oc=5",
+"s": "APAnews - Agence de Presse Africaine",
+"d": "2026-12-03T15:28+00:00"
+},
 {
 "t": "Hammouchi strengthens police cooperation between Morocco and China with an agreement on AI and public security",
 "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPaWFkWGdtb1RsTEtucjhtamktWG5vdkxPcXVNVFhMemFvZnFjbTYwNk94Qm0yNzN1cVJEZFZSTllwOTA5aFZhbV8walctRnVFems2dzdDVFoyUjB4SFgwc3ZuTjBqQUdBRnRYOFhJeXlyeF9BZDY3ZHNydHdZQWxqOHhHV1ZFWml0bmlXUHpZTkVST21fb3ZvZGxRRWZ2VVJSWlEtNlBfRFZIZTdXZFRaMWhyQTFpUXpaSmdzTmVkb0gyUjlMYmI2TzBHelVrYlA4eFo5MV9LX3RCUkNzV3prSmRMV21VZlFkd0tTZ3JvTnV0a2ktdHdodV94VVdBZ050UVJz?oc=5",
@@ -2490,12 +2496,6 @@
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mX2laS3p1ZzdqVnpHcHFaVUdIMUdaMnhpa3dZSDhlVU0zNUFjbmlVdk5uVGtkX3N0RGFvOHptRnpRVU41aktlbnFJamVualRKcGhSY3lBZ2VUWlBwY1J5U3pkd0tZZWtCcUNhQ3BCUUFSa1NO?oc=5",
 "s": "DNE Africa",
 "d": "2026-12-03T10:45+00:00"
-},
-{
-"t": "IDF planning chief reveals covert military ties, new defense deal with Morocco",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14N3NKYTduWDJyUHJiRkd4UlY5LTJsa2IxaVBualhBM3ZodUI3b18xTUZTYjJCbC1VR01lTVhVd3ZjVVhaaEtKV3IwRml4ekpmcm9jWEJ1RHY0X3ZnX01Qb3BuWmp3WkVud0RCZFZB?oc=5",
-"s": "The Jerusalem Post",
-"d": "2026-12-03T17:17+00:00"
 }
 ],
 "788": [
@@ -2518,10 +2518,10 @@
 "d": "2026-12-03T12:01+00:00"
 },
 {
-"t": "Tunisia: One Year Anniversary of the Arbitrary Detention of Lawyer and Human Rights Defender Ayachi Hammami",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdThuSzdWNEFhc2xzRHlTYmNiZHRMX0xkSXloTjlfWWppT3Flc053Y3NLc0ZWVEtIdGpqZkZmRjllbnhfU1JqSEMwRGFiMEdyRUlEUlVIM3Y4azE5a1RucS1JQ29xaHRUaUg0STNWejREaXRuN1pxaGtrZGJVUHJobnBVamt3VklWUVBrSmlRWnMzbnBHcnIxbGhveDJEeHY5cVgxcllmTWpXY19ndHBzWjRaOER0Q2VQbmc?oc=5",
-"s": "Human Rights Watch",
-"d": "2026-12-02T21:00+00:00"
+"t": "Tunisia: Solidarity protest demands the release of human rights activist Ayachi Hammami on the first anniversary of his arrest",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeDlnaExFcWwtc1R1TGlsc3YxV056UElGemN6RDZPX0NocHBXUV93a0RTSGZ0eFRlMFhzRDBNQlhxbERSb3NIT2VvTndwM0tBSFg3MTJjdW14MGdrU0lCMHdxQzNVZjVGVXk5QlJrTXZiSWt1bnFiNW9iT0kyZUZreE14UmlfZlZUR05rNE1pbVUzRE5GYlVobzJRZEowNFpVdE5vLU9wYXY4UWF6NXAwUEtTSQ?oc=5",
+"s": "جريدة القدس",
+"d": "2026-12-03T06:04+00:00"
 }
 ],
 "288": [
@@ -2530,6 +2530,12 @@
 "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd0RxcUEwelpqc2NHakFHeUhZNVk0eFBLR1FJclRBdU1KN0RnT3ZVeUl4aHpHMUFoVXhQRHRKZjJYR3ZldlZGM0pJbGlPYUxISjlFSkVBcGdtYnExWHpNdmRLVzZUX1lMODJ3dnkwVXBJeVJ2Y3RnTlBfVDF5WXhmNEFyTXVjTFFJNm5wcVdDNWppd1R2QUFwYVRYcDFXSTNOcTNYMTJhWVZWMHY2bVp5U0hLcUszWUhHMlVzTTR1WWFpMUpDS3FhSzI2eTRVbWVZdkJOUWFxZTcwT0U?oc=5",
 "s": "Business Insider Africa",
 "d": "2026-12-03T13:36+00:00"
+},
+{
+"t": "Ghana Banks Hit By Cyber Attacks, 27 Million Locked Out Of Mobile Money",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDcxdjhETDVJRUpmT3hockJVeXdBQkR4LXZ4MThhcUtXOExQdzdiQzZ2TmZqXzRhNVFXSmhqZVBIZHNMbVFmUG9KRHFVVXAyZVlMaC0zamw5UnUxZjN0S3B2di1pTlljanpMOGtHRVRLYllfVFk1a2JobEF6bDdXWDZYX0h5UQ?oc=5",
+"s": "WeeTracker",
+"d": "2026-12-03T22:39+00:00"
 },
 {
 "t": "Jobs or war? Ghana’s dangerous bargain with Russia’s Alabuga Start programme",
@@ -2542,12 +2548,6 @@
 "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekRHYVJjdzhCdURWQ2ZmLXQzajBQTm9jbUF1ZGtCa2tmaVlyck5ZdmlyZ25VdDUwV0laNl85dmNXZ3hHZ1VZaThwZDZvVHdoRmJtQ293dGoxZmQwZmJfVUVRSnVUNVZoWlROQ21MVEF1c0VneU9HcUNRdlZWUFZBSlJBTmN5ZlNqT1p6ZnBpcGNSV1BXUVdnTWtUek3SAZsBQVVfeXFMUGhDTUcwWWhVS2NSX05Jb1QtRFdqSFVWR3hKOUYzdGNtWGZNZVlMRnpKYmxjM1BFME8wS0JLQm54TkdfX2lmQTZ1RUFmcHFGTzZWdmgzb3ppbHR4MzFyZWxvOHY2R0xpWl9HdkpTWTJzaVpNdVdMLUNLSFRGS1FYRHRKMU92VlBNYlRrckYyRjFKZ3BnUUhWOVVSVG8?oc=5",
 "s": "Modern Ghana",
 "d": "2026-12-03T18:40+00:00"
-},
-{
-"t": "Private sector role in power distribution could save Ghana $2b – Minister",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFc2bDMwOG5rdllqd0lsaGxzTXFOUWJ2X2Z1Z3JqTlNoY3dlZ19TSFZBYjY4WkdvRTRkUHROU0d0dWdmRHQwVVhBclZ4czlMVWlOaFpUTTZKU2FqemxDbWtfT2k5ZmpBcEF5SV9RenU4di1zUnZqdnp1bThCcTNjUl9JSUtTbGlnRkVNcDd5T3BGRnUyVmpFLVFqeXJ6MlFCQjhTQTJiYUlwMllTQWFZQW9oZ2MzZzg?oc=5",
-"s": "Ghana Business News",
-"d": "2026-12-03T11:36+00:00"
 }
 ],
 "508": [
@@ -2561,19 +2561,19 @@
 "t": "Cabo Delgado insurgency: 1.3mn displaced in 9-year war",
 "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xWUEyQWMyZjFVdXluNHBRUFpuQlJyVkRSSXc4cjhyV2Jxc3VwLVFVLWFRVmhkdFVqdGI2cUVjZnVMR2Z3Y2F0WWU1RWYxbVg0VTNrQ0ptUHRwYVVGcHFwcVppS25pOW44OFRFZkxlRnRIRFRXOFJR?oc=5",
 "s": "DNE Africa",
-"d": "2026-12-03T12:21+00:00"
-},
-{
-"t": "Sofia finds friendship and renewed confidence after displacement",
-"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVp3YjQ1RW9oZFBmWW85cmNqazFHajlTbDV1RmRYeFFjSEtEMVlHc1dGZWc1dERFcWpUYTNNcmsxZ1pjNnJLSWxaTTBOd3lrOU5DaVFabzVqeXFEd2w2d3FtYTNkZkpGWXJ3OWcyTzk3LXJKSHZQRGF1VGpUb2NpWDM0MjJ2NEFIbkhRUUJuNHVPY0liTWJWTlFWMVJNNDRKMmhfUnhsNGpsRG50Snc?oc=5",
-"s": "UNICEF",
-"d": "2026-12-03T12:32+00:00"
+"d": "2026-12-03T17:02+00:00"
 },
 {
 "t": "Mozambique: Supreme Court hears C04, who claims to be a leader of the post-election protests — O País",
 "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX2tRazlXTkRQY3N1MW8zRmRDWGtpbERoWEt3Wll1QjBZa3FoMVZMczcwVEdfcC1GTnAzaTByOVpOdGRUZHRld21aMlI4Wm5wN3l3S0pkV1U5SmxLM3NGM192cGJUT0EteEM3TERVeWZHeHpiRjRDRU5DOERObXZfZlFab0dra1pRY1VqNmFvUHRpVmdiSnk1aWZzNkdYSjdoNnFDQ0pzV1ZibTBJNjZrWV90ZjFtUFpOVHU5VlU4NHVoU1VrWXV3b19GNXA?oc=5",
 "s": "Club of Mozambique",
 "d": "2026-12-03T13:59+00:00"
+},
+{
+"t": "Why is the 2024 election result still contested in Mozambique? | DW News",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1Mm4teGJfTzVRRTR3OTBLeFFkY2JQbi1lcUc1SkpmZXpKUGxJam43MDRUN2oxTnZ1SzBmMVZPNnpJalRfUjFzU0N3RmZMZWpTdjY4ZHkyNEdPSnV3SVHSAVxBVV95cUxPcGpyYWtjR1k3T0pHb2xjQmhQOEJlUXJlTktEOWEzNi1QUG1HNDVpakFqOHlYbjVnRjJfOTM3ODVfYzNxX0RjRFd2U3ZuM21tcUg2MHJHMGFRa0ljag?oc=5",
+"s": "Modern Ghana",
+"d": "2026-12-03T18:30+00:00"
 }
 ],
 "834": [
@@ -2604,43 +2604,31 @@
 ],
 "strait-of-hormuz": [
 {
-"t": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3BEcjZlVDExaGJxWUdzWDRmdDZiN21iTXdVZXQxcjNVZUlrWXBTR2RpVHB3UW5wZFhDNC1ZTjdEQld6b094MkJ2aGFDbUZEZnd3VTBKNWt0cTFBbVlyWWU0emxZVUpFVTctXzZuQ0RhekdDZzYtRkw5NThvcC1ROHIxajdySDdXYkQzUkRFYlB3MEdJbG53ZjBNYXA3NFI5UV9yNXJOaVctUQ?oc=5",
-"s": "WSJ",
-"d": "2026-12-03T20:15+00:00"
-},
-{
 "t": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
 "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
 "s": "The New York Times",
-"d": "2026-12-02T20:47+00:00"
+"d": "2026-12-03T17:19+00:00"
 },
 {
-"t": "Inside Iranian fish market near Strait of Hormuz as war unfolds",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnFhRUlRVExhWVk4dFlMcGVCR3F1Zk1KenlRNEs1THdGeFRPMk51S2IyWi15SlBDQ3dDMHVuRHRseEtqYzNqMEJQRDhjSDVlU2dUUnZiOEl5ZVNReUFrUWhnRTFNS1YtOVo5S2FzWWt2YUtMTGhBclZWUVVLYlMtQkdwWnVRdFhCTWFLZg?oc=5",
-"s": "CNN",
-"d": "2026-12-03T15:08+00:00"
+"t": "Tanker hits Iranian mine in Hormuz as war escalates",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb1RMYnI3MENiTVZpZzN3ekdMaU5EZk15SG1BcnFRbUZWQUNqWVlkbFRpczdxaUNhUGQ0aGpaX2NNMGhYWG5YMEZ1U1FiTmdXX0pMOVFnLUxYZ0FzRi12OWt5YkI5elFTNHg2TUdZLVdDbUdkMXpiaGhid3RMTnRCbWtDdTZvZW8yb0M3b1JyWHFJZ0hx?oc=5",
+"s": "The Telegraph",
+"d": "2026-12-03T22:37+00:00"
 },
 {
-"t": "Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWxQUXVLVnNoaW9DOFdzYjVtRVZvWno4dEU5RTRTb01zOFRhYkh3c0c0Wk5qdkdrbGNUaXZLOW42QkVENTU3VUNweUxfdWxEM204UnZHUmlFY3ZHdkZuNjMwUGVPS01CbWRBWTlyN0p3aWQwUk5VNExTS013ZHhjaGRVMW42U2VLUFBMQWJZOA?oc=5",
-"s": "Time Magazine",
-"d": "2026-12-03T10:45+00:00"
+"t": "Strait of Hormuz Watch: Diplomacy Stalls, Vessel Attacks Continue",
+"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMzdGVkRCRkxtektNWVpJYUlyU2dMRFBSeVNxOVNsaHlDblpiblVTQ2d1SWotMmhUSk52YlNoalZKaGJkV1N4LUdjbXFFLVN4dk9JX1dYYnhZbHU1anY4QjBMNFF4N1JpVHNHNGUxcjk0YzRfSHFjWExic3NLTFFiVUhRVVhZaW1iZEt4eldXVFBfMnlaSmw0T1BMMnhfOGM2WmpROTF0OTZuc2t1Z1llRklEaVRwQ3FPT0tPdGo4Z052c3ZvQTMyVnRrVk9xM1JKRGJsUjhVMA?oc=5",
+"s": "IndustryWeek",
+"d": "2026-12-03T20:09+00:00"
+},
+{
+"t": "Strait Of Hormuz Attacks Outpace The 1980s Tanker War’s Worst Year",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HS2hNRmhYTVJpVTFxam5hSWVQZjRTX3B6ZmtpZVBjZ3RPSk0xT1pUZ1pFQW1jRTkwRjd2cUd4QXdMcjJpZHFXUWw3a0tnMDZPQllIT0pMQS14UER3bkY3OWR3YWVLMEU?oc=5",
+"s": "https://houseofsaud.com/",
+"d": "2026-12-03T20:18+00:00"
 }
 ],
 "bab-el-mandeb": [
-{
-"t": "Can Jordan turn a shipping crisis into lasting economic gains?",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUGJVbm1xcDNVZjk5X3NKdmpOX21PaUY2TnprVE4yUy14c01va2syb1MxY1pIRHUwYnJxTXBaSDRGcjZ5T1F2bmpzSWMzLXNqd0ZHT2JPd1hzRXZZS1ZTVWJLdzNTWmNKRWRUMjZfcUhDeGtQQ3BSVC16U3h5V19JRnFWTnpXYTJYSjU3MWRGMGtGYzdCQkHSAZYBQVVfeXFMTVBiVW5tcXAzVWY5OV9zSnZqTl9tT2lGNk56a1ROMlMteHNNb2trMm9TMWNaSER1MGJycU1wWkg0RnI2eU9Rdm5qc0ljMy1zandGR09iT3dYc0V2WUtWU1ViS3czU1pjSkVkVDI2X3FIQ3hrUENwUlQtelN4eVdfSUZxVk56V2EyWEo1NzFkRjBrRmM3QkJB?oc=5",
-"s": "The New Arab",
-"d": "2026-12-03T14:49+00:00"
-},
-{
-"t": "Guterres Warns of Disruptions to Shipping Through the Strait of Hormuz and Bab el-Mandeb",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0daZEJZbkFKYVBfYzFkTTNscUt6aG5PcG9QOTFPMUdNbDNyeG9wRVhMOWdiVVZYV2ltWktyX3Y4N0lhbUhDdlRwM1RhUWhqelItU2NVc3cxdmxsMVlqZkZOOFRtN2YxVl9kNzdTRDVFaE5Sdm9JeFJpdDlZRXZxUVJZV2RuczduWDBCYkRVY2NDQi0zWlh5RXBpOHplcVlTamNtTmNEdjRWZi1ZeG12Yw?oc=5",
-"s": "8AM Media",
-"d": "2026-12-03T18:32+00:00"
-},
 {
 "t": "Security Council LIVE: Protecting seafarers caught in the crossfire",
 "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kZk4wSGJJMnZxa0J0X3dnRV9yenNVLThvWjA2aDZqbFdocVpRODdFYVNVTFUyYkNvanJtckFaOUtyY1U1WWRmY3g2N1ZOYTQ0MjBLazYtTQ?oc=5",
@@ -2648,10 +2636,22 @@
 "d": "2026-12-03T14:52+00:00"
 },
 {
-"t": "Western Powers Were Unable to Secure Shipping in the Red Sea. Hormuz Will Be Harder",
-"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGFfa0NjcXIzYzUwUUdia1pneXhDUHRtRTkwYlprSDh5Q2d1bVhXejB2TXVsMGtHSG5sWDgweHlRemI1NE4tZjNqNEM5UHplZnRtdVRZWW1PWWwzM0VkeGpfVFhqY3FiTzJvbEZENC1tN2pOWV9DblJQa2tFUnk3cTlKSkNGSTlvVzd1V3N6QkxnMmpqWVNMR2RYZXFYSDlhTklNMC1LZTN0YVVfOERDR1M0QQ?oc=5",
+"t": "Red Sea War Insurance Costs Rise After Houthi Blockade, Sources Say",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5",
 "s": "EnergyNow.com",
-"d": "2026-12-02T13:29+00:00"
+"d": "2026-12-03T13:55+00:00"
+},
+{
+"t": "Can Jordan turn a shipping crisis into lasting economic gains?",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUGJVbm1xcDNVZjk5X3NKdmpOX21PaUY2TnprVE4yUy14c01va2syb1MxY1pIRHUwYnJxTXBaSDRGcjZ5T1F2bmpzSWMzLXNqd0ZHT2JPd1hzRXZZS1ZTVWJLdzNTWmNKRWRUMjZfcUhDeGtQQ3BSVC16U3h5V19JRnFWTnpXYTJYSjU3MWRGMGtGYzdCQkHSAZYBQVVfeXFMTVBiVW5tcXAzVWY5OV9zSnZqTl9tT2lGNk56a1ROMlMteHNNb2trMm9TMWNaSER1MGJycU1wWkg0RnI2eU9Rdm5qc0ljMy1zandGR09iT3dYc0V2WUtWU1ViS3czU1pjSkVkVDI2X3FIQ3hrUENwUlQtelN4eVdfSUZxVk56V2EyWEo1NzFkRjBrRmM3QkJB?oc=5",
+"s": "The New Arab",
+"d": "2026-12-03T14:49+00:00"
+},
+{
+"t": "From the Baltic to the Red Sea, why Mediterranean security depends on EU–NATO cooperation",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUlZnczl6OHk5MlNmSXFTbVgtLW5QcFdmNS1nTUxFX1JubHVfQnRDakNCTldPVWdVWm1uMTJRYm56LXpfbDRkNXRBZWFVTnc1RjdVY05XRDlQTlJwVDhiZkNWRlZUR3NXY2E3cDFscTlBZm16enl6N0N5ZVdwbl9xTGx0M2ZqWGVFZk5laHY5X3FtNDdTSVhleE45ZEN3Z25xZlZzWDBKWjVPemZmVjdaWUdMYVQyZWc?oc=5",
+"s": "Decode39",
+"d": "2026-12-03T11:21+00:00"
 }
 ],
 "suez-canal": [
@@ -2694,16 +2694,16 @@
 "d": "2026-12-03T10:59+00:00"
 },
 {
+"t": "MSC to raise container shipping rates from Asia to Black Sea ports",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYktfUUItR1podTdYREV1WFNuQTdjVUJjMjZVMGVPdE1HRFJvb2hhMEVVS0ppRkFGX2pVZC16WE9TVHJ4bXZCMENMOERmdGhzMXQ0ZGVFTGtYVm13Y2FKbUlNczJoVWxhVFNXY0Z4QS1lNEt5WFg1TmtSd3BQdXBqVGdfSjNFTUlnV1U2M3N3eHozS0U1SVMwcWx6NlkxQ29mNEVROA?oc=5",
+"s": "УкрАгроКонсалт",
+"d": "2026-12-03T14:00+00:00"
+},
+{
 "t": "Bulgaria rejects calls to cover Black Sea war risk premiums",
 "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWRfUmdFbl96cHFtN2pfcHU0djgwN2xxQm05Q3NuNnpDOFFWN1ppaFdtUjlSSFBaYlVoQkJGQXJickg1YnR2cFVLNEdKWENDR3g4aHNmb0hfaGJfdzhjOXBHc2I2RUY4czR6b0N0STRJRFROakxiN05CTVJ2MmdFQ2pTOVp4QncyU2c5d21qcW5KQ0R2OXp2N3Z3?oc=5",
 "s": "Business Insurance",
 "d": "2026-12-03T13:20+00:00"
-},
-{
-"t": "Commanding the Sea Without a Fleet: What the Black Sea Reveals About the Future of Freedom of Navigation",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcmJ5X3JpOHFSNkdNRk41RzF4TGJCT2cwY2RDNGJGdGdpa1VVM0xtQl8yYjBXS1QtN2xRenNsR1VWcnVrODlRVW0zcHF0dTdLU1hrckc1a19Jb0xYMzltcGdURjhLU3l5LUtFaFVDTjlEVUx3V01NeXhuNWphMlFvVzRZU01nTmptdUtVVjBZb0wwOXdhMGhqbFRRN3J4UHJhZWJLaTFfZXpUUXZIMnJXVDZ1dnlXQ2hCZk13M1V1aUo?oc=5",
-"s": "uatv.ua",
-"d": "2026-12-03T09:00+00:00"
 }
 ],
 "taiwan-strait": [
@@ -2824,16 +2824,16 @@
 "d": "2026-12-03T19:31+00:00"
 },
 {
-"t": "US Warns Americans In Saudi Arabia Kuwait And Bahrain",
-"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE44WmhiS3lKMXVCNGtBY0VQMk5KUGNSZU04S1Z3NTFEWDdPLU5samVXdzNTWG15OFlhOEFadlJsREhzQ0pLZXVTdWpzNlF6RWI0ZzFRSnE5RlZYclV0a1lValJuVmJoMkJ4RWtwZDJyTGdaQQ?oc=5",
-"s": "https://houseofsaud.com/",
-"d": "2026-12-03T14:14+00:00"
-},
-{
 "t": "These American teachers fled Iranian missiles. Then the Pentagon sent a bill.",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYOE9TWXBBSFlTWUtyM01HN1g0cWxfYTB0dXRjUzVITzVpU2dxeEpCMV83Q2NhTTlHRjNSR3Z2UEp4cUZTVmt2Uy1TaEdoTUEyWTQxdWVpbGowNmxRSDFHd3hjWnBQQmJ5VmM3RjZBNGtRS1RNT2c?oc=5",
 "s": "MS NOW",
 "d": "2026-12-02T10:00+00:00"
+},
+{
+"t": "Gulf Oil Exports Decline Amid Shipping Risks",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNODRwVXBHTnZJeGd3R3F2dnNXU3pQRWIwUFlEQ0oxenNOZW4zVjhuRUw2TmhUN0NXNmN6alpQaldwdFhVN19Jd3U5Nlg5Mm5xbTJCWHpfZEZJSlNuNEVZUFRpeHE4eFZaNGFDbnZPS3lJaEhxdW1CSklmRFFaM2dndmx0SUVWOUdseEhFRHN3?oc=5",
+"s": "News of Bahrain",
+"d": "2026-12-03T11:31+00:00"
 }
 ],
 "262": [
@@ -2856,10 +2856,10 @@
 "d": "2026-12-02T13:51+00:00"
 },
 {
-"t": "Somalia: An African front of the US war drive against China",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdUZyMlJLWGtENDdkWm5VaDZGXzNGbGNzQUU1OGtYR2d6LTBNa1pKRER3dUhDWE50N0EycV9XbWxVU2RqOUU5ZE1HVm1rRzRKQzRxYlNJbXVsN1g3azF3U2h2eHV0eEJEb0lzR09DbGFsMktJczE3ZHctOTZBQ2NvZmFjR2hfUktreElJSUlRaENxaEc5dm1INTh4NUNFWC1kVll0M0l1dw?oc=5",
-"s": "Struggle-La Lucha",
-"d": "2026-12-03T18:33+00:00"
+"t": "The Myth of Djibouti’s Neutrality: America’s Red Sea Vulnerability",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnp5eklUOTJ0ckd6US0yNzY3WHpBeTFaWWhuTDhQczJGOXdkZWN5UkhldDFJbEMwdmktWkd0Qnl5bEVjejlxQ0x2NS00MVRRNzYtaU9Ca2RqOXR2N3h2VE9aTXhvS1lPWWpCVGptSnNseWlSbC1EWjBYMWR3enhVN3ZFNlVCZmpuUTJzZkxXcXpWb2JyQmloWFJxZG0?oc=5",
+"s": "The Times of Israel",
+"d": "2026-12-02T20:44+00:00"
 }
 ],
 "232": [
@@ -2890,16 +2890,16 @@
 ],
 "702": [
 {
+"t": "Exclusive: GOOD Meat’s Singapore cultivated meat assets seized, set for auction",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3A4S3BVeVdRdW1VcDhyakRvUEVUUlVoUkstMVR2dW1lakVuTHV1ZmxUeEZZTkVSdVl1dUhVLWQzaE5zYmZROHJSWkVXaWdtU2xveXNHREZReVZwc2FQMDJDRE5CaENYS2N3MVF6b1QwU0ttMDZ3RGRhdnhyY0tvc0RoWC1DYUlvbTBPNUxxS1cyN0RSX1dWM3lCRmNHQ3k3eUN6SlAtbw?oc=5",
+"s": "AgFunderNews",
+"d": "2026-12-03T20:20+00:00"
+},
+{
 "t": "PM Lawrence Wong at the 30th Anniversary of the Vietnam-Singapore Industrial Park",
 "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYXhyVjBzRk5UVFhXNkR1elhGSnNqNElGa3c5dkItNzBPWnN3UGRaYkcwTWpfSDJvUmxodkM3UUJIaFdQNjVIMnJKcGdkZkROZEE2ekR4VHZpSFlnbE1UZm5VbjhyNVYyVFE5M1MybHYzdFc3dEpXb3FkeGtKRUdFT2M0SVV1WmF3c2hNRWlnbWtFZThJZUlXdUhrQ182YXk4TXR0NFNuakJiWEtEaGtVaE5sbw?oc=5",
 "s": "Prime Minister's Office Singapore",
 "d": "2026-12-03T11:21+00:00"
-},
-{
-"t": "Singapore Swap Rate Gap Will Narrow From Record, Strategists Say",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVQ1R1FMSEJRVW9IazU4REFqaUZSSmlhUVhzZVp5N280QU5lS1JlSGdKclE4Vy05YUxYV3NDN21lckplMWR5N1E3UnVBWFRiWFBCUEdXTGNJbzRITHdacXFkRkFvdFA1REIycFhOb0RObUxKNFVQNXRuRjFTZ2NCUU5iNTRobXVoNHhTMFczMTd3YzBaYml6LVZtcGh2SzNEbFZBNFcxNmpXWHlST1ZOdGt2bmE?oc=5",
-"s": "Bloomberg",
-"d": "2026-12-03T06:30+00:00"
 },
 {
 "t": "Secretary-General of ASEAN Meets with Minister for Social and Family Development of the Republic of Singapore",
@@ -2908,10 +2908,10 @@
 "d": "2026-12-02T06:31+00:00"
 },
 {
-"t": "S2W Extends Singapore Government AI Security Deal",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GR1NYNG5CZGozSDZEV1Q5cnpQUTRtS1JpeUtEd2VJQTdHWUc0SjV1SElkZUJKRy1rMmdtbzE1ZU0xTnlFMGt1OVRucWJoUjU3a2d6Qm9XNUhxaU5oenJKbHVGRlJqeE0?oc=5",
-"s": "THE ELEC, Korea Electronics Industry Media",
-"d": "2026-12-03T01:24+00:00"
+"t": "Singapore Swap Rate Gap Will Narrow From Record, Strategists Say",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVQ1R1FMSEJRVW9IazU4REFqaUZSSmlhUVhzZVp5N280QU5lS1JlSGdKclE4Vy05YUxYV3NDN21lckplMWR5N1E3UnVBWFRiWFBCUEdXTGNJbzRITHdacXFkRkFvdFA1REIycFhOb0RObUxKNFVQNXRuRjFTZ2NCUU5iNTRobXVoNHhTMFczMTd3YzBaYml6LVZtcGh2SzNEbFZBNFcxNmpXWHlST1ZOdGt2bmE?oc=5",
+"s": "Bloomberg",
+"d": "2026-12-03T06:30+00:00"
 }
 ],
 "116": [
@@ -2928,10 +2928,10 @@
 "d": "2026-12-03T10:25+00:00"
 },
 {
-"t": "‘Prudent’ Cambodia delays UN least developed country exit to buy more trade time",
-"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM2h3Y25YazFEeUJ0ZTJLWmQ3QWN0bUZ3a1pMNkVHbEhGdTVWdWFJNXNOWWMydTlGeUdvN3RscDhUYUNkemtDVkZyU3FzME1fNjJ6N01rOFBaaG1lbUQtbXZxODdEc1RoalpkNkdibG1Ca0ZraFA5d3oxenY5bHNGZmpCWWptbFhYVlZHdmZyWGJMckFoaUJZMFU5d0dlZWVQcUJhVWNRNjNTRUlMV3RjaG5kLTdjUnFhNXhieFdKVk9ndkg2N2t1S3REY09uZ9IBzgFBVV95cUxOM2h3Y25YazFEeUJ0ZTJLWmQ3QWN0bUZ3a1pMNkVHbEhGdTVWdWFJNXNOWWMydTlGeUdvN3RscDhUYUNkemtDVkZyU3FzME1fNjJ6N01rOFBaaG1lbUQtbXZxODdEc1RoalpkNkdibG1Ca0ZraFA5d3oxenY5bHNGZmpCWWptbFhYVlZHdmZyWGJMckFoaUJZMFU5d0dlZWVQcUJhVWNRNjNTRUlMV3RjaG5kLTdjUnFhNXhieFdKVk9ndkg2N2t1S3REY09uZw?oc=5",
-"s": "South China Morning Post",
-"d": "2026-12-03T08:00+00:00"
+"t": "The Role of Gender in Peace and Conflict in Thailand, Cambodia, and Myanmar",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMk01c19qX0dNb2k3cjRHQmJCd180ZlJIczhPRW5FaVdYTVpGODJIYWlnb1ZTZVo4SFRMUHdiNUNpTHlnN2hYeURLQWJwNnNLeTJ5enFFREJIeFQ3R0hjalZZcURWY2JwaXdlMjdSUGpNcjJrZjhxZm1udXMwV1RDWEJLaXB2Y0FYN2ZPVlFkT2N5U21Rc1prcXNHS0E?oc=5",
+"s": "Peace News Network",
+"d": "2026-12-02T12:00+00:00"
 },
 {
 "t": "Cambodia to investigate claim man ‘duped’ by Russia to fight Ukraine",
@@ -2974,16 +2974,16 @@
 "d": "2026-12-03T15:55+00:00"
 },
 {
+"t": "Guyana Eliminates Mother-to-Child HIV Transmission, Eswatini Makes Progress",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYW5WdjNHWDFQTEw3bEp1N0xBaTRxaGh3VXN3c3JpTmlJVmZIczN5NC1hS21RcTdlbnpMaDA4alkwZFJzSWdsakJURHVDUC1LcF9YaEtzS0c0WjBEZDVaRGZaN0Y0XzFmaDVBcXJhNGhYSmd0ckVRS0ZRclRrTWJxTGxKNjY5RkNpX2o2WHJyTTBwalpQRHo4TWpYNFg0MkhTRjlaS1hJS0tHNkE?oc=5",
+"s": "Health Policy Watch",
+"d": "2026-12-02T17:01+00:00"
+},
+{
 "t": "Minister Croal outlines Guyana’s housing challenges at regional assembly in Uruguay",
 "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVHM2N3djem1CU3hTaFlXSWxVTHctd0gxQzdQX1pBWWFla21WRmt2am5renhhdmN3YUE4UGV0QXl0UVNKSnBPYU96LVdpd05uY0t3dDI5Nk4zcEFLM29KYXMzaXNBR180Y3Q3bjBUbDNsRTJyTVpRcTRObktfQUk4TkRXblMtMG5VN1dDUDF3R2xXcVhTalhlaFAwYWFMbGNnb3I2NkdQZnpaVUNWRGRqNm5RQnRORk41TzFGeW1zQQ?oc=5",
 "s": "Guyana Chronicle",
 "d": "2026-12-03T08:50+00:00"
-},
-{
-"t": "Guyana May Scale Back LNG Plans as Exxon Needs More Gas for its Wells, Sources Say",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ3BKeW1hUXdpVmtpNTczNjd0T2hqbnhkTTZZREFLbjFGeHdmZkJnTVdXRUtaNjFKdFNPbUZ3alh3Y21zdkQ5bGhlekd5cnFNV0ZCZmdub0ZmZ0luU21RNlZjU1BOTFhSdXpka3RJSEszSW1FMWlKOEVzOXZsbVFQdTFUU3NIUXB3eFZGS3ZqaUY2OVNGN2dLS3Q1dkJVeTFFTU1NbXhiWHplYW5QcnVQc1l3?oc=5",
-"s": "EnergyNow.com",
-"d": "2026-12-01T22:44+00:00"
 },
 {
 "t": "Guyana Anticipating Significant Oil Production in Coming Weeks",
