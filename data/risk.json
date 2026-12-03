@@ -1,5 +1,5 @@
 {
- "assessed": "2 December 2026",
+ "assessed": "3 December 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -195,9 +195,9 @@
    "s": "Stable, with trade friction with the US.",
    "i": [
     [
-     "US trade dispute",
-     3,
-     "Tariffs on steel, aluminium and autos hurt exporters."
+     "Trade diversification",
+     2,
+     "Prime Minister Carney signed trade deals with China in Shenzhen, part of a push to reduce dependence on the US market."
     ],
     [
      "Trade diversification",
@@ -219,6 +219,10 @@
     ]
    ],
    "src": [
+    [
+     "Geopolitical Monitor: Carney signs Canada–China trade deals in Shenzhen (Nov)",
+     "https://www.geopoliticalmonitor.com/?p=57151"
+    ],
     [
      "Rio Times: USA & Canada Intelligence Brief (12 Nov)",
      "https://www.riotimesonline.com/usa-canada-intelligence-brief-thursday-november-12-2026/"
@@ -1028,7 +1032,7 @@
     [
      "US security deal",
      3,
-     "Denmark’s parliament approved a security agreement with Greenland and the United States on 19 November, settling the terms of the expanded US military role."
+     "Denmark’s parliament approved the US–Denmark–Greenland security agreement by 109 votes to 0 on 19 November."
     ],
     [
      "Arctic militarisation",
@@ -1054,6 +1058,10 @@
     "p": []
    },
    "src": [
+    [
+     "Geopolitical Monitor: Denmark ratifies Greenland security deal with the United States (Nov)",
+     "https://www.geopoliticalmonitor.com/?p=57151"
+    ],
     [
      "Al Jazeera: Denmark parliament approves security deal with Greenland and US (19 Nov)",
      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWdUaE1QTVY0a3ZkVm5VOVkzeE5waS1COWFma201Z2N4aGhIQ0V0RDhFckw4a3hKbUQ3TlZBa1FMM25Sb0RYOXZBTjkzUDJ6Z2FOdXFBQWFqdFY4dUx3cWlndUVrNVVsM0lTOEdwNXRpWnhjVEkzdEFoWTNZZXZ2cnVVVVRYUjRsWGh5blZfM3dVS3E4T04tWE4yTGhHMDZfSENSTlduMk3SAa4BQVVfeXFMTzZEWDUyeUJrNmpIUWk1Y2dOT3NBcDQ1MDZlckVEb083cUtmc1RreDM1Q3gwOW9FeGZ0bF9oa2UwOUxNUGlacUlzNTRJSURFZXFsRVl6bk5uektmM05HWFM4ZG1HSll2UGRDYV9zYkhNS1M4Sjg2blhTenAwNVhQR0U0NkpQSlZpeXVmX09BbFk2YXBBYmtVOGFmNU92bnVsc0JZY2syVzBZY0VrSjZB?oc=5"
@@ -1257,44 +1265,44 @@
   "364": {
    "n": "Iran",
    "l": 5,
-   "s": "At war with the US and Israel since 28 February. Trump now says the US is not looking for any agreement with Iran, while Tehran says it is ready to break the blockade.",
+   "s": "At war with the US and Israel since 28 February. Fighting around Hormuz is at its most intense since the summer, and Tehran threatens the region’s energy infrastructure.",
    "i": [
     [
      "Blockade showdown",
      5,
-     "Security council chief Mohsen Rezaei told CNN that Iran is prepared to break the US blockade, and US forces destroyed an IRGC sea drone trying to lay mines; Iran says a US drone hit a fishing boat."
+     "Iran’s armed forces chief warned that if Iran’s energy sites are hit, ‘all the infrastructure in the region will be destroyed’; the Washington Post reports Iran is struggling to break the US blockade despite stepping up attacks."
     ],
     [
      "Attacks on Hormuz shipping",
      5,
-     "The IRGC claims three more tankers hit mines off northern Oman on 1–2 December, but a US official called the claims false; IMF PortWatch logged three transits on 29 November against about 85 a day before the war."
+     "At least 15 commercial vessels were attacked in the second half of November, the New York Times reports; an LNG tanker was struck leaving the strait on 2 December and the IRGC claims another tanker hit a mine on 3 December."
     ],
     [
      "No deal in sight",
      4,
-     "Trump said on 2 December that the US is ‘not looking’ for an agreement with Iran ‘in any way, shape, or form’; the rial remains above 3 million to the dollar."
+     "Washington says it is not seeking a deal and Tehran calls the blockade worse than war; Pakistan’s prime minister visits Tehran on 4 December."
     ]
    ],
    "src": [
     [
+     "CNBC: Iran threatens to retaliate regionwide if its energy sites are hit (3 Dec)",
+     "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
+    ],
+    [
+     "Washington Post: Iran is testing the limits of Trump’s blockade, but struggling to break through (3 Dec)",
+     "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/"
+    ],
+    [
+     "Straits Daily Brief (3 Dec)",
+     "https://straits.live/briefs/2026-12-03"
+    ],
+    [
+     "Khaleej Times: Pakistan PM Sharif to visit Iran on 4 December (3 Dec)",
+     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-3-2026"
+    ],
+    [
      "ABC News: Trump says US ‘not looking’ for agreement with Iran (2 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
-    ],
-    [
-     "Straits Daily Brief (2 Dec)",
-     "https://straits.live/briefs/2026-12-02"
-    ],
-    [
-     "Geopolitics Unplugged: Iran says it is moving to break the US blockade (1 Dec)",
-     "https://geopoliticsunplugged.substack.com/p/iran-says-it-is-moving-to-break-the"
-    ],
-    [
-     "Al Jazeera: Iran’s two-day proposal to open Hormuz on the table, Araghchi says (30 Nov)",
-     "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
-    ],
-    [
-     "Al Jazeera: Is Iran carrying out double-tap attacks on ships in Hormuz? (30 Nov)",
-     "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1921,9 +1929,9 @@
    "s": "Divided between rival governments and armed groups.",
    "i": [
     [
-     "Rival governments and Turkish ties",
+     "Rival governments and foreign forces",
      4,
-     "Khalifa Haftar made his first visit to Ankara on 26 November; the eastern parliament ratified the 2019 Türkiye–Libya maritime deal and the eastern government dropped visas for Turkish citizens."
+     "Zelensky says Ukrainian naval drones sank the Russian corvette Merkury in Benghazi port on 23 November, a sign that the Russia–Ukraine war is reaching Libya."
     ],
     [
      "Militia clashes in Tripoli",
@@ -1945,6 +1953,10 @@
     ]
    ],
    "src": [
+    [
+     "Geopolitical Monitor: Ukraine war timeline, 16–23 November",
+     "https://www.geopoliticalmonitor.com/?p=57151"
+    ],
     [
      "Germa: Libya news highlights (27 Nov)",
      "https://germa2026.substack.com/p/libya-news-highlights-2026-d2b"
@@ -2363,9 +2375,9 @@
      "After open war in February and a March truce, clashes continue. Fighting briefly shut the Torkham crossing in early November, and the US has offered to help ease tensions."
     ],
     [
-     "New Gulf alliance",
+     "Iran diplomacy",
      3,
-     "The Mecca Joint Defence Agreement with Saudi Arabia and Türkiye is now ratified, deepening Pakistan’s security commitments in the Gulf."
+     "Prime Minister Shehbaz Sharif visits Tehran on 4 December, as Pakistan balances its new defence pact with Saudi Arabia against ties with Iran."
     ]
    ],
    "r": "South Asia",
@@ -2377,6 +2389,10 @@
     ]
    ],
    "src": [
+    [
+     "Khaleej Times: Pakistan PM Sharif to visit Iran on 4 December (3 Dec)",
+     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-3-2026"
+    ],
     [
      "Times of Israel: Live updates, 27 November",
      "https://www.timesofisrael.com/liveblog-november-27-2026/"
@@ -2814,7 +2830,7 @@
     [
      "Attacks on energy infrastructure",
      5,
-     "Houthi cruise missiles were fired toward Riyadh on 1 December, after strikes on Saudi gas facilities; Air India Express resumed some Jeddah flights on 2 December, but Riyadh and Dammam services stay suspended until 31 December."
+     "Debris from an intercepted Houthi missile injured four people in Riyadh on 3 December; Iran now threatens the region’s energy infrastructure if its own is hit."
     ],
     [
      "New defence pact",
@@ -2837,6 +2853,14 @@
    ],
    "src": [
     [
+     "Gulf News: Intercepted Houthi missile debris injures four in Riyadh (3 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
+    ],
+    [
+     "CNBC: Iran threatens to retaliate regionwide if its energy sites are hit (3 Dec)",
+     "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
+    ],
+    [
      "Geopolitics Unplugged: Iran says it is moving to break the US blockade (1 Dec)",
      "https://geopoliticsunplugged.substack.com/p/iran-says-it-is-moving-to-break-the"
     ],
@@ -2847,14 +2871,6 @@
     [
      "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
      "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
-    ],
-    [
-     "NPR via KCCU: Iran says its mines struck three more ships (30 Nov)",
-     "https://www.kccu.org/middle-east/2026-11-30/iran-says-its-mines-struck-three-more-ships-in-the-strait-of-hormuz"
-    ],
-    [
-     "Al Jazeera: Iran war live, 28 November",
-     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
     ]
    ],
    "e": {
@@ -3018,9 +3034,9 @@
    "s": "Stable coalition politics with infrastructure and trade pressures.",
    "i": [
     [
-     "Political fragmentation",
+     "Politics, graft and trade",
      3,
-     "The ANC fell to about 32% in local elections, leaving many councils hung; inflation has risen to 5.2% and a major corruption verdict is due on 3 December."
+     "The corruption verdict for former defence minister Mapisa-Nqakula was postponed to 29 January 2027, and the US has suspended South Africa from AGOA, ending duty-free access from 2027."
     ],
     [
      "Infrastructure and water",
@@ -3042,6 +3058,14 @@
     ]
    ],
    "src": [
+    [
+     "Sowetan: Mapisa-Nqakula verdict postponed to 29 January 2027 (3 Dec)",
+     "https://www.sowetan.co.za/news/2026-12-03-nosiviwe-mapisa-nqakula-home-for-christmas-as-verdict-delayed/"
+    ],
+    [
+     "EWN: Trump administration suspends South Africa from AGOA (2 Nov)",
+     "https://www.ewn.co.za/2026/11/02/2-accused-in-phala-phala-farm-theft-found-guilty"
+    ],
     [
      "Rio Times: Africa Intelligence Brief (6 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-friday-november-6-2026/"
@@ -3506,7 +3530,7 @@
     [
      "Debt, dollars and press freedom",
      3,
-     "Egypt is rationing dollars through import bans even as reserves rise, and the UN raised alarm on 10 November over a widening crackdown on journalists."
+     "Egypt is rationing dollars through import bans, and the retrial of Mada Masr editor Lina Attalah has become a test case for press freedom."
     ],
     [
      "Borders with Gaza and Sudan",
@@ -3523,6 +3547,10 @@
     ]
    ],
    "src": [
+    [
+     "Stimson: North Africa Regional Outlook (18 Nov)",
+     "https://www.stimson.org/2026/north-africa-regional-outlook-november-18-2026/"
+    ],
     [
      "Fox News: Iran war live updates (15 Nov)",
      "https://www.foxnews.com/live-news/iran-war-strikes-donald-trump-strait-hormuz-irgc-november-15"
@@ -3827,7 +3855,7 @@
     [
      "Strikes on Saudi Arabia",
      5,
-     "The Houthis fired cruise missiles toward Riyadh on 1 December as they continue to trade strikes with the Saudi-led coalition."
+     "The US accuses Iran of fuelling the war in Yemen, which Tehran rejects; Houthi missiles keep targeting Riyadh."
     ],
     [
      "Red Sea shipping",
@@ -3850,6 +3878,10 @@
    ],
    "src": [
     [
+     "Gulf News: Intercepted Houthi missile debris injures four in Riyadh (3 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
+    ],
+    [
      "Geopolitics Unplugged: Iran says it is moving to break the US blockade (1 Dec)",
      "https://geopoliticsunplugged.substack.com/p/iran-says-it-is-moving-to-break-the"
     ],
@@ -3864,10 +3896,6 @@
     [
      "NPR via KCCU: Iran says its mines struck three more ships (30 Nov)",
      "https://www.kccu.org/middle-east/2026-11-30/iran-says-its-mines-struck-three-more-ships-in-the-strait-of-hormuz"
-    ],
-    [
-     "Al Jazeera: Iran war live, 28 November",
-     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
     ]
    ],
    "e": {
@@ -5060,9 +5088,9 @@
    "s": "A NATO frontline state facing repeated hybrid pressure from Belarus.",
    "i": [
     [
-     "Drone and balloon incursions",
+     "Drones and Belarus border",
      3,
-     "Drones crossed into the Baltic states during Russia’s strikes on Ukraine overnight on 11 November; debris killed two people near the Belarus border."
+     "A drone crossed from Belarus over Lithuania into Latvia on 11 November after NATO jets twice failed to shoot it down; crossings with Belarus have been closed over smugglers’ balloons."
     ],
     [
      "Russian hybrid threats",
@@ -5084,6 +5112,10 @@
     ]
    ],
    "src": [
+    [
+     "GlobalMilitary: Drone from Belarus crosses Lithuania into Latvia and Estonia (11 Nov)",
+     "https://www.globalmilitary.net/conflicts/european-airspace/incidents/202611-174/"
+    ],
     [
      "European Interest: Drones enter Baltic countries (11 Nov)",
      "https://www.europeaninterest.eu/drones-enter-baltic-countries-during-night-of-airstrikes/"
@@ -5113,9 +5145,9 @@
    "s": "A NATO frontline state on Russia’s border.",
    "i": [
     [
-     "Russian border pressure",
+     "Stray drones and Russian pressure",
      3,
-     "Drones crossed into the Baltic states during Russia’s strikes on Ukraine overnight on 11 November; debris killed two people near the Belarus border."
+     "Latvia issued drone warnings on 27 November during attacks near St Petersburg; drone crashes brought down the previous government in May."
     ],
     [
      "Baltic cable damage",
@@ -5137,6 +5169,14 @@
     ]
    ],
    "src": [
+    [
+     "LRT: Latvia and Estonia issue drone warnings amid attacks near St Petersburg (27 Nov)",
+     "https://www.lrt.lt/en/news-in-english/19/3127097/latvia-estonia-issue-drone-warnings-overnight-amid-reported-attacks-near-st-petersburg"
+    ],
+    [
+     "GlobalMilitary: Drone from Belarus crosses Lithuania into Latvia and Estonia (11 Nov)",
+     "https://www.globalmilitary.net/conflicts/european-airspace/incidents/202611-174/"
+    ],
     [
      "European Interest: Drones enter Baltic countries (11 Nov)",
      "https://www.europeaninterest.eu/drones-enter-baltic-countries-during-night-of-airstrikes/"
@@ -5796,9 +5836,9 @@
    "s": "A deep economic crisis under a new government pushing painful reforms.",
    "i": [
     [
-     "Economic crisis",
+     "Fuel and economic crisis",
      4,
-     "Fuel and dollar shortages, high inflation and low reserves strain the economy."
+     "A 14.6% diesel price rise on 24 November set off an indefinite drivers’ strike and blockades around Sucre; the IMF expects the economy to shrink 3% in 2026."
     ],
     [
      "Subsidy cuts and reform",
@@ -5820,6 +5860,18 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Bolivia drivers strike over diesel price (25 Nov)",
+     "https://www.riotimesonline.com/bolivia-drivers-strike-diesel-price-sucre/"
+    ],
+    [
+     "Latin Times: Bolivia raises emergency fuel import ceiling to $1.3bn (21 Nov)",
+     "https://www.latintimes.com/bolivia-raises-emergency-fuel-import-ceiling-13b-ypfb-faces-deepening-crisis-601685"
+    ],
+    [
+     "AS/COA: One year in, Paz battles Bolivia’s fuel and fiscal woes",
+     "https://www.as-coa.org/articles/one-year-rodrigo-paz-battles-stabilize-bolivias-fuel-and-fiscal-woes"
+    ],
     [
      "Al Jazeera: Latin America news (12 Nov)",
      "https://www.aljazeera.com/latin-america/"
@@ -5849,9 +5901,9 @@
    "s": "A gas supplier with unsettled borders.",
    "i": [
     [
-     "Sahel border insecurity",
+     "Rivalry with Morocco",
      3,
-     "Instability in Mali and Niger threatens Algeria’s long southern border."
+     "MINURSO’s withdrawal from Western Sahara raises the risk of escalation with Morocco; Algeria also cut diplomatic ties with the UAE in September."
     ],
     [
      "Gas export leverage",
@@ -5890,6 +5942,14 @@
    },
    "src": [
     [
+     "Stimson: North Africa Regional Outlook (18 Nov)",
+     "https://www.stimson.org/2026/north-africa-regional-outlook-november-18-2026/"
+    ],
+    [
+     "Stimson: North Africa Regional Outlook (21 Oct)",
+     "https://www.stimson.org/2026/north-africa-regional-outlook-october-21-2026/"
+    ],
+    [
      "World Bank: Algeria: Using Hydrocarbon Revenues and Fiscal Resilience (19 Nov)",
      "https://news.google.com/rss/articles/CBMitgFBVV95cUxORGNqVzVoQXBmY2h4T3Z3OWZPRXhiUFVyLU0yb2o1c0M1dVp1QU5Ccl9PQjVfTjNnaGZmXzUtOENQTHZERGpKWFFvbDhRNXFWX280R2VZWUlOcmQzQzAwRERqT2RJMUFUTmYzVURmUmh6ZkhEQUxuVnNKZFJBM1dTUFJBbE0zd2EzWWRjOVlrcVpIODByOTZXblFfcHZBQm8zQzBHVHB4OWpJdWFWWXpwejlEcWZ2QQ?oc=5"
     ]
@@ -5906,9 +5966,9 @@
      "Gen Z-led protests over health and education spending erupted in 2025."
     ],
     [
-     "Western Sahara",
-     2,
-     "A 2025 UN Security Council resolution backed Morocco’s autonomy plan, but the dispute is not settled."
+     "Western Sahara after MINURSO",
+     3,
+     "The UN peacekeeping mission in Western Sahara has withdrawn, and Crisis Group warns this raises the risk of a wider Morocco–Algeria conflict."
     ],
     [
      "Leadership and defence",
@@ -5942,6 +6002,14 @@
     "p": []
    },
    "src": [
+    [
+     "Stimson: North Africa Regional Outlook (18 Nov)",
+     "https://www.stimson.org/2026/north-africa-regional-outlook-november-18-2026/"
+    ],
+    [
+     "Hespress: MINURSO withdrawal could raise risk of wider Morocco–Algeria conflict",
+     "https://en.hespress.com/149655-minurso-withdrawal-could-raise-risk-of-wider-morocco-algeria-conflict-crisis-group-warns.html"
+    ],
     [
      "LSE blogs: Morocco’s First Woman Prime Minister: Progress on the Palace’s Terms (19 Nov)",
      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZHN6Z3ZWVldWWWtuYWtFaGs5RzFtOVpfRnJrem9qNV9fOEg3alV3ZkNpSTUwa1NaVTBRZ21TWGVWbDBpQjd3bW5samtUWWRFR3lOc21FZ0oySWo0Y3gzQm5FYThoel8zbmJ5N2NLRlllVF9VSURqS3BKQkFpcVh2VUh2MFAwZ3JiOGc3OThrUmtGZVpwYWdXY0M4TGpFODF1a1Z5R3dpeDg?oc=5"
@@ -6335,9 +6403,9 @@
    "b": "Data centres, chip trading and shipping finance face tighter US scrutiny.",
    "i": [
     [
-     "US chip export rules",
-     3,
-     "New US rules from 16 November require licences for advanced chips going to data centres in Singapore and four other countries that could serve Chinese customers."
+     "Trade and shipping hub",
+     2,
+     "Singapore joined the Panama Canal Neutrality Treaty on 6 November, while police continue to investigate Megaspeed over Nvidia chip exports."
     ],
     [
      "Megaspeed scrutiny",
@@ -6351,6 +6419,10 @@
     ]
    ],
    "src": [
+    [
+     "Newsroom Panama: Singapore joins Panama Canal Neutrality Treaty (6 Nov)",
+     "https://newsroompanama.com/2026/11/06/singapore-joins-panama-canal-neutrality-treaty/"
+    ],
     [
      "Al Jazeera: US moves to block China’s remote access to AI chips (17 Nov)",
      "https://aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal"
@@ -6437,9 +6509,9 @@
    "b": "Canal capacity and port control matter for global shipping and US–China rivalry.",
    "i": [
     [
-     "Ports dispute",
+     "US–China port rivalry",
      3,
-     "The state auditor filed a criminal complaint on 17 November against CK Hutchison’s Panama Ports Company, which lost control of the canal’s two main ports in February."
+     "Panama is rallying support for the canal’s neutrality, with Singapore joining the Neutrality Treaty on 6 November, as Washington and Beijing compete over port operations."
     ],
     [
      "Canal capacity",
@@ -6453,6 +6525,10 @@
     ]
    ],
    "src": [
+    [
+     "Newsroom Panama: Singapore joins Panama Canal Neutrality Treaty (6 Nov)",
+     "https://newsroompanama.com/2026/11/06/singapore-joins-panama-canal-neutrality-treaty/"
+    ],
     [
      "Rio Times: Panama auditor files complaint over ports (17 Nov)",
      "https://www.riotimesonline.com/panama-auditor-files-complaint-over-ports/"
@@ -6551,21 +6627,13 @@
    ]
   },
   {
-   "start": "2026-12-02",
-   "when": "2 Dec",
-   "title": "Spain’s official count begins",
-   "text": "The provincial count confirms seats after the PP came first; coalition talks follow.",
+   "start": "2026-12-04",
+   "when": "4 Dec",
+   "title": "Pakistan’s prime minister visits Iran",
+   "text": "Shehbaz Sharif meets President Pezeshkian in Tehran.",
    "c": [
-    "724"
-   ]
-  },
-  {
-   "start": "2026-12-03",
-   "when": "3 Dec",
-   "title": "South Africa corruption verdict",
-   "text": "A closely watched graft verdict is due.",
-   "c": [
-    "710"
+    "586",
+    "364"
    ]
   },
   {
@@ -6648,9 +6716,43 @@
     "156",
     "840"
    ]
+  },
+  {
+   "start": "2027-01-29",
+   "when": "29 Jan 2027",
+   "title": "South Africa corruption verdict (postponed)",
+   "text": "Judgment in former defence minister Mapisa-Nqakula’s corruption trial, moved from 3 December.",
+   "c": [
+    "710"
+   ]
   }
  ],
  "log": [
+  {
+   "date": "3 Dec 2026",
+   "items": [
+    [
+     "364",
+     "Iran threatens to destroy regional energy infrastructure if its own is hit; Hormuz fighting at its most intense since summer."
+    ],
+    [
+     "682",
+     "Missile debris injures four in Riyadh."
+    ],
+    [
+     "710",
+     "South Africa’s corruption verdict postponed to 29 January."
+    ],
+    [
+     "504",
+     "Western Sahara: risk rises after the UN mission withdraws."
+    ],
+    [
+     null,
+     "Every remaining country brought up to date, including Egypt, Algeria, Lithuania, Latvia, Greenland, Canada, Panama, Bolivia, Singapore and Libya."
+    ]
+   ]
+  },
   {
    "date": "2 Dec 2026",
    "items": [
@@ -7153,7 +7255,7 @@
    "lat": 26.57,
    "lon": 56.25,
    "l": 5,
-   "s": "Effectively closed and now a mine war: US forces struck an Iranian mine-laying vessel, and Iran claims more tankers hit mines.",
+   "s": "Fighting is at its most intense since the summer: at least 15 vessels were attacked in late November, and Iran threatens the region’s energy infrastructure.",
    "i": [
     [
      "Near-total closure",
@@ -7161,9 +7263,9 @@
      "IMF PortWatch recorded three transits on 29 November against about 85 a day before the war; about 69 ships were holding position in the Gulf watch box on 1 December."
     ],
     [
-     "Mine war and disputed claims",
+     "Mine war and attacks",
      5,
-     "The IRGC claims three more tankers hit mines off northern Oman, which a US official called false; US forces destroyed an Iranian sea drone laying mines, and Iran is reportedly also targeting tugboats."
+     "An LNG tanker was struck by a projectile leaving the strait on 2 December, and the IRGC claims another tanker hit a mine on 3 December; at least 15 commercial vessels were attacked in the second half of November."
     ],
     [
      "Escorted route along Oman",
@@ -7183,20 +7285,20 @@
    ],
    "src": [
     [
+     "Straits Daily Brief (3 Dec)",
+     "https://straits.live/briefs/2026-12-03"
+    ],
+    [
+     "CNBC: Iran threatens to retaliate regionwide if its energy sites are hit (3 Dec)",
+     "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
+    ],
+    [
      "Straits Daily Brief (2 Dec)",
      "https://straits.live/briefs/2026-12-02"
     ],
     [
      "ABC News: Trump says US ‘not looking’ for agreement with Iran (2 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
-    ],
-    [
-     "Al Jazeera: Is Iran carrying out double-tap attacks on ships in Hormuz? (30 Nov)",
-     "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz"
-    ],
-    [
-     "Good Morning America/ABC: IRGC claims 2 tankers hit mines; US strikes mine-laying vessel (30 Nov)",
-     "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
     ]
    ]
   },
@@ -7430,9 +7532,9 @@
    "s": "The key link between the Atlantic and Pacific, at the centre of US–China competition over ports.",
    "i": [
     [
-     "Capacity restored",
-     2,
-     "The canal raised daily transit slots to 34 and restored full draft at the Neopanamax locks on 11 November as water levels improved; transits rose 4.1% in the year to September."
+     "US–China port rivalry",
+     3,
+     "Panama is building support for neutrality, with Singapore joining the Neutrality Treaty on 6 November."
     ],
     [
      "Ports dispute",
@@ -7451,6 +7553,10 @@
     "591"
    ],
    "src": [
+    [
+     "Newsroom Panama: Singapore joins Panama Canal Neutrality Treaty (6 Nov)",
+     "https://newsroompanama.com/2026/11/06/singapore-joins-panama-canal-neutrality-treaty/"
+    ],
     [
      "gCaptain: Panama Canal raises daily transit capacity (11 Nov)",
      "https://gcaptain.com/panama-canal-raises-daily-transit-capacity-as-water-conditions-improve/"
