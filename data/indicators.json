@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T09:26+00:00",
+ "updated": "2026-12-03T15:08+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 24 event files read, signals for 107 countries"
+  "gdelt": "ok: 23 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
@@ -3318,7 +3318,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ukr.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "url": "https://www.gov.uk/foreign-travel-advice/ukraine"
    },
    "hazards": [],
