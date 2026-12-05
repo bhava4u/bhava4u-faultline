@@ -136,8 +136,15 @@ def main():
         old = {}
     prev = old.get('targets', {})
     targets = companies()
-    log(f'{len(targets)} domains to scan')
+    only = [d.strip().lower() for d in os.environ.get('ONLY', '').split(',') if d.strip()]
     result = {}
+    if only:
+        # scan just these domains now; carry every other company's last result forward unchanged
+        for dom, names in targets.items():
+            if dom not in only and dom in prev:
+                result[dom] = {**prev[dom], 'companies': names}
+        targets = {d: targets.get(d, [d]) for d in only}
+    log(f'{len(targets)} domains to scan')
     for dom, names in targets.items():
         entry = {'companies': names}
         if time.time() - START > BUDGET:

@@ -11,6 +11,11 @@ on:
   schedule:
     - cron: "0 3 * * 1"   # Mondays, 03:00 UTC
   workflow_dispatch:       # lets you run it by hand from the Actions tab
+    inputs:
+      only:
+        description: "Optional: scan only these domains (comma-separated), e.g. hoshinesilicon.com"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -42,6 +47,7 @@ jobs:
         env:
           SF_DIR: ${{ github.workspace }}/../spiderfoot
           SF_PYTHON: ${{ github.workspace }}/../sfenv/bin/python
+          ONLY: ${{ github.event.inputs.only }}
         run: python scripts/spiderfoot_update.py
 
       - name: Publish
