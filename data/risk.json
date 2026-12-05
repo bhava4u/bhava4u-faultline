@@ -6752,7 +6752,7 @@
     ],
     [
      null,
-     "New: disputed areas shown on the globe with dotted borders and a neutral hatch, with who administers and who claims each one (Natural Earth data). Faultline takes no position on sovereignty."
+     "New: disputed areas shown on the globe with dotted borders, limited to territories whose status is unresolved under international law (unrecognised occupations, breakaway entities and UN-agenda disputes). Lawfully administered areas claimed by another state, such as Arunachal Pradesh, are not marked."
     ]
    ]
   },
