@@ -6749,6 +6749,10 @@
     [
      null,
      "Also updated: United States, Yemen, Pakistan, Russia, DR Congo, chokepoints and events."
+    ],
+    [
+     null,
+     "New: disputed areas shown on the globe with dotted borders and a neutral hatch, with who administers and who claims each one (Natural Earth data). Faultline takes no position on sovereignty."
     ]
    ]
   },

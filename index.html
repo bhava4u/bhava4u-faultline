@@ -77,6 +77,10 @@ nav a:hover{color:var(--ink)}
 .country:hover{opacity:.82;cursor:pointer}
 .country.sel{stroke:var(--ink);stroke-width:1.6}
 .country.dim{opacity:.18}
+.disp path{fill:url(#dhatch);stroke:var(--ink);stroke-width:.9;stroke-dasharray:2.5 2;stroke-opacity:.85;cursor:pointer}
+.disp path:hover{stroke-width:1.6}
+#dhatch line{stroke:var(--ink);stroke-opacity:.32;stroke-width:1.2}
+.lg-disp{background:repeating-linear-gradient(45deg,var(--ink) 0 1px,transparent 1px 4px)!important;outline:1px dashed var(--ink);outline-offset:-1px;opacity:.85}
 .live{margin:16px 0 0;padding:12px 14px;border:1px solid var(--rule);border-radius:4px}
 .live h4{margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:7px}
 .live h4 i{width:8px;height:8px;border-radius:50%;background:#2E9E5B;box-shadow:0 0 0 3px rgba(46,158,91,.18)}
@@ -490,6 +494,8 @@ footer .band-in{padding:28px 24px;display:flex;flex-wrap:wrap;gap:12px 32px;just
   <h2>How we grade threat</h2>
   <p class="lede">Every country and every issue gets one of five levels. The grade reflects how likely an issue is to disrupt people, assets or operations in the next three months, and how badly.</p>
   <div class="scale" id="scale"></div>
+  <h3 style="margin:28px 0 6px">Borders and disputed areas</h3>
+  <p style="max-width:760px;color:var(--muted)">Countries are drawn as they are administered in practice. Areas claimed by more than one party, such as Kashmir, Crimea, Western Sahara, the Golan Heights or the South China Sea islands, are marked with a dotted border and a light hatch, and hovering shows who administers each area and who claims it. Boundaries come from Natural Earth’s disputed-areas data. Faultline takes no position on sovereignty: the dotted lines show that a claim is contested, not who is right.</p>
 </div></section>
 
 <section class="band" id="about"><div class="band-in">
@@ -549,7 +555,7 @@ fetch("data/risk.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.s
   const meter = l => `<span class="meter" aria-hidden="true">${[1,2,3,4,5].map(k=>`<i style="${k<=l?`background:var(--l${l})`:''}"></i>`).join('')}</span>`;
 
   // legend & scale
-  $('#legend').innerHTML = [1,2,3,4,5].map(l=>`<span><i style="background:var(--l${l})"></i>${LEVELS[l]}</span>`).join('') + `<span><i style="background:var(--land)"></i>Not assessed</span>`;
+  $('#legend').innerHTML = [1,2,3,4,5].map(l=>`<span><i style="background:var(--l${l})"></i>${LEVELS[l]}</span>`).join('') + `<span><i style="background:var(--land)"></i>Not assessed</span><span><i class="lg-disp"></i>Disputed area (dotted border)</span>`;
   $('#scale').innerHTML = [1,2,3,4,5].map(l=>`<div><div class="bar" style="background:var(--l${l})"></div><h3>${l}. ${LEVELS[l]}</h3><p>${DESCR[l]}</p></div>`).join('');
 
   const features = topojson.feature(WORLD, WORLD.objects.countries).features;
@@ -623,11 +629,25 @@ fetch("data/risk.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.s
     draw();
   }
   const CHOKES = DATA.chokepoints||[], CBY = {}; CHOKES.forEach(c=>CBY[c.id]=c);
+  // disputed areas (Natural Earth): dotted borders and a neutral hatch; Faultline takes no position on sovereignty
+  const dDefs = svg.append('defs');
+  dDefs.append('pattern').attr('id','dhatch').attr('patternUnits','userSpaceOnUse').attr('width',5).attr('height',5).attr('patternTransform','rotate(45)')
+    .append('line').attr('x1',0).attr('y1',0).attr('x2',0).attr('y2',5);
+  const gD = svg.append('g').attr('class','disp');
+  let disp = gD.selectAll('path');
+  fetch('data/disputed.json').then(r=>r.ok?r.json():null).then(t=>{ if(!t) return;
+    const fs = topojson.feature(t, t.objects[Object.keys(t.objects)[0]]).features;
+    disp = gD.selectAll('path').data(fs).join('path').attr('d', path)
+      .on('pointermove',(ev,f)=>{ const r=wrap.getBoundingClientRect(); const n=f.properties.note; tip.textContent=f.properties.n+' (disputed)'+(n?': '+n:''); tip.style.left=(ev.clientX-r.left)+'px'; tip.style.top=(ev.clientY-r.top)+'px'; tip.classList.add('on'); })
+      .on('pointerleave',()=>tip.classList.remove('on'))
+      .on('click',(ev)=>{ if(moved) return; const ll=proj.invert(d3.pointer(ev, svg.node())); if(!ll) return;
+        const c=features.find(x=>RISK[x.id] && d3.geoContains(x,ll)); if(c) select(c.id,true); });
+  }).catch(()=>{});
   const gK = svg.append('g');
   const marks = gK.selectAll('g').data(CHOKES).join('g').attr('class','chk').attr('tabindex',0).attr('role','button').attr('aria-label',c=>c.n+' chokepoint, '+LEVELS[c.l]);
   marks.append('circle').attr('class','ring').attr('r',9);
   marks.append('circle').attr('class','dot').attr('r',5).attr('fill',c=>`var(--l${c.l})`);
-  function draw(){ gSphere.attr('d', path); gGrat.attr('d', path); countries.attr('d', path);
+  function draw(){ gSphere.attr('d', path); gGrat.attr('d', path); countries.attr('d', path); disp.attr('d', path);
     const r=proj.rotate(), ctr=[-r[0],-r[1]];
     marks.attr('display',c=>d3.geoDistance([c.lon,c.lat],ctr)<1.5?null:'none').attr('transform',c=>{const p=proj([c.lon,c.lat]);return `translate(${p[0]},${p[1]})`;});
   }
