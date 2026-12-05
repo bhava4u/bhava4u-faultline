@@ -1,5 +1,5 @@
 {
- "assessed": "3 December 2026",
+ "assessed": "5 December 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -553,7 +553,7 @@
     [
      "Ebola outbreak",
      4,
-     "The Ebola outbreak has killed about 5,500 people, straining health systems alongside the war in the east."
+     "The Ebola death toll has passed 6,000, straining health systems alongside the war in the east."
     ]
    ],
    "r": "Sub-Saharan Africa",
@@ -565,6 +565,10 @@
     ]
    ],
    "src": [
+    [
+     "Africanews: Ebola death toll tops 6,000 (1 Dec)",
+     "https://www.africanews.com/2026/12/04/gambia-presidential-candidates-wrap-up-campaigns-ahead-of-election/"
+    ],
     [
      "Rio Times: Africa Intelligence Brief (24 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-november-24-2026/"
@@ -580,10 +584,6 @@
     [
      "Rio Times: Africa Intelligence Brief (12 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-thursday-november-12-2026/"
-    ],
-    [
-     "Al Jazeera: Kabila joins M23 rebels in a new coalition (13 Oct)",
-     "https://www.aljazeera.com/news/2026/10/13/former-dr-congo-president-kabila-joins-m23-rebels-in-a-new-coalition"
     ]
    ],
    "e": {
@@ -1270,39 +1270,39 @@
     [
      "Blockade showdown",
      5,
-     "Iran’s armed forces chief warned that if Iran’s energy sites are hit, ‘all the infrastructure in the region will be destroyed’; the Washington Post reports Iran is struggling to break the US blockade despite stepping up attacks."
+     "A US F-16 crashed near Hormuz on 4 December and its pilot was rescued; Trump says the cause is unclear, and Iran first claimed it shot the jet down, then retracted that and blamed friendly fire."
     ],
     [
      "Attacks on Hormuz shipping",
      5,
-     "At least 15 commercial vessels were attacked in the second half of November, the New York Times reports; an LNG tanker was struck leaving the strait on 2 December and the IRGC claims another tanker hit a mine on 3 December."
+     "The IRGC says three more tankers hit mines from 3 December and that another exploded during a ship-to-ship transfer east of the strait; US forces destroyed another Iranian mine-laying drone. None of the tanker claims has been independently confirmed."
     ],
     [
      "No deal in sight",
      4,
-     "Washington says it is not seeking a deal and Tehran calls the blockade worse than war; Pakistan’s prime minister visits Tehran on 4 December."
+     "Pakistan renewed its offer to host US–Iran talks after Prime Minister Sharif’s visit to Tehran, but Washington says it is not seeking a deal."
     ]
    ],
    "src": [
     [
+     "Al Jazeera: Iran war live, 5 December",
+     "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+    ],
+    [
+     "France 24: US fighter jet downed over the Strait of Hormuz (5 Dec)",
+     "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
+    ],
+    [
+     "Gulf News: US destroys Iranian mine-laying drone; Pakistan renews offer to host talks (5 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828"
+    ],
+    [
+     "AP via Sitka Sentinel: Iran says 3 tankers struck mines (5 Dec)",
+     "https://sitkasentinel.com/stories/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news,190787"
+    ],
+    [
      "CNBC: Iran threatens to retaliate regionwide if its energy sites are hit (3 Dec)",
      "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
-    ],
-    [
-     "Washington Post: Iran is testing the limits of Trump’s blockade, but struggling to break through (3 Dec)",
-     "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/"
-    ],
-    [
-     "Straits Daily Brief (3 Dec)",
-     "https://straits.live/briefs/2026-12-03"
-    ],
-    [
-     "Khaleej Times: Pakistan PM Sharif to visit Iran on 4 December (3 Dec)",
-     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-3-2026"
-    ],
-    [
-     "ABC News: Trump says US ‘not looking’ for agreement with Iran (2 Dec)",
-     "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1429,7 +1429,7 @@
   "376": {
    "n": "Israel",
    "l": 4,
-   "s": "A coalition crisis at home as Washington urges Israel to hold off on new strikes against Iran.",
+   "s": "Prime minister-designate Gadi Eisenkot is close to forming a government that would end Netanyahu’s rule, as the Iran war continues.",
    "i": [
     [
      "Return to war with Iran",
@@ -1442,9 +1442,9 @@
      "The IDF is striking in Lebanon again while Iran is reported to have raised Hezbollah’s readiness."
     ],
     [
-     "Government crisis",
+     "Change of government",
      4,
-     "Netanyahu faces a political crisis and coalition talks; Trump says Israel should wait for a stable government before striking Iran, a view Gadi Eisenkot backs."
+     "Eisenkot has coalition deals with Bennett and Lapid’s Together, Yisrael Beiteinu and the Democrats, giving his bloc 48 of 120 seats; Ra’am says it will back him from outside. His deadline is 6 December, with a possible two-week extension."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1457,24 +1457,24 @@
    ],
    "src": [
     [
+     "Al Jazeera: Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid (1 Dec)",
+     "https://www.aljazeera.com/news/2026/12/01/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+    ],
+    [
+     "Dawn/Reuters: Eisenkot closer to ousting Netanyahu after clinching key coalition deal (1 Dec)",
+     "https://dawn.com/news/2048347/israels-eisenkot-closer-to-ousting-netanyahu-after-clinching-key-coalition-deal"
+    ],
+    [
+     "Business Today: Eisenkot bloc reaches 48 seats; 6 December deadline (1 Dec)",
+     "https://www.businesstoday.in/amp/world/story/gadi-eisenkot-moves-to-form-israels-38th-government-after-coalition-deal-with-bennett-570598-2026-12-01"
+    ],
+    [
      "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
      "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
     ],
     [
      "Times of Israel: Live updates, 26 November",
      "https://www.timesofisrael.com/liveblog-november-26-2026/"
-    ],
-    [
-     "LBCI: News bulletin (27 Nov)",
-     "https://www.lbcgroup.tv/watch/75224/news-bulletin-27112026/en"
-    ],
-    [
-     "Iran International: Israeli military says it is ready to strike Iran without US support (26 Nov)",
-     "https://www.iranintl.com/en/liveblog/202611214578"
-    ],
-    [
-     "Fox News: Iran war live updates (15 Nov)",
-     "https://www.foxnews.com/live-news/iran-war-strikes-donald-trump-strait-hormuz-irgc-november-15"
     ]
    ],
    "e": {
@@ -2375,9 +2375,9 @@
      "After open war in February and a March truce, clashes continue. Fighting briefly shut the Torkham crossing in early November, and the US has offered to help ease tensions."
     ],
     [
-     "Iran diplomacy",
+     "Mediator again",
      3,
-     "Prime Minister Shehbaz Sharif visits Tehran on 4 December, as Pakistan balances its new defence pact with Saudi Arabia against ties with Iran."
+     "After Prime Minister Sharif’s visit to Tehran on 4 December, Pakistan renewed its offer to host US–Iran talks."
     ]
    ],
    "r": "South Asia",
@@ -2389,6 +2389,10 @@
     ]
    ],
    "src": [
+    [
+     "Gulf News: US destroys Iranian mine-laying drone; Pakistan renews offer to host talks (5 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828"
+    ],
     [
      "Khaleej Times: Pakistan PM Sharif to visit Iran on 4 December (3 Dec)",
      "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-3-2026"
@@ -2404,10 +2408,6 @@
     [
      "DW: Pakistan minister is set to make a rare visit to India for a SCO meeting, but no breakthro (20 Nov)",
      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHQ3bFRheG5xN0I2X3ItWjNiZkUtajNpNmtXb0RjTFhmU0xIS3pKYUJNbmIwdVd3eFVvSjluMFI5cE9GdFdYQnFGZlZ0dGgzY0c2M2daMk94cTAzbXBSTm5BbFVvVVBlVUhaenJUbjZKVDFpZnFqdmhOV2NqTGNteS1teVg4YkRvRnNLYUtKYVRVZjFDOTBxa2l30gGaAUFVX3lxTE13aWxrUGpsVnl3NVV4cUxxcTFwcTdjWmxOUzlvTVRtSkRPX3ZOUVF6c0ZSc3k1RnY3TkdER0xGdnkxMzYxNm4xcGVpaWw1WnNMZkdlRzluZllyVE5CVkNIU3o2ZERzMVBteDhzZm9YcmNTZkZWbmZ6X0VGMGxXWlpEQzhkbmpmcDJpZHlRZFBLc0NEd1RoeWJiUWc?oc=5"
-    ],
-    [
-     "Asia News Network: Pakistan warns Afghanistan as clashes persist (2 Nov)",
-     "https://asianews.network/pakistan-warns-kabul-of-unbearable-punishment-as-clashes-persist-along-border/"
     ]
    ],
    "e": {
@@ -2746,9 +2746,9 @@
    "s": "Waging war in Ukraine while absorbing long-range strikes; the Kerch Bridge to Crimea is badly damaged.",
    "i": [
     [
-     "Ukrainian long-range strikes",
+     "Ukrainian strikes on energy",
      4,
-     "Ukraine collapsed a road span of the Kerch Bridge on 17 November and hit its railway section on 19 November; experts expect the wreckage to disrupt shipping through the Kerch Strait for a long time."
+     "Ukraine says its November deep strikes hit the Kerch Bridge, eight oil refineries and five airfields."
     ],
     [
      "More sanctions",
@@ -2801,6 +2801,10 @@
    },
    "src": [
     [
+     "Ukraine Ministry of Defence: November deep strikes on the Kerch Bridge, 8 refineries and 5 airfields (3 Dec)",
+     "https://mod.gov.ua/en/news/deep-strike-operations-kerch-bridge-november-2026"
+    ],
+    [
      "Rio Times: Europe Intelligence Brief (24 Nov)",
      "https://www.riotimesonline.com/europe-intelligence-brief-tuesday-november-24-2026/"
     ],
@@ -2815,10 +2819,6 @@
     [
      "Militarnyi: Ukraine hits Kerch Bridge railway section (19 Nov)",
      "https://militarnyi.com/en/news/ukraine-attacks-railway-section-of-crimean-kerch-bridge-halting-train-traffic/"
-    ],
-    [
-     "Newswav/Reuters: Ryazan refinery suspended after drone attack (15 Nov)",
-     "https://newswav.com/article/ukraine-russia-war-latest-kremlin-and-kyiv-respond-to-trump-s-secret-peace-A2511_LpbDx1"
     ]
    ]
   },
@@ -2828,9 +2828,9 @@
    "s": "A co-belligerent against Iran, absorbing drone and missile fire while oil prices run high.",
    "i": [
     [
-     "Attacks on energy infrastructure",
+     "Attacks on energy and ports",
      5,
-     "Debris from an intercepted Houthi missile injured four people in Riyadh on 3 December; Iran now threatens the region’s energy infrastructure if its own is hit."
+     "The Houthis struck the pier at Farasan port in the Red Sea with ballistic missiles and targeted Riyadh for a third night running on 4–5 December."
     ],
     [
      "New defence pact",
@@ -2853,6 +2853,14 @@
    ],
    "src": [
     [
+     "France 24: US fighter jet downed over the Strait of Hormuz (5 Dec)",
+     "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
+    ],
+    [
+     "Al Jazeera: Iran war live, 5 December",
+     "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+    ],
+    [
      "Gulf News: Intercepted Houthi missile debris injures four in Riyadh (3 Dec)",
      "https://gulfnews.com/world/mena/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
     ],
@@ -2863,14 +2871,6 @@
     [
      "Geopolitics Unplugged: Iran says it is moving to break the US blockade (1 Dec)",
      "https://geopoliticsunplugged.substack.com/p/iran-says-it-is-moving-to-break-the"
-    ],
-    [
-     "Gulf News: Iran warns over Hormuz; Saudi Arabia and Houthis trade strikes (1 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
-    ],
-    [
-     "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
-     "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
     ]
    ],
    "e": {
@@ -3434,12 +3434,12 @@
     [
      "Strikes on cities and the grid",
      5,
-     "Ukraine intercepted or suppressed 117 Russian drones overnight on 21 November, but strikes still hit 19 locations and injured civilians."
+     "A combined Russian attack with about 40 missiles and nearly 100 drones hit Ukrainian cities in early December, and Kyiv warns of an air-defence shortage."
     ],
     [
      "Front line",
      4,
-     "Independent assessments say Russia has seized a net 117 square kilometres this year, while both sides keep up long-range strikes."
+     "ISW assesses Russian forces took about 197 square kilometres in November while suffering their highest monthly casualties of the war."
     ],
     [
      "Peace talks",
@@ -3448,6 +3448,14 @@
     ]
    ],
    "src": [
+    [
+     "ISW via Google News: Russian forces seized about 197 km² in November with record casualties (2 Dec)",
+     "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lyeS15RkNCR3l4ZWFHU2IzNUNDZ0FQAQ"
+    ],
+    [
+     "General Staff of Ukraine via Google News (2 Dec)",
+     "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2l5eEtEWEJ4RTRCSWV2amtEd1NTZ0FQAQ"
+    ],
     [
      "Al Jazeera: Russia’s demands come from a different reality as war stagnates (13 Nov)",
      "https://aljazeera.com/news/2026/11/13/russias-demands-come-from-different-reality-as-war-efforts-stagnates"
@@ -3459,14 +3467,6 @@
     [
      "Interfax-Ukraine: Kerch Bridge strike to disrupt Russian shipping (17 Nov)",
      "https://en.interfax.com.ua/news/general/1237852.html"
-    ],
-    [
-     "Militarnyi: Ukraine hits Kerch Bridge railway section (19 Nov)",
-     "https://militarnyi.com/en/news/ukraine-attacks-railway-section-of-crimean-kerch-bridge-halting-train-traffic/"
-    ],
-    [
-     "Interfax-Ukraine: Russian strikes on Odesa kill 4, injure 9 (18 Nov)",
-     "https://en.interfax.com.ua/news/general/1238488.html"
     ]
    ],
    "r": "Europe",
@@ -3650,7 +3650,7 @@
     [
      "Iran war decisions",
      4,
-     "Trump said on 2 December that the US is not seeking any agreement with Iran, while US forces keep striking Iranian mine-laying vessels."
+     "A US F-16 crashed near Hormuz on 4 December, the pilot was rescued and the cause is under investigation; US forces continue to destroy Iranian mine-laying drones."
     ],
     [
      "Divided government",
@@ -3673,6 +3673,14 @@
    ],
    "src": [
     [
+     "Al Jazeera: Iran war live, 5 December",
+     "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+    ],
+    [
+     "France 24: US fighter jet downed over the Strait of Hormuz (5 Dec)",
+     "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
+    ],
+    [
      "ABC News: Trump says US ‘not looking’ for agreement with Iran (2 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
     ],
@@ -3683,14 +3691,6 @@
     [
      "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
      "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
-    ],
-    [
-     "Good Morning America/ABC: IRGC claims 2 tankers hit mines; US strikes mine-laying vessel (30 Nov)",
-     "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
-    ],
-    [
-     "The New Arab: Iran tightens grip over Hormuz as diplomacy inches forward (26 Nov)",
-     "https://www.newarab.com/news/iran-tightens-grip-over-hormuz-diplomacy-inches-forward"
     ]
    ],
    "e": {
@@ -3855,7 +3855,7 @@
     [
      "Strikes on Saudi Arabia",
      5,
-     "The US accuses Iran of fuelling the war in Yemen, which Tehran rejects; Houthi missiles keep targeting Riyadh."
+     "The Houthis hit Saudi Arabia’s Farasan port and targeted Riyadh three nights in a row, keeping up pressure on the Saudi-led coalition."
     ],
     [
      "Red Sea shipping",
@@ -3878,6 +3878,14 @@
    ],
    "src": [
     [
+     "France 24: US fighter jet downed over the Strait of Hormuz (5 Dec)",
+     "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
+    ],
+    [
+     "Al Jazeera: Iran war live, 5 December",
+     "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+    ],
+    [
      "Gulf News: Intercepted Houthi missile debris injures four in Riyadh (3 Dec)",
      "https://gulfnews.com/world/mena/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
     ],
@@ -3888,14 +3896,6 @@
     [
      "Gulf News: Iran warns over Hormuz; Saudi Arabia and Houthis trade strikes (1 Dec)",
      "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
-    ],
-    [
-     "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
-     "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
-    ],
-    [
-     "NPR via KCCU: Iran says its mines struck three more ships (30 Nov)",
-     "https://www.kccu.org/middle-east/2026-11-30/iran-says-its-mines-struck-three-more-ships-in-the-strait-of-hormuz"
     ]
    ],
    "e": {
@@ -6627,20 +6627,10 @@
    ]
   },
   {
-   "start": "2026-12-04",
-   "when": "4 Dec",
-   "title": "Pakistan’s prime minister visits Iran",
-   "text": "Shehbaz Sharif meets President Pezeshkian in Tehran.",
-   "c": [
-    "586",
-    "364"
-   ]
-  },
-  {
    "start": "2026-12-05",
    "when": "5 Dec",
    "title": "The Gambia presidential election",
-   "text": "A test of West Africa’s democratic record.",
+   "text": "President Barrow seeks a third term in a one-round vote; results expected in the coming days.",
    "c": []
   },
   {
@@ -6659,6 +6649,15 @@
    "title": "Guinea-Bissau general election",
    "text": "Meant to restore civilian rule after the 2025 coup.",
    "c": []
+  },
+  {
+   "start": "2026-12-06",
+   "when": "6 Dec",
+   "title": "Israel coalition deadline",
+   "text": "Prime minister-designate Gadi Eisenkot’s deadline to form a government, with a possible two-week extension.",
+   "c": [
+    "376"
+   ]
   },
   {
    "start": "2026-12-11",
@@ -6728,6 +6727,31 @@
   }
  ],
  "log": [
+  {
+   "date": "5 Dec 2026",
+   "items": [
+    [
+     "376",
+     "Eisenkot’s bloc reaches coalition deals and 48 seats; deadline to form a government is 6 December."
+    ],
+    [
+     "364",
+     "A US F-16 crashes near Hormuz; Iran claims three more tankers hit mines."
+    ],
+    [
+     "682",
+     "Houthis strike Farasan port and target Riyadh three nights running."
+    ],
+    [
+     "804",
+     "ISW: Russia took about 197 km² in November with record casualties."
+    ],
+    [
+     null,
+     "Also updated: United States, Yemen, Pakistan, Russia, DR Congo, chokepoints and events."
+    ]
+   ]
+  },
   {
    "date": "3 Dec 2026",
    "items": [
@@ -7263,9 +7287,9 @@
      "IMF PortWatch recorded three transits on 29 November against about 85 a day before the war; about 69 ships were holding position in the Gulf watch box on 1 December."
     ],
     [
-     "Mine war and attacks",
+     "Mine war and air incidents",
      5,
-     "An LNG tanker was struck by a projectile leaving the strait on 2 December, and the IRGC claims another tanker hit a mine on 3 December; at least 15 commercial vessels were attacked in the second half of November."
+     "The IRGC claims three more tankers hit mines since 3 December; US forces destroyed another mine-laying drone, and a US F-16 crashed near the strait on 4 December."
     ],
     [
      "Escorted route along Oman",
@@ -7285,20 +7309,20 @@
    ],
    "src": [
     [
+     "Al Jazeera: Iran war live, 5 December",
+     "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+    ],
+    [
+     "Gulf News: US destroys Iranian mine-laying drone; Pakistan renews offer to host talks (5 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828"
+    ],
+    [
      "Straits Daily Brief (3 Dec)",
      "https://straits.live/briefs/2026-12-03"
     ],
     [
      "CNBC: Iran threatens to retaliate regionwide if its energy sites are hit (3 Dec)",
      "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
-    ],
-    [
-     "Straits Daily Brief (2 Dec)",
-     "https://straits.live/briefs/2026-12-02"
-    ],
-    [
-     "ABC News: Trump says US ‘not looking’ for agreement with Iran (2 Dec)",
-     "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
     ]
    ]
   },
@@ -7318,7 +7342,7 @@
     [
      "Houthi–Saudi war",
      5,
-     "The Houthis claimed attacks on Riyadh airport and shut the Jazan refinery on the Red Sea coast, as the coalition strikes Hodeidah."
+     "The Houthis struck Saudi Arabia’s Farasan port in the Red Sea with ballistic missiles on 4–5 December."
     ],
     [
      "Depressed traffic",
@@ -7336,6 +7360,10 @@
    ],
    "src": [
     [
+     "France 24: US fighter jet downed over the Strait of Hormuz (5 Dec)",
+     "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
+    ],
+    [
      "Al Jazeera: Iran war live, 28 November",
      "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
     ],
@@ -7346,10 +7374,6 @@
     [
      "Long War Journal: Houthis retake Bab al Mandeb and move toward Aden (16 Nov)",
      "https://www.longwarjournal.org/archives/2026/11/houthis-retake-bab-al-mandeb-and-move-toward-aden.php"
-    ],
-    [
-     "Juan Cole: The march of the Houthis (19 Nov)",
-     "https://www.juancole.com/2026/11/houthis-coalition-collapses.html"
     ]
    ]
   },
