@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:44+00:00",
+ "updated": "2026-12-05T12:04+00:00",
  "tool": "SpiderFoot 4.0",
  "modules": [
   "sfp_dnsresolve",
@@ -496,6 +496,37 @@
    "analytics": [],
    "server_countries": [],
    "domain_created": "2004-11-10"
+  },
+  "hoshinesilicon.com": {
+   "companies": [
+    "Hoshine Silicon Industry (Shanshan) Co., Ltd."
+   ],
+   "scanned": "2026-12-05",
+   "status": "ok",
+   "subdomain_count": 1,
+   "subdomains": [
+    {
+     "v": "hoshinesilicon.com",
+     "by": [
+      "SpiderFoot UI"
+     ]
+    }
+   ],
+   "ip_count": 1,
+   "registrar": [
+    {
+     "v": "Alibaba Cloud Computing (Beijing) Co., Ltd.",
+     "by": [
+      "sfp_whois"
+     ]
+    }
+   ],
+   "networks": [],
+   "nameservers": [],
+   "mail": [],
+   "analytics": [],
+   "server_countries": [],
+   "domain_created": "2011-03-05"
   }
  },
  "links": []
