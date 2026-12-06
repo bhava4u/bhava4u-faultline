@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T00:37+00:00",
+ "updated": "2026-12-06T08:17+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 36 event files read, signals for 107 countries"
+  "gdelt": "ok: 31 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
