@@ -1,5 +1,5 @@
 {
- "assessed": "5 December 2026",
+ "assessed": "6 December 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -911,7 +911,7 @@
     [
      "Strikes and hunger in Gaza",
      5,
-     "An Israeli strike on a Doctors Without Borders clinic killed two staff on 27 November; Israel says they were militants. Two-thirds of Gaza’s population still faces crisis-level hunger or worse."
+     "An Israeli strike in central Gaza on 6 December killed at least six people; the army said it targeted a senior Hamas leader."
     ],
     [
      "Who governs Gaza",
@@ -934,6 +934,10 @@
    ],
    "src": [
     [
+     "Al Jazeera: Iran war live, 6 December",
+     "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+    ],
+    [
      "Times of Israel: Live updates, 27 November",
      "https://www.timesofisrael.com/liveblog-november-27-2026/"
     ],
@@ -948,10 +952,6 @@
     [
      "Washington Post: Storms flood Gaza’s tent cities (12 Nov)",
      "https://www.washingtonpost.com/world/middle-east/"
-    ],
-    [
-     "AP via KSAT: Israeli strikes and gunfire in Gaza kill 5 (10 Nov)",
-     "https://www.ksat.com/news/world/2026/11/10/overnight-strikes-in-yemen-kill-at-least-1-person-and-wound-9-and-other-mideast-news/"
     ]
    ],
    "sx": {
@@ -1275,34 +1275,34 @@
     [
      "Attacks on Hormuz shipping",
      5,
-     "The IRGC says three more tankers hit mines from 3 December and that another exploded during a ship-to-ship transfer east of the strait; US forces destroyed another Iranian mine-laying drone. None of the tanker claims has been independently confirmed."
+     "The IRGC claims five or six tankers exploded and caught fire near Hormuz on 5–6 December, uncorroborated by maritime authorities; the US-led maritime centre counts 17 tankers struck since 1 November, and a Reuters investigation found attackers hiding among smugglers’ speedboats off Oman’s Khasab."
     ],
     [
-     "No deal in sight",
+     "Regional diplomacy",
      4,
-     "Pakistan renewed its offer to host US–Iran talks after Prime Minister Sharif’s visit to Tehran, but Washington says it is not seeking a deal."
+     "At the Doha Forum, the foreign ministers of Saudi Arabia, Iran, Türkiye, Qatar, Egypt and Pakistan met and called for de-escalation; Araghchi urged new collective security arrangements for the Gulf, and Tehran says Washington has not answered its peace proposal."
     ]
    ],
    "src": [
     [
+     "Al Jazeera: Iran war live, 6 December",
+     "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+    ],
+    [
+     "Al Jazeera: Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships? (6 Dec)",
+     "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships"
+    ],
+    [
+     "Straits Daily Brief (6 Dec)",
+     "https://straits.live/briefs/2026-12-06"
+    ],
+    [
+     "Gulf News: 10 key developments, 6 December",
+     "https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-this-evening-december-6-2026-1.500773271"
+    ],
+    [
      "Al Jazeera: Iran war live, 5 December",
      "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
-    ],
-    [
-     "France 24: US fighter jet downed over the Strait of Hormuz (5 Dec)",
-     "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
-    ],
-    [
-     "Gulf News: US destroys Iranian mine-laying drone; Pakistan renews offer to host talks (5 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828"
-    ],
-    [
-     "AP via Sitka Sentinel: Iran says 3 tankers struck mines (5 Dec)",
-     "https://sitkasentinel.com/stories/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news,190787"
-    ],
-    [
-     "CNBC: Iran threatens to retaliate regionwide if its energy sites are hit (3 Dec)",
-     "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1429,7 +1429,7 @@
   "376": {
    "n": "Israel",
    "l": 4,
-   "s": "Prime minister-designate Gadi Eisenkot is close to forming a government that would end Netanyahu’s rule, as the Iran war continues.",
+   "s": "Prime minister-designate Gadi Eisenkot faces a 6 December deadline to form a government or seek an extension to 20 December.",
    "i": [
     [
      "Return to war with Iran",
@@ -1444,7 +1444,7 @@
     [
      "Change of government",
      4,
-     "Eisenkot has coalition deals with Bennett and Lapid’s Together, Yisrael Beiteinu and the Democrats, giving his bloc 48 of 120 seats; Ra’am says it will back him from outside. His deadline is 6 December, with a possible two-week extension."
+     "Eisenkot must announce a government or request a 14-day extension by the night of 6 December; his bloc has 48 seats and reports say he may put a government to a Knesset vote even without a full majority. Netanyahu’s bloc holds 46."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1457,6 +1457,14 @@
    ],
    "src": [
     [
+     "Dawn/Reuters: Eisenkot faces deadline in bid to end Netanyahu era (6 Dec)",
+     "https://www.dawn.com/news/2049416/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era"
+    ],
+    [
+     "Times of Israel: Eisenkot may put government to a vote before mandate expires",
+     "https://timesofisrael.com/liveblog_entry/reports-eisenkot-plans-to-put-government-to-a-vote-before-mandate-expires-even-without-majority/"
+    ],
+    [
      "Al Jazeera: Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid (1 Dec)",
      "https://www.aljazeera.com/news/2026/12/01/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
     ],
@@ -1467,14 +1475,6 @@
     [
      "Business Today: Eisenkot bloc reaches 48 seats; 6 December deadline (1 Dec)",
      "https://www.businesstoday.in/amp/world/story/gadi-eisenkot-moves-to-form-israels-38th-government-after-coalition-deal-with-bennett-570598-2026-12-01"
-    ],
-    [
-     "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
-     "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
-    ],
-    [
-     "Times of Israel: Live updates, 26 November",
-     "https://www.timesofisrael.com/liveblog-november-26-2026/"
     ]
    ],
    "e": {
@@ -2181,9 +2181,9 @@
    "s": "Outside the fighting but close to the shipping lanes where it happens.",
    "i": [
     [
-     "Tanker attacks off Musandam",
+     "Attacks off Musandam",
      4,
-     "UKMTO reported a tanker set on fire by a projectile off Khasab on 20 November and another struck on 21 November."
+     "A Reuters investigation found attackers using swarms of smugglers’ speedboats near Khasab to fire on ships or attach explosives to their hulls; attacks there have become near-daily."
     ],
     [
      "Mediation channel",
@@ -2205,6 +2205,10 @@
     ]
    ],
    "src": [
+    [
+     "Al Jazeera: Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships? (6 Dec)",
+     "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships"
+    ],
     [
      "GlobalSecurity: Iran War Day 267 update (21 Nov)",
      "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
@@ -2828,9 +2832,9 @@
    "s": "A co-belligerent against Iran, absorbing drone and missile fire while oil prices run high.",
    "i": [
     [
-     "Attacks on energy and ports",
+     "Attacks on the capital and energy sites",
      5,
-     "The Houthis struck the pier at Farasan port in the Red Sea with ballistic missiles and targeted Riyadh for a third night running on 4–5 December."
+     "A projectile struck an office tower in Riyadh on 6 December without causing injuries, and more drones aimed at the capital were intercepted; Riyadh’s foreign minister joined regional counterparts in Doha to call for de-escalation."
     ],
     [
      "New defence pact",
@@ -2853,6 +2857,14 @@
    ],
    "src": [
     [
+     "Al Jazeera: Iran war live, 6 December",
+     "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+    ],
+    [
+     "Gulf News: 10 key developments, 6 December",
+     "https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-this-evening-december-6-2026-1.500773271"
+    ],
+    [
      "France 24: US fighter jet downed over the Strait of Hormuz (5 Dec)",
      "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
     ],
@@ -2863,14 +2875,6 @@
     [
      "Gulf News: Intercepted Houthi missile debris injures four in Riyadh (3 Dec)",
      "https://gulfnews.com/world/mena/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
-    ],
-    [
-     "CNBC: Iran threatens to retaliate regionwide if its energy sites are hit (3 Dec)",
-     "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
-    ],
-    [
-     "Geopolitics Unplugged: Iran says it is moving to break the US blockade (1 Dec)",
-     "https://geopoliticsunplugged.substack.com/p/iran-says-it-is-moving-to-break-the"
     ]
    ],
    "e": {
@@ -3648,9 +3652,9 @@
    "s": "A party to the Iran war, now facing a Congress under Democratic control.",
    "i": [
     [
-     "Iran war decisions",
+     "Costs of the Iran war",
      4,
-     "A US F-16 crashed near Hormuz on 4 December, the pilot was rescued and the cause is under investigation; US forces continue to destroy Iranian mine-laying drones."
+     "At least 82 US aircraft have been lost or damaged since the war began, Al Jazeera and Fox News report; the US intelligence chief says the IRGC’s influence over Iranian decision-making is growing."
     ],
     [
      "Divided government",
@@ -3673,6 +3677,14 @@
    ],
    "src": [
     [
+     "Straits Daily Brief (6 Dec)",
+     "https://straits.live/briefs/2026-12-06"
+    ],
+    [
+     "Gulf News: 10 key developments, 6 December",
+     "https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-this-evening-december-6-2026-1.500773271"
+    ],
+    [
      "Al Jazeera: Iran war live, 5 December",
      "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
     ],
@@ -3683,14 +3695,6 @@
     [
      "ABC News: Trump says US ‘not looking’ for agreement with Iran (2 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
-    ],
-    [
-     "Rio Times: USA & Canada Intelligence Brief (17 Nov)",
-     "https://www.riotimesonline.com/usa-canada-intelligence-brief-tuesday-november-17-2026/"
-    ],
-    [
-     "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
-     "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
     ]
    ],
    "e": {
@@ -6627,23 +6631,6 @@
    ]
   },
   {
-   "start": "2026-12-05",
-   "when": "5 Dec",
-   "title": "The Gambia presidential election",
-   "text": "President Barrow seeks a third term in a one-round vote; results expected in the coming days.",
-   "c": []
-  },
-  {
-   "start": "2026-12-05",
-   "when": "5–6 Dec",
-   "title": "Doha Forum",
-   "text": "Gulf security and the Iran war are likely to dominate.",
-   "c": [
-    "634",
-    "364"
-   ]
-  },
-  {
    "start": "2026-12-06",
    "when": "6 Dec",
    "title": "Guinea-Bissau general election",
@@ -6654,7 +6641,7 @@
    "start": "2026-12-06",
    "when": "6 Dec",
    "title": "Israel coalition deadline",
-   "text": "Prime minister-designate Gadi Eisenkot’s deadline to form a government, with a possible two-week extension.",
+   "text": "Eisenkot’s deadline to form a government tonight, or seek an extension to 20 December.",
    "c": [
     "376"
    ]
@@ -6727,6 +6714,31 @@
   }
  ],
  "log": [
+  {
+   "date": "6 Dec 2026",
+   "items": [
+    [
+     "376",
+     "Eisenkot’s deadline to form a government arrives; an extension to 20 December is possible."
+    ],
+    [
+     "364",
+     "IRGC claims five or six tankers on fire near Hormuz; regional foreign ministers meet in Doha to urge de-escalation."
+    ],
+    [
+     "682",
+     "A projectile hits an office tower in Riyadh."
+    ],
+    [
+     "512",
+     "Reuters: attackers use smugglers’ speedboats off Khasab as cover."
+    ],
+    [
+     null,
+     "Also updated: United States, Gaza, the Hormuz chokepoint and events."
+    ]
+   ]
+  },
   {
    "date": "5 Dec 2026",
    "items": [
@@ -7291,14 +7303,14 @@
      "IMF PortWatch recorded three transits on 29 November against about 85 a day before the war; about 69 ships were holding position in the Gulf watch box on 1 December."
     ],
     [
-     "Mine war and air incidents",
+     "Mine war and attacks",
      5,
-     "The IRGC claims three more tankers hit mines since 3 December; US forces destroyed another mine-laying drone, and a US F-16 crashed near the strait on 4 December."
+     "The IRGC claims five or six tankers caught fire on 5–6 December, without corroboration; 17 tankers have been struck since 1 November, and about 140 ships were holding position in the Gulf watch box."
     ],
     [
-     "Escorted route along Oman",
+     "Smugglers’ cover off Oman",
      4,
-     "Most ships that do transit hug the Omani coast under US protection, despite Iranian warnings that they risk being hit."
+     "Reuters found attackers hiding among smugglers’ speedboats near Khasab to strike ships leaving the Gulf."
     ]
    ],
    "c": [
@@ -7313,20 +7325,20 @@
    ],
    "src": [
     [
+     "Straits Daily Brief (6 Dec)",
+     "https://straits.live/briefs/2026-12-06"
+    ],
+    [
+     "Al Jazeera: Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships? (6 Dec)",
+     "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships"
+    ],
+    [
      "Al Jazeera: Iran war live, 5 December",
      "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
     ],
     [
      "Gulf News: US destroys Iranian mine-laying drone; Pakistan renews offer to host talks (5 Dec)",
      "https://gulfnews.com/world/mena/middle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828"
-    ],
-    [
-     "Straits Daily Brief (3 Dec)",
-     "https://straits.live/briefs/2026-12-03"
-    ],
-    [
-     "CNBC: Iran threatens to retaliate regionwide if its energy sites are hit (3 Dec)",
-     "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
     ]
    ]
   },
