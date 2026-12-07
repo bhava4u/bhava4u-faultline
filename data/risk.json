@@ -1,5 +1,5 @@
 {
- "assessed": "6 December 2026",
+ "assessed": "7 December 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -195,9 +195,9 @@
    "s": "Stable, with trade friction with the US.",
    "i": [
     [
-     "Trade diversification",
-     2,
-     "Prime Minister Carney signed trade deals with China in Shenzhen, part of a push to reduce dependence on the US market."
+     "US tariffs",
+     3,
+     "Canada faces a 50% US tariff on cars from 1 January, as Ottawa diversifies trade with deals in Asia; a cyber breach in Ottawa has been contained."
     ],
     [
      "Trade diversification",
@@ -219,6 +219,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: USA & Canada Intelligence Brief (3 Dec)",
+     "https://www.riotimesonline.com/usa-canada-intelligence-brief-thursday-december-3-2026/"
+    ],
     [
      "Geopolitical Monitor: Carney signs Canada–China trade deals in Shenzhen (Nov)",
      "https://www.geopoliticalmonitor.com/?p=57151"
@@ -553,7 +557,7 @@
     [
      "Ebola outbreak",
      4,
-     "The Ebola death toll has passed 6,000, straining health systems alongside the war in the east."
+     "The Ebola outbreak has killed more than 6,000 people; the first vaccine doses have reached Ituri and a vaccine trial has begun."
     ]
    ],
    "r": "Sub-Saharan Africa",
@@ -565,6 +569,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Africa Intelligence Brief (3 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-3-2026-2/"
+    ],
     [
      "Africanews: Ebola death toll tops 6,000 (1 Dec)",
      "https://www.africanews.com/2026/12/04/gambia-presidential-candidates-wrap-up-campaigns-ahead-of-election/"
@@ -580,10 +588,6 @@
     [
      "Rio Times: Africa Intelligence Brief (23 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-monday-november-23-2026/"
-    ],
-    [
-     "Rio Times: Africa Intelligence Brief (12 Nov)",
-     "https://www.riotimesonline.com/africa-intelligence-brief-thursday-november-12-2026/"
     ]
    ],
    "e": {
@@ -796,9 +800,9 @@
      "Prime Minister Lecornu’s €54 billion savings plan for 2027 faces resistance: the Socialists threaten a no-confidence vote over inheritance tax, and Marine Le Pen opposes pension savings, ahead of the 2027 presidential election."
     ],
     [
-     "Political instability",
+     "2027 presidential race",
      3,
-     "Fragile governments struggle to pass budgets, and the 2027 presidential race is starting; Éric Zemmour declared his candidacy on 11 November."
+     "Marine Le Pen leads a new poll ahead of the 2027 presidential election, while Lecornu’s 2027 budget faces a possible no-confidence vote."
     ],
     [
      "Cyberattacks",
@@ -815,6 +819,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Europe Intelligence Brief (3 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-3-2026/"
+    ],
     [
      "Il Foglio: Lecornu’s government and the €54 billion ‘Save France’ budget",
      "https://www.ilfoglio.it/en/economy/2026/10/01/news/lecornus-government-and-the-54-billion-save-france-budget--409252"
@@ -1270,7 +1278,7 @@
     [
      "Blockade showdown",
      5,
-     "A US F-16 crashed near Hormuz on 4 December and its pilot was rescued; Trump says the cause is unclear, and Iran first claimed it shot the jet down, then retracted that and blamed friendly fire."
+     "US forces disabled an Angola-flagged, Iran-linked tanker in the Gulf of Oman on 6 December after its crew ignored warnings; Central Command says 166 vessels have been redirected since July."
     ],
     [
      "Attacks on Hormuz shipping",
@@ -1278,12 +1286,24 @@
      "The IRGC claims five or six tankers exploded and caught fire near Hormuz on 5–6 December, uncorroborated by maritime authorities; the US-led maritime centre counts 17 tankers struck since 1 November, and a Reuters investigation found attackers hiding among smugglers’ speedboats off Oman’s Khasab."
     ],
     [
-     "Regional diplomacy",
+     "Stalled talks",
      4,
-     "At the Doha Forum, the foreign ministers of Saudi Arabia, Iran, Türkiye, Qatar, Egypt and Pakistan met and called for de-escalation; Araghchi urged new collective security arrangements for the Gulf, and Tehran says Washington has not answered its peace proposal."
+     "Araghchi says ‘the ball is in America’s court’ and that Iran could reopen Hormuz within two days if its demands are met, but adds there is ‘no trust’."
     ]
    ],
    "src": [
+    [
+     "ABC News: ‘Ball in America’s court’, Araghchi says (7 Dec)",
+     "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+    ],
+    [
+     "CNBC: US says it disabled tanker trying to run Iran blockade (7 Dec)",
+     "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
+    ],
+    [
+     "Straits Daily Brief (7 Dec)",
+     "https://straits.live/briefs/2026-12-07"
+    ],
     [
      "Al Jazeera: Iran war live, 6 December",
      "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
@@ -1291,18 +1311,6 @@
     [
      "Al Jazeera: Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships? (6 Dec)",
      "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships"
-    ],
-    [
-     "Straits Daily Brief (6 Dec)",
-     "https://straits.live/briefs/2026-12-06"
-    ],
-    [
-     "Gulf News: 10 key developments, 6 December",
-     "https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-this-evening-december-6-2026-1.500773271"
-    ],
-    [
-     "Al Jazeera: Iran war live, 5 December",
-     "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1429,7 +1437,7 @@
   "376": {
    "n": "Israel",
    "l": 4,
-   "s": "Prime minister-designate Gadi Eisenkot faces a 6 December deadline to form a government or seek an extension to 20 December.",
+   "s": "Gadi Eisenkot has told the president he has formed an ‘emergency’ minority government; a Knesset confidence vote within seven days would end Netanyahu’s rule.",
    "i": [
     [
      "Return to war with Iran",
@@ -1442,9 +1450,9 @@
      "The IDF is striking in Lebanon again while Iran is reported to have raised Hezbollah’s readiness."
     ],
     [
-     "Change of government",
+     "Confidence vote ahead",
      4,
-     "Eisenkot must announce a government or request a 14-day extension by the night of 6 December; his bloc has 48 seats and reports say he may put a government to a Knesset vote even without a full majority. Netanyahu’s bloc holds 46."
+     "Eisenkot informed President Herzog on 6 December, less than three hours before his mandate expired, that he had formed an emergency government; the Knesset must vote within seven days, and a minority government can take office if more members vote for it than against."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1457,24 +1465,24 @@
    ],
    "src": [
     [
+     "Time: Eisenkot says he has formed a government, setting up vote to oust Netanyahu (6 Dec)",
+     "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/"
+    ],
+    [
+     "Haaretz: Eisenkot tells President Herzog he succeeded in forming a government (6 Dec)",
+     "https://www.haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/.premium/eisenkot-tells-president-herzog-he-succeeded-in-forming-a-government/000001a2-3b62-d445-a3ab-fffb48a30000"
+    ],
+    [
+     "IBTimes: Eisenkot announces minority government (7 Dec)",
+     "https://www.ibtimes.co.uk/eisenkot-forms-government-israel-knesset-vote-1837016"
+    ],
+    [
      "Dawn/Reuters: Eisenkot faces deadline in bid to end Netanyahu era (6 Dec)",
      "https://www.dawn.com/news/2049416/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era"
     ],
     [
      "Times of Israel: Eisenkot may put government to a vote before mandate expires",
      "https://timesofisrael.com/liveblog_entry/reports-eisenkot-plans-to-put-government-to-a-vote-before-mandate-expires-even-without-majority/"
-    ],
-    [
-     "Al Jazeera: Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid (1 Dec)",
-     "https://www.aljazeera.com/news/2026/12/01/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
-    ],
-    [
-     "Dawn/Reuters: Eisenkot closer to ousting Netanyahu after clinching key coalition deal (1 Dec)",
-     "https://dawn.com/news/2048347/israels-eisenkot-closer-to-ousting-netanyahu-after-clinching-key-coalition-deal"
-    ],
-    [
-     "Business Today: Eisenkot bloc reaches 48 seats; 6 December deadline (1 Dec)",
-     "https://www.businesstoday.in/amp/world/story/gadi-eisenkot-moves-to-form-israels-38th-government-after-coalition-deal-with-bennett-570598-2026-12-01"
     ]
    ],
    "e": {
@@ -2305,9 +2313,9 @@
    "s": "Widespread insecurity in an economy under reform.",
    "i": [
     [
-     "Insecurity and political violence",
+     "Insecurity and mass killings",
      4,
-     "Authorities imposed a curfew in Delta State after an attack on a campaign event, adding to banditry and kidnapping across the north and centre."
+     "More than 52 people were killed in attacks in Borgu, and another 14 in Niger State in early December, as armed groups spread south from the Sahel."
     ],
     [
      "Friction with the US over security",
@@ -2330,6 +2338,14 @@
    ],
    "src": [
     [
+     "Rio Times: Africa Intelligence Brief (3 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-3-2026-2/"
+    ],
+    [
+     "Rio Times: Africa Intelligence Brief (5 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-saturday-december-5-2026/"
+    ],
+    [
      "Rio Times: Africa Intelligence Brief (25 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-november-25-2026/"
     ],
@@ -2340,10 +2356,6 @@
     [
      "Energy News Network: EXCLUSIVE: Alake tells investors to process Nigeria’s minerals at home (19 Nov)",
      "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWh0RFFLRU41WjRoXzIwcnBKZ1pocDNrLVBzMG4tcTVLckVaV1NJNFFpT2NuNGk0TWpwOXJaY2QwZUNCTHNsNkRVTU5VSHNITDAxcGRIWVItV3JDVjBwUG9RMDBTS0JUVC1qdTViTE5fVFdfaEo0R3o4YUFxckd5MEZzU0tUVmFvMWp0TVlCS3RjZERFSXV4R3NTT1M4TXRLbjJLMmZWWWRGNjRNblp6MzctUnlrQQ?oc=5"
-    ],
-    [
-     "allAfrica: All of Africa Today (5 Nov)",
-     "https://allafrica.com/stories/202611050120.html"
     ]
    ],
    "e": {
@@ -2755,9 +2767,9 @@
      "Ukraine says its November deep strikes hit the Kerch Bridge, eight oil refineries and five airfields."
     ],
     [
-     "More sanctions",
+     "Sanctions pressure",
      4,
-     "The EU has proposed a 22nd sanctions package against Russia."
+     "The EU is restricting visas for Russian citizens and has proposed a 22nd sanctions package."
     ],
     [
      "Domestic fuel pressure",
@@ -2805,6 +2817,10 @@
    },
    "src": [
     [
+     "Rio Times: Europe Intelligence Brief (3 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-3-2026/"
+    ],
+    [
      "Ukraine Ministry of Defence: November deep strikes on the Kerch Bridge, 8 refineries and 5 airfields (3 Dec)",
      "https://mod.gov.ua/en/news/deep-strike-operations-kerch-bridge-november-2026"
     ],
@@ -2819,10 +2835,6 @@
     [
      "CNN via KEYT: Section of Crimea bridge collapses (17 Nov)",
      "https://keyt.com/news/national-world/cnn-world/2026/11/17/ukraine-strike-collapses-section-of-russias-prized-bridge-to-occupied-crimea/"
-    ],
-    [
-     "Militarnyi: Ukraine hits Kerch Bridge railway section (19 Nov)",
-     "https://militarnyi.com/en/news/ukraine-attacks-railway-section-of-crimean-kerch-bridge-halting-train-traffic/"
     ]
    ]
   },
@@ -3040,7 +3052,7 @@
     [
      "Politics, graft and trade",
      3,
-     "The corruption verdict for former defence minister Mapisa-Nqakula was postponed to 29 January 2027, and the US has suspended South Africa from AGOA, ending duty-free access from 2027."
+     "The economy grew 0.4% in the third quarter; the corruption verdict for Mapisa-Nqakula is postponed to 29 January 2027, and AGOA access ends in 2027."
     ],
     [
      "Infrastructure and water",
@@ -3063,6 +3075,10 @@
    ],
    "src": [
     [
+     "Rio Times: Africa Intelligence Brief (2 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-december-2-2026/"
+    ],
+    [
      "Sowetan: Mapisa-Nqakula verdict postponed to 29 January 2027 (3 Dec)",
      "https://www.sowetan.co.za/news/2026-12-03-nosiviwe-mapisa-nqakula-home-for-christmas-as-verdict-delayed/"
     ],
@@ -3077,10 +3093,6 @@
     [
      "Rio Times: Africa Intelligence Brief (19 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-thursday-november-19-2026/"
-    ],
-    [
-     "Rio Times: Africa Intelligence Brief (12 Nov)",
-     "https://www.riotimesonline.com/africa-intelligence-brief-thursday-november-12-2026/"
     ]
    ],
    "e": {
@@ -3172,9 +3184,9 @@
    "s": "The world’s largest humanitarian crisis, as the army advances in Kordofan and the RSF pushes into Blue Nile.",
    "i": [
     [
-     "Army–RSF war",
+     "War in Darfur",
      5,
-     "The army took Iyal Bakhit in West Kordofan on 7 November, while the RSF seized the Sali base in Blue Nile and is launching deadly drone strikes there."
+     "Fewer than 70,000 people remain in El Fasher after the siege and RSF takeover."
     ],
     [
      "Civilian toll and famine",
@@ -3197,6 +3209,10 @@
    ],
    "src": [
     [
+     "Rio Times: Africa Intelligence Brief (3 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-3-2026-2/"
+    ],
+    [
      "Rio Times: Africa Intelligence Brief (21 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-saturday-november-21-2026/"
     ],
@@ -3211,10 +3227,6 @@
     [
      "Sudan Tribune: Army advances in West Kordofan (8 Nov)",
      "https://sudantribune.com/article/321005"
-    ],
-    [
-     "CFR: Civil war in Sudan tracker",
-     "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
     ]
    ],
    "e": {
@@ -3303,9 +3315,9 @@
    "s": "High exposure to Iranian retaliation as a host of US operations and a Gulf business hub.",
    "i": [
     [
-     "Iranian retaliation",
+     "Attacks on shipping off the coast",
      4,
-     "ADNOC confirmed that a missing Jordanian crew member was found dead after the attack on its vessel in the Strait of Hormuz."
+     "UKMTO reported a tanker struck by an unknown projectile off Khor Fakkan on 6 December."
     ],
     [
      "Hormuz chokepoint",
@@ -3344,6 +3356,10 @@
    },
    "src": [
     [
+     "Straits Daily Brief (7 Dec)",
+     "https://straits.live/briefs/2026-12-07"
+    ],
+    [
      "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
      "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
     ],
@@ -3377,12 +3393,16 @@
      "Türkiye has suspended some flights by Iranian airlines, Iran’s aviation authority says, after ratifying the Mecca defence pact with Saudi Arabia and Pakistan."
     ],
     [
-     "Inflation and capital flight",
+     "Inflation",
      3,
-     "Inflation has hovered near 31% since late 2025; the EU says the single-digit target has slipped to 2029 and the case against the main opposition party drove capital outflows."
+     "November inflation was forecast at about 30%, still among the highest in Europe."
     ]
    ],
    "src": [
+    [
+     "Rio Times: Europe Intelligence Brief (2 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-wednesday-december-2-2026/"
+    ],
     [
      "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
      "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
@@ -3398,10 +3418,6 @@
     [
      "Gulf News: Turkey and Qatar sign defence pact (14 Nov)",
      "https://gulfnews.com/world/mena/us-israel-iran-war-turkey-qatar-sign-defence-pact-as-trump-warns-tehran-hormuz-risks-persist-1.500745854"
-    ],
-    [
-     "Near East Weekly Update (9 Nov)",
-     "https://williamusher.substack.com/p/near-east-weekly-update-november-349"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -3438,7 +3454,7 @@
     [
      "Strikes on cities and the grid",
      5,
-     "A combined Russian attack with about 40 missiles and nearly 100 drones hit Ukrainian cities in early December, and Kyiv warns of an air-defence shortage."
+     "A drone crashed at the German embassy in Kyiv in early December as Russian strikes on cities and energy sites continue."
     ],
     [
      "Front line",
@@ -3452,6 +3468,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Europe Intelligence Brief (3 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-3-2026/"
+    ],
     [
      "ISW via Google News: Russian forces seized about 197 km² in November with record casualties (2 Dec)",
      "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lyeS15RkNCR3l4ZWFHU2IzNUNDZ0FQAQ"
@@ -3467,10 +3487,6 @@
     [
      "Meanwhile in Ukraine: Top news, 21 November",
      "https://buymeacoffee.com/meaninuak/top-news-today-november-21-2026"
-    ],
-    [
-     "Interfax-Ukraine: Kerch Bridge strike to disrupt Russian shipping (17 Nov)",
-     "https://en.interfax.com.ua/news/general/1237852.html"
     ]
    ],
    "r": "Europe",
@@ -3654,7 +3670,7 @@
     [
      "Costs of the Iran war",
      4,
-     "At least 82 US aircraft have been lost or damaged since the war began, Al Jazeera and Fox News report; the US intelligence chief says the IRGC’s influence over Iranian decision-making is growing."
+     "Central Command says ‘incorrect targeting’ led to the F-16 ejection near Hormuz, and US forces disabled a tanker running the blockade."
     ],
     [
      "Divided government",
@@ -3677,6 +3693,14 @@
    ],
    "src": [
     [
+     "ABC News: ‘Ball in America’s court’, Araghchi says (7 Dec)",
+     "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+    ],
+    [
+     "CNBC: US says it disabled tanker trying to run Iran blockade (7 Dec)",
+     "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
+    ],
+    [
      "Straits Daily Brief (6 Dec)",
      "https://straits.live/briefs/2026-12-06"
     ],
@@ -3687,14 +3711,6 @@
     [
      "Al Jazeera: Iran war live, 5 December",
      "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
-    ],
-    [
-     "France 24: US fighter jet downed over the Strait of Hormuz (5 Dec)",
-     "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
-    ],
-    [
-     "ABC News: Trump says US ‘not looking’ for agreement with Iran (2 Dec)",
-     "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
     ]
    ],
    "e": {
@@ -6631,28 +6647,21 @@
    ]
   },
   {
-   "start": "2026-12-06",
-   "when": "6 Dec",
-   "title": "Guinea-Bissau general election",
-   "text": "Meant to restore civilian rule after the 2025 coup.",
-   "c": []
-  },
-  {
-   "start": "2026-12-06",
-   "when": "6 Dec",
-   "title": "Israel coalition deadline",
-   "text": "Eisenkot’s deadline to form a government tonight, or seek an extension to 20 December.",
-   "c": [
-    "376"
-   ]
-  },
-  {
    "start": "2026-12-11",
    "when": "11 Dec",
    "title": "US federal funding deadline",
    "text": "Government funding runs out unless Congress acts, with Iran war spending still in dispute.",
    "c": [
     "840"
+   ]
+  },
+  {
+   "start": "2026-12-13",
+   "when": "By 13 Dec",
+   "title": "Knesset confidence vote on Eisenkot’s government",
+   "text": "If the minority government wins more votes than it loses, Eisenkot replaces Netanyahu as prime minister.",
+   "c": [
+    "376"
    ]
   },
   {
@@ -6685,6 +6694,16 @@
    ]
   },
   {
+   "start": "2027-01-01",
+   "when": "1 Jan 2027",
+   "title": "US 50% tariff on Canadian cars",
+   "text": "A new US tariff on Canadian vehicle exports takes effect.",
+   "c": [
+    "124",
+    "840"
+   ]
+  },
+  {
    "start": "2027-01-03",
    "when": "3 Jan 2027",
    "title": "New US Congress takes office",
@@ -6714,6 +6733,31 @@
   }
  ],
  "log": [
+  {
+   "date": "7 Dec 2026",
+   "items": [
+    [
+     "376",
+     "Eisenkot tells Herzog he has formed an emergency minority government; Knesset vote due within seven days."
+    ],
+    [
+     "364",
+     "US disables a blockade-running tanker; Araghchi says ‘the ball is in America’s court’."
+    ],
+    [
+     "566",
+     "More than 52 killed in attacks in Borgu."
+    ],
+    [
+     "250",
+     "Le Pen leads a new poll for 2027."
+    ],
+    [
+     null,
+     "Full update: also Canada, Ukraine, Russia, UAE, DR Congo, Sudan, South Africa, Türkiye, the Hormuz chokepoint and events."
+    ]
+   ]
+  },
   {
    "date": "6 Dec 2026",
    "items": [
@@ -7298,14 +7342,14 @@
    "s": "Fighting is at its most intense since the summer: at least 15 vessels were attacked in late November, and Iran threatens the region’s energy infrastructure.",
    "i": [
     [
-     "Near-total closure",
+     "Effectively closed",
      5,
-     "IMF PortWatch recorded three transits on 29 November against about 85 a day before the war; about 69 ships were holding position in the Gulf watch box on 1 December."
+     "IMF PortWatch recorded three transits on 29 November against 85 a day before the war, and at least 191 ships were holding position in the Gulf watch box on 7 December."
     ],
     [
-     "Mine war and attacks",
+     "Attacks spreading to the Gulf of Oman",
      5,
-     "The IRGC claims five or six tankers caught fire on 5–6 December, without corroboration; 17 tankers have been struck since 1 November, and about 140 ships were holding position in the Gulf watch box."
+     "US forces disabled a blockade-running tanker in the Gulf of Oman, a tanker was hit off Khor Fakkan, and Iran claims five tankers caught fire during ship-to-ship transfers, which AP could not verify."
     ],
     [
      "Smugglers’ cover off Oman",
@@ -7325,20 +7369,20 @@
    ],
    "src": [
     [
+     "Straits Daily Brief (7 Dec)",
+     "https://straits.live/briefs/2026-12-07"
+    ],
+    [
+     "CNBC: US says it disabled tanker trying to run Iran blockade (7 Dec)",
+     "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
+    ],
+    [
      "Straits Daily Brief (6 Dec)",
      "https://straits.live/briefs/2026-12-06"
     ],
     [
      "Al Jazeera: Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships? (6 Dec)",
      "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships"
-    ],
-    [
-     "Al Jazeera: Iran war live, 5 December",
-     "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
-    ],
-    [
-     "Gulf News: US destroys Iranian mine-laying drone; Pakistan renews offer to host talks (5 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828"
     ]
    ]
   },
