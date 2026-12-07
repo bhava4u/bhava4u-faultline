@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:04+00:00",
+ "updated": "2026-12-07T04:29+00:00",
  "tool": "SpiderFoot 4.0",
  "modules": [
   "sfp_dnsresolve",
@@ -12,24 +12,49 @@
  ],
  "method": "Passive scan only: DNS, certificate transparency logs, WHOIS and IP registries. No crawling or probing of company servers. Personal data and raw WHOIS text are excluded.",
  "targets": {
+  "hoshinesilicon.com": {
+   "companies": [
+    "Hoshine Silicon Industry (Shanshan) Co., Ltd."
+   ],
+   "scanned": "2026-12-07",
+   "status": "ok",
+   "subdomain_count": 1,
+   "subdomains": [
+    {
+     "v": "hoshinesilicon.com",
+     "by": [
+      "SpiderFoot UI"
+     ]
+    }
+   ],
+   "ip_count": 1,
+   "registrar": [
+    {
+     "v": "Alibaba Cloud Computing (Beijing) Co., Ltd.",
+     "by": [
+      "sfp_whois"
+     ]
+    }
+   ],
+   "networks": [],
+   "nameservers": [],
+   "mail": [],
+   "analytics": [],
+   "server_countries": [],
+   "domain_created": "2011-03-05"
+  },
   "dqsolar.com": {
    "companies": [
     "Xinjiang Daqo New Energy Co., Ltd."
    ],
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-07",
    "status": "ok",
-   "subdomain_count": 2,
+   "subdomain_count": 1,
    "subdomains": [
     {
      "v": "dqsolar.com",
      "by": [
       "SpiderFoot UI"
-     ]
-    },
-    {
-     "v": "www.dqsolar.com",
-     "by": [
-      "sfp_dnsresolve"
      ]
     }
    ],
@@ -53,21 +78,14 @@
    "companies": [
     "Xinjiang Goens Energy Technology Co., Ltd."
    ],
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-07",
    "status": "ok",
-   "subdomain_count": 4,
+   "subdomain_count": 2,
    "subdomains": [
-    {
-     "v": "ar2022.gcltech.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
     {
      "v": "gcltech.com",
      "by": [
-      "SpiderFoot UI",
-      "sfp_dnsresolve"
+      "SpiderFoot UI"
      ]
     },
     {
@@ -76,24 +94,12 @@
       "sfp_dnsraw",
       "sfp_dnsresolve"
      ]
-    },
-    {
-     "v": "www.gcltech.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
     }
    ],
    "ip_count": 2,
    "registrar": [
     {
      "v": "Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)",
-     "by": [
-      "sfp_whois"
-     ]
-    },
-    {
-     "v": "Hong Kong Domain Name Registration Company Limited",
      "by": [
       "sfp_whois"
      ]
@@ -111,123 +117,14 @@
     "BGI Genomics Co., Ltd.",
     "Shenzhen BGI Technology Co., Ltd."
    ],
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-07",
    "status": "ok",
-   "subdomain_count": 19,
+   "subdomain_count": 1,
    "subdomains": [
-    {
-     "v": "arrhythmia.cvsgenetics.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "autodiscover.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "autopvs1.genetics.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
     {
      "v": "bgi.com",
      "by": [
-      "SpiderFoot UI",
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "cardiomyopathy.cvsgenetics.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "cdn.it.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "chat.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "csfy.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "genetics.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "hearing.genetics.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "info.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "mail.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "monogenichtn.cvsgenetics.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "orca.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "peta.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "precise.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "search.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "services.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "www.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
+      "SpiderFoot UI"
      ]
     }
    ],
@@ -258,7 +155,7 @@
    "companies": [
     "MGI Tech Co., Ltd."
    ],
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-07",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -289,14 +186,93 @@
    "companies": [
     "Zhuhai Pantum Electronics Co., Ltd."
    ],
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-07",
    "status": "ok",
-   "subdomain_count": 1,
+   "subdomain_count": 14,
    "subdomains": [
+    {
+     "v": "cssdev.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "csstest.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "eu.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "global.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "livechat.global.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "m.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "mail.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
     {
      "v": "pantum.com",
      "by": [
-      "SpiderFoot UI"
+      "SpiderFoot UI",
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "qixi.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "sales.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "toner.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "ts.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "vn.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "www.pantum.com",
+     "by": [
+      "sfp_dnsresolve"
      ]
     }
    ],
@@ -339,7 +315,7 @@
    "companies": [
     "Donghai JA Solar Technology Co., Ltd."
    ],
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-07",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -377,7 +353,7 @@
    "companies": [
     "Esquel Group"
    ],
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-07",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -408,14 +384,57 @@
    "companies": [
     "Fujian Septwolves Industry Co., Ltd."
    ],
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-07",
    "status": "ok",
-   "subdomain_count": 1,
+   "subdomain_count": 8,
    "subdomains": [
+    {
+     "v": "dingzhi.septwolves.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "dingzhigh.septwolves.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "dingzhixj.septwolves.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "gddz.septwolves.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
     {
      "v": "septwolves.com",
      "by": [
-      "SpiderFoot UI"
+      "SpiderFoot UI",
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "static.septwolves.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "www.septwolves.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "xcx.septwolves.com",
+     "by": [
+      "sfp_dnsresolve"
      ]
     }
    ],
@@ -439,7 +458,7 @@
    "companies": [
     "TBEA Co., Ltd."
    ],
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-07",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -470,7 +489,7 @@
    "companies": [
     "Zijin Mining Group Co., Ltd."
    ],
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-07",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -496,37 +515,6 @@
    "analytics": [],
    "server_countries": [],
    "domain_created": "2004-11-10"
-  },
-  "hoshinesilicon.com": {
-   "companies": [
-    "Hoshine Silicon Industry (Shanshan) Co., Ltd."
-   ],
-   "scanned": "2026-12-05",
-   "status": "ok",
-   "subdomain_count": 1,
-   "subdomains": [
-    {
-     "v": "hoshinesilicon.com",
-     "by": [
-      "SpiderFoot UI"
-     ]
-    }
-   ],
-   "ip_count": 1,
-   "registrar": [
-    {
-     "v": "Alibaba Cloud Computing (Beijing) Co., Ltd.",
-     "by": [
-      "sfp_whois"
-     ]
-    }
-   ],
-   "networks": [],
-   "nameservers": [],
-   "mail": [],
-   "analytics": [],
-   "server_countries": [],
-   "domain_created": "2011-03-05"
   }
  },
  "links": []
