@@ -1,5 +1,5 @@
 {
- "assessed": "7 December 2026",
+ "assessed": "8 December 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -1281,36 +1281,36 @@
      "US forces disabled an Angola-flagged, Iran-linked tanker in the Gulf of Oman on 6 December after its crew ignored warnings; Central Command says 166 vessels have been redirected since July."
     ],
     [
-     "Attacks on Hormuz shipping",
+     "Attacks on shipping spread",
      5,
-     "The IRGC claims five or six tankers exploded and caught fire near Hormuz on 5–6 December, uncorroborated by maritime authorities; the US-led maritime centre counts 17 tankers struck since 1 November, and a Reuters investigation found attackers hiding among smugglers’ speedboats off Oman’s Khasab."
+     "Iran is mounting almost daily attacks near Hormuz and has hit six vessels in the Gulf of Oman in two weeks, the Joint Maritime Information Center says; a Qatari LNG carrier was struck on 7 December. Tehran’s claims that tankers hit mines are disputed by US Central Command, which says the main routes have been cleared."
     ],
     [
      "Stalled talks",
      4,
-     "Araghchi says ‘the ball is in America’s court’ and that Iran could reopen Hormuz within two days if its demands are met, but adds there is ‘no trust’."
+     "Iran says its offer to reopen Hormuz stands if Washington lifts oil sanctions, unfreezes assets, ends the blockade and stops fighting on all fronts; the supreme leader has yet to approve nuclear talks and Iran boycotted a UN meeting on its nuclear programme."
     ]
    ],
    "src": [
     [
-     "ABC News: ‘Ball in America’s court’, Araghchi says (7 Dec)",
+     "Bloomberg: Rising attacks outside Hormuz heap pressure on Gulf oil and gas (8 Dec)",
+     "https://www.bloomberg.com/news/articles/2026-12-08/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas"
+    ],
+    [
+     "ABC News: Qatar condemns attack on LNG tanker in Strait of Hormuz (8 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
     ],
     [
-     "CNBC: US says it disabled tanker trying to run Iran blockade (7 Dec)",
-     "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
+     "Gulf News: Iran supreme leader yet to approve nuclear talks (8 Dec)",
+     "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
     ],
     [
-     "Straits Daily Brief (7 Dec)",
-     "https://straits.live/briefs/2026-12-07"
+     "The Factum: Iran’s mine claims and what independent monitors say (8 Dec)",
+     "https://thefactum.ai/articles/2f2f3c1d-de4f-4b08-901b-25c971452679"
     ],
     [
-     "Al Jazeera: Iran war live, 6 December",
-     "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
-    ],
-    [
-     "Al Jazeera: Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships? (6 Dec)",
-     "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships"
+     "ABC News: ‘Ball in America’s court’, Araghchi says (7 Dec)",
+     "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1452,7 +1452,7 @@
     [
      "Confidence vote ahead",
      4,
-     "Eisenkot informed President Herzog on 6 December, less than three hours before his mandate expired, that he had formed an emergency government; the Knesset must vote within seven days, and a minority government can take office if more members vote for it than against."
+     "The Knesset must vote on Eisenkot’s emergency government by 14 December, and not before 9 December, his party says; Netanyahu remains caretaker until then, UTJ is undecided, and Eisenkot says he will seek new elections if he cannot broaden the coalition."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1465,6 +1465,14 @@
    ],
    "src": [
     [
+     "Times of Israel: Knesset speaker says vote on Eisenkot government within a week",
+     "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
+    ],
+    [
+     "JNS via Cleveland Jewish News: Confidence vote not before Wednesday (7 Dec)",
+     "https://www.clevelandjewishnews.com/news/world_news/confidence-vote-on-eisenkot-government-not-before-wednesday/article_4178bcad-d743-4748-8c11-ae4dc7cff33f.html"
+    ],
+    [
      "Time: Eisenkot says he has formed a government, setting up vote to oust Netanyahu (6 Dec)",
      "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/"
     ],
@@ -1475,14 +1483,6 @@
     [
      "IBTimes: Eisenkot announces minority government (7 Dec)",
      "https://www.ibtimes.co.uk/eisenkot-forms-government-israel-knesset-vote-1837016"
-    ],
-    [
-     "Dawn/Reuters: Eisenkot faces deadline in bid to end Netanyahu era (6 Dec)",
-     "https://www.dawn.com/news/2049416/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era"
-    ],
-    [
-     "Times of Israel: Eisenkot may put government to a vote before mandate expires",
-     "https://timesofisrael.com/liveblog_entry/reports-eisenkot-plans-to-put-government-to-a-vote-before-mandate-expires-even-without-majority/"
     ]
    ],
    "e": {
@@ -2189,9 +2189,9 @@
    "s": "Outside the fighting but close to the shipping lanes where it happens.",
    "i": [
     [
-     "Attacks off Musandam",
+     "Attacks in the Gulf of Oman",
      4,
-     "A Reuters investigation found attackers using swarms of smugglers’ speedboats near Khasab to fire on ships or attach explosives to their hulls; attacks there have become near-daily."
+     "Iran has attacked six vessels in the Gulf of Oman over the past two weeks, according to the Joint Maritime Information Center, with attackers using smugglers’ speedboats near Khasab as cover."
     ],
     [
      "Mediation channel",
@@ -2213,6 +2213,10 @@
     ]
    ],
    "src": [
+    [
+     "Bloomberg: Rising attacks outside Hormuz heap pressure on Gulf oil and gas (8 Dec)",
+     "https://www.bloomberg.com/news/articles/2026-12-08/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas"
+    ],
     [
      "Al Jazeera: Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships? (6 Dec)",
      "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships"
@@ -2646,9 +2650,9 @@
      "Al Udeid makes Qatar a likely target if strikes on Iran resume. The US is drawing down embassy staff."
     ],
     [
-     "LNG exports through Hormuz",
+     "LNG exports under fire",
      4,
-     "Ras Laffan has exported about 1.4 cargoes a day in November, according to Kpler, as shipping through Hormuz remains disrupted."
+     "A Nakilat LNG carrier was struck by an unidentified object in Gulf waters on 7 December, with no casualties; Qatar condemned the attack and stepped up diplomacy."
     ],
     [
      "Mediation under strain",
@@ -2682,6 +2686,14 @@
    },
    "src": [
     [
+     "ABC News: Qatar condemns attack on LNG tanker in Strait of Hormuz (8 Dec)",
+     "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+    ],
+    [
+     "Bloomberg: Rising attacks outside Hormuz heap pressure on Gulf oil and gas (8 Dec)",
+     "https://www.bloomberg.com/news/articles/2026-12-08/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas"
+    ],
+    [
      "Gulf News: Saudi Arabia and Houthis trade strikes; US blockade and Iran claims (28 Nov)",
      "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810"
     ],
@@ -2692,10 +2704,6 @@
     [
      "Euronews: Iran orders Hormuz closed ‘further day by day’ as Qatar seeks to revive talks (24 Nov)",
      "https://www.euronews.com/2026/11/24/iran-orders-hormuz-closed-further-day-by-day-as-qatar-seeks-to-revive-peace-talks"
-    ],
-    [
-     "Gulf News: Turkey and Qatar sign defence pact (14 Nov)",
-     "https://gulfnews.com/world/mena/us-israel-iran-war-turkey-qatar-sign-defence-pact-as-trump-warns-tehran-hormuz-risks-persist-1.500745854"
     ]
    ]
   },
@@ -2844,9 +2852,9 @@
    "s": "A co-belligerent against Iran, absorbing drone and missile fire while oil prices run high.",
    "i": [
     [
-     "Attacks on the capital and energy sites",
+     "Attacks on the capital",
      5,
-     "A projectile struck an office tower in Riyadh on 6 December without causing injuries, and more drones aimed at the capital were intercepted; Riyadh’s foreign minister joined regional counterparts in Doha to call for de-escalation."
+     "Saudi Arabia intercepted another missile aimed at Riyadh on 8 December and confirmed the earlier strike on a Riyadh office tower."
     ],
     [
      "New defence pact",
@@ -2869,6 +2877,14 @@
    ],
    "src": [
     [
+     "Gulf News: Riyadh missile interception; Vance says threat does not justify major combat (8 Dec)",
+     "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
+    ],
+    [
+     "Gulf News: Iran supreme leader yet to approve nuclear talks (8 Dec)",
+     "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
+    ],
+    [
      "Al Jazeera: Iran war live, 6 December",
      "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
     ],
@@ -2879,14 +2895,6 @@
     [
      "France 24: US fighter jet downed over the Strait of Hormuz (5 Dec)",
      "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
-    ],
-    [
-     "Al Jazeera: Iran war live, 5 December",
-     "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
-    ],
-    [
-     "Gulf News: Intercepted Houthi missile debris injures four in Riyadh (3 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
     ]
    ],
    "e": {
@@ -3668,9 +3676,9 @@
    "s": "A party to the Iran war, now facing a Congress under Democratic control.",
    "i": [
     [
-     "Costs of the Iran war",
+     "Iran war decisions",
      4,
-     "Central Command says ‘incorrect targeting’ led to the F-16 ejection near Hormuz, and US forces disabled a tanker running the blockade."
+     "Vice President Vance says the threat to US forces near Hormuz does not justify major combat operations, and US officials deny plans for imminent strikes; Brent has fallen to about $89.50."
     ],
     [
      "Divided government",
@@ -3693,6 +3701,10 @@
    ],
    "src": [
     [
+     "Gulf News: Riyadh missile interception; Vance says threat does not justify major combat (8 Dec)",
+     "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
+    ],
+    [
      "ABC News: ‘Ball in America’s court’, Araghchi says (7 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
     ],
@@ -3707,10 +3719,6 @@
     [
      "Gulf News: 10 key developments, 6 December",
      "https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-this-evening-december-6-2026-1.500773271"
-    ],
-    [
-     "Al Jazeera: Iran war live, 5 December",
-     "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
     ]
    ],
    "e": {
@@ -6647,21 +6655,21 @@
    ]
   },
   {
+   "start": "2026-12-09",
+   "when": "9–14 Dec",
+   "title": "Knesset confidence vote on Eisenkot’s government",
+   "text": "The vote must be held by 14 December, and not before 9 December; Netanyahu stays caretaker until then.",
+   "c": [
+    "376"
+   ]
+  },
+  {
    "start": "2026-12-11",
    "when": "11 Dec",
    "title": "US federal funding deadline",
    "text": "Government funding runs out unless Congress acts, with Iran war spending still in dispute.",
    "c": [
     "840"
-   ]
-  },
-  {
-   "start": "2026-12-13",
-   "when": "By 13 Dec",
-   "title": "Knesset confidence vote on Eisenkot’s government",
-   "text": "If the minority government wins more votes than it loses, Eisenkot replaces Netanyahu as prime minister.",
-   "c": [
-    "376"
    ]
   },
   {
@@ -6733,6 +6741,31 @@
   }
  ],
  "log": [
+  {
+   "date": "8 Dec 2026",
+   "items": [
+    [
+     "634",
+     "A Qatari LNG carrier is struck in the Gulf; Qatar condemns the attack."
+    ],
+    [
+     "364",
+     "Six ships attacked in the Gulf of Oman in two weeks; Iran’s mine claims disputed by CENTCOM."
+    ],
+    [
+     "840",
+     "Vance says the threat does not justify major US combat operations."
+    ],
+    [
+     "376",
+     "Knesset confidence vote set for 9–14 December."
+    ],
+    [
+     null,
+     "Also updated: Saudi Arabia, Oman, the Hormuz chokepoint and events."
+    ]
+   ]
+  },
   {
    "date": "7 Dec 2026",
    "items": [
@@ -7349,7 +7382,7 @@
     [
      "Attacks spreading to the Gulf of Oman",
      5,
-     "US forces disabled a blockade-running tanker in the Gulf of Oman, a tanker was hit off Khor Fakkan, and Iran claims five tankers caught fire during ship-to-ship transfers, which AP could not verify."
+     "Six vessels attacked in the Gulf of Oman in two weeks and a Qatari LNG carrier struck on 7 December; Iran’s mine claims are disputed by US Central Command."
     ],
     [
      "Smugglers’ cover off Oman",
@@ -7369,20 +7402,20 @@
    ],
    "src": [
     [
+     "Bloomberg: Rising attacks outside Hormuz heap pressure on Gulf oil and gas (8 Dec)",
+     "https://www.bloomberg.com/news/articles/2026-12-08/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas"
+    ],
+    [
+     "ABC News: Qatar condemns attack on LNG tanker in Strait of Hormuz (8 Dec)",
+     "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+    ],
+    [
      "Straits Daily Brief (7 Dec)",
      "https://straits.live/briefs/2026-12-07"
     ],
     [
      "CNBC: US says it disabled tanker trying to run Iran blockade (7 Dec)",
      "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
-    ],
-    [
-     "Straits Daily Brief (6 Dec)",
-     "https://straits.live/briefs/2026-12-06"
-    ],
-    [
-     "Al Jazeera: Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships? (6 Dec)",
-     "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships"
     ]
    ]
   },
