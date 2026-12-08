@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:38+00:00",
+ "updated": "2026-12-08T19:08+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
@@ -342,7 +342,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 2,
+    "new30": 5,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -387,7 +387,7 @@
     "tone7": -2.63,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22China%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 34,
+   "score": 35,
    "band": 2,
    "watch": []
   },
@@ -1268,7 +1268,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 16,
+    "new30": 17,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -1316,7 +1316,7 @@
    "score": 72,
    "band": 4,
    "watch": [
-    "16 new US sanctions designations in 30 days"
+    "17 new US sanctions designations in 30 days"
    ]
   },
   "368": {
@@ -1823,7 +1823,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lbn.html"
    },
    "uk": {
-    "updated": "2026-12-04",
+    "updated": "2026-12-08",
     "url": "https://www.gov.uk/foreign-travel-advice/lebanon"
    },
    "hazards": [],
@@ -2075,7 +2075,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 6,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -2120,8 +2120,8 @@
     "tone7": -3.92,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Moldova%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 19,
-   "band": 1,
+   "score": 22,
+   "band": 2,
    "watch": []
   },
   "512": {
@@ -2633,7 +2633,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 1,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -2695,7 +2695,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 3,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -2740,7 +2740,7 @@
     "tone7": -4.88,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Russia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 66,
+   "score": 68,
    "band": 4,
    "watch": []
   },
@@ -3193,7 +3193,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 18,
+    "new30": 23,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3238,10 +3238,10 @@
     "tone7": -2.15,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=UAE+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 48,
+   "score": 49,
    "band": 3,
    "watch": [
-    "18 new US sanctions designations in 30 days"
+    "23 new US sanctions designations in 30 days"
    ]
   },
   "792": {
@@ -3257,7 +3257,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 2,
+    "new30": 3,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3302,7 +3302,7 @@
     "tone7": -3.77,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=Turkey+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 30,
+   "score": 31,
    "band": 2,
    "watch": []
   },
@@ -3319,7 +3319,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 3,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3364,7 +3364,7 @@
     "tone7": -5.24,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Ukraine%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 66,
+   "score": 67,
    "band": 4,
    "watch": []
   },
@@ -3381,7 +3381,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 1,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3426,7 +3426,7 @@
     "tone7": -4.55,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Egypt%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 29,
+   "score": 30,
    "band": 2,
    "watch": []
   },
@@ -3440,7 +3440,7 @@
    "uk": null,
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 9,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3485,7 +3485,7 @@
     "tone7": -3.99,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=Britain+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 35,
+   "score": 39,
    "band": 2,
    "watch": []
   },
@@ -4548,7 +4548,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 6,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -4593,7 +4593,7 @@
     "tone7": -3.26,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Greece%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 14,
+   "score": 16,
    "band": 1,
    "watch": []
   },
@@ -6039,7 +6039,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gha.html"
    },
    "uk": {
-    "updated": "2026-11-04",
+    "updated": "2026-12-08",
     "url": "https://www.gov.uk/foreign-travel-advice/ghana"
    },
    "hazards": [],
@@ -6416,7 +6416,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 1,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -6461,7 +6461,7 @@
     "tone7": -2.61,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Singapore%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 12,
+   "score": 13,
    "band": 1,
    "watch": []
   },
