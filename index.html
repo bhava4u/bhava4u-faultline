@@ -867,7 +867,7 @@ fetch("data/risk.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.s
     if(!LIVE) return '';
     const it=(LIVE.items||{})[key]||[];
     if(!it.length) return '';
-    return `<div class="live"><h4><i></i>Latest headlines</h4><ul>${it.map(a=>`<li><a href="${esc(a.u)}" target="_blank" rel="noopener nofollow">${esc(a.t)}</a><small>${esc(a.s)}${a.d?' · '+ago(a.d):''}</small></li>`).join('')}</ul><p>Automated news feed from Google News search, refreshed every few hours (last ${ago(LIVE.updated)}). Headlines are not reviewed by Faultline analysts; threat levels are.</p></div>`;
+    return `<div class="live"><h4><i></i>Latest headlines</h4><ul>${it.map(a=>`<li><a href="${esc(a.u)}" target="_blank" rel="noopener nofollow">${esc(a.t)}</a><small>${esc(a.s)}${a.d?' · '+ago(a.d):''}</small></li>`).join('')}</ul><p>Automated news feed from Google News search, newest first and refreshed through the day (last ${ago(LIVE.updated)}). Headlines are not reviewed by Faultline analysts; threat levels are.</p></div>`;
   }
   // live indicators (automatic: US/UK advisories, GDELT, GDACS, OFAC)
   let IND=null;

@@ -19,7 +19,7 @@ ALIASES = {'Türkiye': 'Turkey', 'DR Congo': '"DR Congo" OR "Democratic Republic
 TOPICS = '(attack OR conflict OR war OR election OR sanctions OR protest OR military OR government OR minister OR economy OR shipping)'
 
 def query(name):
-    return f'({ALIASES.get(name, chr(34)+name+chr(34))}) {TOPICS} when:2d'
+    return f'({ALIASES.get(name, chr(34)+name+chr(34))}) {TOPICS} when:1d'
 
 def fetch(name):
     url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({'q': query(name), 'hl': 'en-GB', 'gl': 'GB', 'ceid': 'GB:en'})
@@ -37,10 +37,16 @@ def fetch(name):
                 key = title.lower()[:70]
                 if not title or key in seen: continue
                 seen.add(key)
-                try: d = parsedate_to_datetime(it.findtext('pubDate')).astimezone(datetime.timezone.utc).isoformat(timespec='minutes')
+                try: d = parsedate_to_datetime(it.findtext('pubDate')).astimezone(datetime.timezone.utc)
                 except Exception: d = None
                 out.append({'t': title[:180], 'u': it.findtext('link'), 's': src, 'd': d})
-                if len(out) >= 4: break
+            # newest first, and only genuinely recent stories
+            now = datetime.datetime.now(datetime.timezone.utc)
+            out = [a for a in out if a['d'] is not None]
+            out.sort(key=lambda a: a['d'], reverse=True)
+            fresh = [a for a in out if (now - a['d']).total_seconds() <= 36 * 3600]
+            out = (fresh or out)[:4]
+            for a in out: a['d'] = a['d'].isoformat(timespec='minutes')
             return out
         except Exception as e:
             print(f'  {name}: attempt {attempt+1} failed: {e}', flush=True)
