@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:46+00:00",
+ "updated": "2026-12-10T23:36+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
@@ -2256,7 +2256,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nga.html"
    },
    "uk": {
-    "updated": "2026-11-10",
+    "updated": "2026-12-10",
     "url": "https://www.gov.uk/foreign-travel-advice/nigeria"
    },
    "hazards": [],
@@ -2318,7 +2318,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pak.html"
    },
    "uk": {
-    "updated": "2026-11-18",
+    "updated": "2026-12-10",
     "url": "https://www.gov.uk/foreign-travel-advice/pakistan"
    },
    "hazards": [],
@@ -3069,7 +3069,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 1,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3677,12 +3677,12 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.yem.html"
    },
    "uk": {
-    "updated": "2026-11-18",
+    "updated": "2026-12-10",
     "url": "https://www.gov.uk/foreign-travel-advice/yemen"
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 2,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3727,7 +3727,7 @@
     "tone7": -5.28,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Yemen%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 65,
+   "score": 66,
    "band": 4,
    "watch": []
   },
