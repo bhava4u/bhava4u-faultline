@@ -1,5 +1,5 @@
 {
- "assessed": "10 December 2026",
+ "assessed": "12 December 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -797,7 +797,7 @@
     [
      "Budget and government survival",
      3,
-     "Prime Minister Lecornu’s €54 billion savings plan for 2027 faces resistance: the Socialists threaten a no-confidence vote over inheritance tax, and Marine Le Pen opposes pension savings, ahead of the 2027 presidential election."
+     "The government cut its growth forecast and faced no-confidence votes on 11 December, with Marine Le Pen’s National Rally declining to back them."
     ],
     [
      "2027 presidential race",
@@ -819,6 +819,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Europe Intelligence Brief (10 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-10-2026/"
+    ],
     [
      "Rio Times: Europe Intelligence Brief (3 Dec)",
      "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-3-2026/"
@@ -1289,9 +1293,9 @@
      "The US says its sanctions and blockade have halted Iranian oil exports, and Rubio vows sustained economic pressure; Tehran says the US is still reinforcing its forces in the region."
     ],
     [
-     "Attacks on shipping spread",
+     "Attacks on Hormuz shipping",
      5,
-     "Iran is mounting almost daily attacks near Hormuz and has hit six vessels in the Gulf of Oman in two weeks, the Joint Maritime Information Center says; a Qatari LNG carrier was struck on 7 December. Tehran’s claims that tankers hit mines are disputed by US Central Command, which says the main routes have been cleared."
+     "Iran will bar ships that call at Israeli ports from Hormuz for 24 months from 1 January, and the IRGC claims two more tankers hit mines; UKMTO says traffic remains about 80% below pre-war levels, while oil fell 6% to its lowest since August as the war premium fades."
     ],
     [
      "Economic squeeze and stalled talks",
@@ -1301,24 +1305,24 @@
    ],
    "src": [
     [
+     "Al Jazeera: Iran’s 24-month Hormuz ban on ships visiting Israeli ports (11 Dec)",
+     "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+    ],
+    [
+     "Investing.com: Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions (12 Dec)",
+     "https://www.yahoo.com/news/world/articles/iran-war-threatens-gulf-shipping-071155171.html"
+    ],
+    [
+     "Straits Daily Brief (12 Dec)",
+     "https://straits.live/briefs/2026-12-12"
+    ],
+    [
+     "Gulf News: Eisenkot replaces Netanyahu; Saudi–Houthi strikes escalate (12 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
+    ],
+    [
      "Gulf News: UAE condemns Riyadh attack as Rubio vows to maintain pressure on Iran (10 Dec)",
      "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
-    ],
-    [
-     "Straits Daily Brief (10 Dec)",
-     "https://straits.live/briefs/2026-12-10"
-    ],
-    [
-     "Iran International: Live updates (10 Dec)",
-     "https://www.iranintl.com/en/liveblog/202612052272"
-    ],
-    [
-     "Gulf News: 13 hurt in Riyadh attack; US tightens Iran sanctions (9 Dec)",
-     "https://gulfnews.com/uae/middle-east-war-13-hurt-in-riyadh-attack-us-tightens-iran-sanctions-1.500776439"
-    ],
-    [
-     "WorldWatch digest: Bessent says Iran will lose all oil income by end of month (9 Dec)",
-     "https://worldwatch.media/en/digest/2026-12-09"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1445,7 +1449,7 @@
   "376": {
    "n": "Israel",
    "l": 4,
-   "s": "The Knesset votes on 10 December on Gadi Eisenkot’s government, which is expected to end Netanyahu’s rule narrowly.",
+   "s": "Gadi Eisenkot was sworn in as prime minister on 10 December, ending Netanyahu’s rule, at the head of a minority government while the Iran war continues.",
    "i": [
     [
      "Return to war with Iran",
@@ -1458,9 +1462,9 @@
      "The IDF is striking in Lebanon again while Iran is reported to have raised Hezbollah’s readiness."
     ],
     [
-     "Confidence vote on 10 December",
+     "New minority government",
      4,
-     "With United Torah Judaism on board, Eisenkot’s coalition has 54 seats to 46 for Netanyahu’s bloc, and the Arab parties will abstain; the vote is set for 5:30pm and Eisenkot is expected to win narrowly, though Bennett says he will vote against."
+     "The Knesset confirmed Eisenkot’s government by 58 votes to 50, with 11 abstentions, the first Israeli government sworn in with less than half the Knesset’s votes; Avigdor Liberman is defence minister and Yair Lapid foreign minister. Netanyahu now leads the opposition and reportedly urged Eisenkot to strike Iran at their handover."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1473,24 +1477,24 @@
    ],
    "src": [
     [
+     "Al Jazeera: Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu (10 Dec)",
+     "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    ],
+    [
+     "Times of Israel: Eisenkot sworn in as Israel’s 15th prime minister (10 Dec)",
+     "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    ],
+    [
+     "PBS/AP: Eisenkot sworn in after winning vote in parliament (10 Dec)",
+     "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+    ],
+    [
+     "Investing.com: Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions (12 Dec)",
+     "https://www.yahoo.com/news/world/articles/iran-war-threatens-gulf-shipping-071155171.html"
+    ],
+    [
      "Al Jazeera: Ahead of Eisenkot’s vote of confidence, who stands where (10 Dec)",
      "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"
-    ],
-    [
-     "Times of Israel: Live updates, 10 December",
-     "https://www.timesofisrael.com/liveblog-december-10-2026/"
-    ],
-    [
-     "UPI: Knesset to approve coalition government, oust Netanyahu (10 Dec)",
-     "https://www.upi.com/Top_News/World-News/2026/12/10/knesset-vote-for-new-coaltion-government/2701796894290/"
-    ],
-    [
-     "Asharq Al-Awsat/Reuters: Knesset set to hold confidence vote on Thursday (9 Dec)",
-     "https://english.aawsat.com/world/5350759-israel%E2%80%99s-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday"
-    ],
-    [
-     "Al Jazeera: Vote could come down to a single member (9 Dec)",
-     "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
     ]
    ],
    "e": {
@@ -2610,9 +2614,9 @@
      "Organised migration across the Belarus border remains a flashpoint."
     ],
     [
-     "Rapid defence build-up",
-     2,
-     "Record defence spending brings opportunity and procurement strain."
+     "Support for Ukraine",
+     3,
+     "Public backing for supporting Kyiv has fallen to 55%, as Russian missiles striking Polish territory raise the stakes."
     ]
    ],
    "r": "Europe",
@@ -2624,6 +2628,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Europe Intelligence Brief (10 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-10-2026/"
+    ],
     [
      "Rio Times: Europe Intelligence Brief (21 Nov)",
      "https://www.riotimesonline.com/europe-intelligence-brief-saturday-november-21-2026/"
@@ -2795,9 +2803,9 @@
      "Ukraine says its November deep strikes hit the Kerch Bridge, eight oil refineries and five airfields."
     ],
     [
-     "Sanctions pressure",
+     "War aims and sanctions",
      4,
-     "The EU is restricting visas for Russian citizens and has proposed a 22nd sanctions package."
+     "Putin has set no end date for the war, and the EU is due to decide on new sanctions on 14 December."
     ],
     [
      "Domestic fuel pressure",
@@ -2845,6 +2853,10 @@
    },
    "src": [
     [
+     "Rio Times: Europe Intelligence Brief (10 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-10-2026/"
+    ],
+    [
      "Rio Times: Europe Intelligence Brief (3 Dec)",
      "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-3-2026/"
     ],
@@ -2859,10 +2871,6 @@
     [
      "Interfax-Ukraine: Kerch Bridge strike to disrupt Russian shipping (17 Nov)",
      "https://en.interfax.com.ua/news/general/1237852.html"
-    ],
-    [
-     "CNN via KEYT: Section of Crimea bridge collapses (17 Nov)",
-     "https://keyt.com/news/national-world/cnn-world/2026/11/17/ukraine-strike-collapses-section-of-russias-prized-bridge-to-occupied-crimea/"
     ]
    ]
   },
@@ -2872,9 +2880,9 @@
    "s": "Houthi strikes are reaching the heart of Riyadh, injuring 13 at the Kingdom Tower on 8–9 December.",
    "i": [
     [
-     "Strikes on Riyadh",
+     "Escalating Houthi war",
      5,
-     "A Houthi strike hit Riyadh’s landmark Kingdom Tower, injuring 13 people; Qatar, Egypt and the UAE condemned the attack."
+     "Saudi strikes hit key Yemeni cities and the Houthis vow retaliation; the US mission issued a heightened security warning over attacks on airports and infrastructure, and Crown Prince Mohammed bin Salman cancelled his G20 trip."
     ],
     [
      "New defence pact",
@@ -2897,6 +2905,14 @@
    ],
    "src": [
     [
+     "Investing.com: Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions (12 Dec)",
+     "https://www.yahoo.com/news/world/articles/iran-war-threatens-gulf-shipping-071155171.html"
+    ],
+    [
+     "Gulf News: Eisenkot replaces Netanyahu; Saudi–Houthi strikes escalate (12 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
+    ],
+    [
      "ABC News: 13 injured after Riyadh tower hit by Houthis (9 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
     ],
@@ -2907,14 +2923,6 @@
     [
      "Gulf News: 13 hurt in Riyadh attack; US tightens Iran sanctions (9 Dec)",
      "https://gulfnews.com/uae/middle-east-war-13-hurt-in-riyadh-attack-us-tightens-iran-sanctions-1.500776439"
-    ],
-    [
-     "Gulf News: Riyadh missile interception; Vance says threat does not justify major combat (8 Dec)",
-     "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
-    ],
-    [
-     "Gulf News: Iran supreme leader yet to approve nuclear talks (8 Dec)",
-     "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622"
     ]
    ],
    "e": {
@@ -3708,9 +3716,9 @@
    "s": "A party to the Iran war, now facing a Congress under Democratic control.",
    "i": [
     [
-     "Iran war decisions",
+     "Iran war and funding",
      4,
-     "Rubio vows sustained economic pressure on Iran, and the US says the blockade has halted Iranian oil exports; the House passed a stopgap bill on 9 December ahead of the 11 December funding deadline."
+     "Central Command has redirected 170 vessels under the blockade; Congress averted a shutdown on 11 December with a stopgap to 19 March, passed by the Senate 82 to 14."
     ],
     [
      "Divided government",
@@ -3733,6 +3741,14 @@
    ],
    "src": [
     [
+     "NPR: Senate passes stopgap bill, averting a shutdown (11 Dec)",
+     "https://www.nhpr.org/politics/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+    ],
+    [
+     "Gulf News: Eisenkot replaces Netanyahu; Saudi–Houthi strikes escalate (12 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
+    ],
+    [
      "Gulf News: UAE condemns Riyadh attack as Rubio vows to maintain pressure on Iran (10 Dec)",
      "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
     ],
@@ -3743,14 +3759,6 @@
     [
      "Gulf News: 13 hurt in Riyadh attack; US tightens Iran sanctions (9 Dec)",
      "https://gulfnews.com/uae/middle-east-war-13-hurt-in-riyadh-attack-us-tightens-iran-sanctions-1.500776439"
-    ],
-    [
-     "WorldWatch digest: Bessent says Iran will lose all oil income by end of month (9 Dec)",
-     "https://worldwatch.media/en/digest/2026-12-09"
-    ],
-    [
-     "Gulf News: Gargash calls for Gulf unity after Riyadh tower attack (9 Dec)",
-     "https://gulfnews.com/uae/middle-east-war-8-things-uae-residents-need-to-know-tonight-december-9-1.500777389"
     ]
    ],
    "e": {
@@ -3913,9 +3921,9 @@
    "s": "The Houthis hold almost all of Yemen’s Bab el-Mandeb shore and are fighting on two approaches to Aden.",
    "i": [
     [
-     "Strikes on Saudi Arabia",
+     "War with Saudi Arabia",
      5,
-     "The Houthis hit Riyadh’s Kingdom Tower, injuring 13, and attacked a Saudi gas station, in their deepest strikes yet on the capital."
+     "Saudi air strikes hit key cities in Houthi-held Yemen, and the Houthis vow retaliation after their strike on Riyadh’s Kingdom Tower."
     ],
     [
      "Red Sea shipping",
@@ -3938,6 +3946,10 @@
    ],
    "src": [
     [
+     "Gulf News: Eisenkot replaces Netanyahu; Saudi–Houthi strikes escalate (12 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
+    ],
+    [
      "ABC News: 13 injured after Riyadh tower hit by Houthis (9 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
     ],
@@ -3952,10 +3964,6 @@
     [
      "Al Jazeera: Iran war live, 5 December",
      "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
-    ],
-    [
-     "Gulf News: Intercepted Houthi missile debris injures four in Riyadh (3 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566"
     ]
    ],
    "e": {
@@ -4108,9 +4116,9 @@
      "Tariffs and political disputes with Washington hit exporters."
     ],
     [
-     "New finance minister",
+     "Markets under pressure",
      2,
-     "President Lula named a banker as finance minister on 27 November while pledging no spending cuts for the poor; risky household debt keeps rising."
+     "A US Fed rate rise and a strong dollar rattled Brazilian markets, while the government argues over new taxes."
     ]
    ],
    "r": "Americas",
@@ -4122,6 +4130,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Latin American Pulse (11 Dec)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-friday-december-11-2026/"
+    ],
     [
      "Rio Times: Latin American Pulse (28 Nov)",
      "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/"
@@ -5616,9 +5628,9 @@
      "Thailand and Cambodia agreed maritime site visits, but Phnom Penh protested a Thai border road; Thailand will ban exports of chemicals used in Myanmar’s rare-earth mining."
     ],
     [
-     "Censure votes and tariffs",
+     "Censure votes",
      3,
-     "The government faces censure votes in parliament while defending a proposed 18% US tariff on Thai goods."
+     "Parliament held no-confidence votes on Prime Minister Anutin Charnvirakul and 17 ministers on 11 December, while the government defends a proposed 18% US tariff."
     ],
     [
      "Tariffs and energy",
@@ -6695,30 +6707,21 @@
    ]
   },
   {
-   "start": "2026-12-10",
-   "when": "10 Dec, 5:30pm",
-   "title": "Knesset confidence vote on Eisenkot’s government",
-   "text": "The Knesset votes on Eisenkot’s 54-seat coalition; the Arab parties abstain. If it passes, Netanyahu’s rule ends.",
-   "c": [
-    "376"
-   ]
-  },
-  {
-   "start": "2026-12-11",
-   "when": "11 Dec",
-   "title": "US federal funding deadline",
-   "text": "Government funding runs out unless Congress acts, with Iran war spending still in dispute.",
+   "start": "2026-12-14",
+   "when": "14–15 Dec",
+   "title": "G20 leaders’ summit, Miami",
+   "text": "Leaders meet in Miami; Saudi Crown Prince Mohammed bin Salman has cancelled his attendance.",
    "c": [
     "840"
    ]
   },
   {
    "start": "2026-12-14",
-   "when": "14–15 Dec",
-   "title": "G20 leaders’ summit, Miami",
-   "text": "The first G20 summit hosted by the US, with trade and the Iran war likely on the agenda.",
+   "when": "14 Dec",
+   "title": "EU decision on new Russia sanctions",
+   "text": "EU ministers are due to decide on the 22nd sanctions package.",
    "c": [
-    "840"
+    "643"
    ]
   },
   {
@@ -6752,6 +6755,16 @@
    ]
   },
   {
+   "start": "2027-01-01",
+   "when": "1 Jan 2027",
+   "title": "Iran’s Hormuz ban on ships visiting Israeli ports",
+   "text": "Ships calling at Israeli ports from this date face a 24-month ban on transiting Hormuz.",
+   "c": [
+    "364",
+    "376"
+   ]
+  },
+  {
    "start": "2027-01-03",
    "when": "3 Jan 2027",
    "title": "New US Congress takes office",
@@ -6778,9 +6791,43 @@
    "c": [
     "710"
    ]
+  },
+  {
+   "start": "2027-03-19",
+   "when": "19 Mar 2027",
+   "title": "Next US funding deadline",
+   "text": "The stopgap passed on 11 December runs to 19 March.",
+   "c": [
+    "840"
+   ]
   }
  ],
  "log": [
+  {
+   "date": "12 Dec 2026",
+   "items": [
+    [
+     "376",
+     "Gadi Eisenkot sworn in as prime minister after a 58–50 Knesset vote, ending Netanyahu’s rule."
+    ],
+    [
+     "840",
+     "Congress averts a shutdown with a stopgap to 19 March."
+    ],
+    [
+     "364",
+     "Iran announces a two-year Hormuz ban on ships that visit Israeli ports; oil falls to its lowest since August."
+    ],
+    [
+     "682",
+     "Saudi–Houthi strikes escalate; MBS cancels his G20 trip."
+    ],
+    [
+     null,
+     "Also updated: Yemen, Russia, France, Poland, Brazil, Thailand, the Hormuz chokepoint and events."
+    ]
+   ]
+  },
   {
    "date": "10 Dec 2026",
    "items": [
@@ -7462,12 +7509,12 @@
    "lat": 26.57,
    "lon": 56.25,
    "l": 5,
-   "s": "Fighting is at its most intense since the summer: at least 15 vessels were attacked in late November, and Iran threatens the region’s energy infrastructure.",
+   "s": "Effectively closed: traffic is about 80% below pre-war levels, and Iran now threatens two-year bans on ships that visit Israeli ports.",
    "i": [
     [
      "Effectively closed",
      5,
-     "IMF PortWatch recorded two transits on 6 December against 85 a day before the war; the US says 4,500 vessels have crossed under its protection, carrying more than two billion barrels of Gulf crude."
+     "UKMTO says traffic remains about 80% below pre-war levels; IMF PortWatch logged two transits on 6 December, and Central Command has redirected 170 vessels under the blockade."
     ],
     [
      "Attacks spreading to the Gulf of Oman",
@@ -7475,9 +7522,9 @@
      "The Joint Maritime Information Center raised its Gulf of Oman threat level to ‘substantial’ after six vessels were attacked there in two weeks; Iran is now targeting ship-to-ship transfers, a key workaround for Gulf exports."
     ],
     [
-     "Shifting workarounds",
+     "New Iranian restrictions",
      4,
-     "Ship-to-ship transfers are moving toward Oman as risks off Fujairah mount, and more tankers are staying away from the strait altogether."
+     "From 1 January, ships calling at Israeli ports will be barred from Hormuz for 24 months, a restatement of existing policy that ISW says signals limited options to use force."
     ]
    ],
    "c": [
@@ -7492,20 +7539,20 @@
    ],
    "src": [
     [
+     "Al Jazeera: Iran’s 24-month Hormuz ban on ships visiting Israeli ports (11 Dec)",
+     "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+    ],
+    [
+     "Straits Daily Brief (12 Dec)",
+     "https://straits.live/briefs/2026-12-12"
+    ],
+    [
+     "Investing.com: Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions (12 Dec)",
+     "https://www.yahoo.com/news/world/articles/iran-war-threatens-gulf-shipping-071155171.html"
+    ],
+    [
      "Straits Daily Brief (10 Dec)",
      "https://straits.live/briefs/2026-12-10"
-    ],
-    [
-     "Iran International: Live updates (10 Dec)",
-     "https://www.iranintl.com/en/liveblog/202612052272"
-    ],
-    [
-     "Insurance Journal/Bloomberg: JMIC raises Gulf of Oman threat level to substantial (9 Dec)",
-     "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
-    ],
-    [
-     "Straits Daily Brief (9 Dec)",
-     "https://straits.live/briefs/2026-12-09"
     ]
    ]
   },
