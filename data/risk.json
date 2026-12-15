@@ -1,5 +1,5 @@
 {
- "assessed": "12 December 2026",
+ "assessed": "14 December 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -987,9 +987,9 @@
      "The AfD has won the premiership of Saxony-Anhalt after a secret ballot in Magdeburg, its first time leading a state government."
     ],
     [
-     "Rearmament on credit",
+     "Rearmament and Russia",
      2,
-     "The Bundestag passed the €556 billion 2027 budget on 27 November by 317 votes to 260, one vote above an absolute majority, with record defence spending and heavy borrowing."
+     "Chancellor Merz says Russian nuclear threats will not deter Germany from supporting Ukraine, after the Bundestag passed a record defence budget."
     ]
    ],
    "r": "Europe",
@@ -1001,6 +1001,10 @@
     ]
    ],
    "src": [
+    [
+     "Georgia Today: EU agrees 22nd package; Merz on Russian threats (11 Dec)",
+     "https://georgiatoday.ge/eu-agrees-on-22nd-package-of-sanctions-against-russia/"
+    ],
     [
      "Rio Times: Europe Intelligence Brief (9 Dec)",
      "https://www.riotimesonline.com/europe-intelligence-brief-wednesday-december-9-2026/"
@@ -1016,10 +1020,6 @@
     [
      "FinanzNachrichten: Budget vote tally (27 Nov)",
      "https://www.finanznachrichten.de/nachrichten-2026-11/70248293-bundestag-beschliesst-haushalt-des-grauens-591.htm"
-    ],
-    [
-     "Rio Times: Europe Intelligence Brief (25 Nov)",
-     "https://www.riotimesonline.com/europe-intelligence-brief-wednesday-november-25-2026/"
     ]
    ],
    "e": {
@@ -1156,7 +1156,7 @@
     [
      "Gulf energy and diaspora exposure",
      4,
-     "All 10 Indian seafarers aboard a tanker targeted by a drone near Hormuz are reported safe; flights to Saudi Arabia are only partly restored."
+     "A tanker with 19 Indian crew was targeted in Hormuz on 12 December, as Gulf oil exports stall."
     ],
     [
      "Tensions with Pakistan",
@@ -1179,6 +1179,10 @@
    ],
    "src": [
     [
+     "Straits Daily Brief (14 Dec)",
+     "https://straits.live/briefs/2026-12-14"
+    ],
+    [
      "Rio Times: Asia Intelligence Brief (5 Dec)",
      "https://www.riotimesonline.com/asia-intelligence-brief-saturday-december-5-2026/"
     ],
@@ -1193,10 +1197,6 @@
     [
      "Press Insider: Quad leaders warn against coercion, plan first joint maritime patrol (17 Nov)",
      "https://pressinsider.com/policy/quad-leaders-summit-2026-manila-coercion-maritime-surveillance/"
-    ],
-    [
-     "Azat TV: Modi and Trump at the Quad summit (18 Nov)",
-     "https://azat.tv/en/modi-trump-quad-summit-manila-tensions/"
     ]
    ],
    "e": {
@@ -1288,14 +1288,14 @@
    "s": "At war with the US and Israel since 28 February. Fighting around Hormuz is at its most intense since the summer, and Tehran threatens the region’s energy infrastructure.",
    "i": [
     [
-     "Blockade and oil exports",
+     "Strikes on US bases",
      5,
-     "The US says its sanctions and blockade have halted Iranian oil exports, and Rubio vows sustained economic pressure; Tehran says the US is still reinforcing its forces in the region."
+     "The IRGC attacked Kuwait’s Ali Al Salem air base on 14 December, saying it targeted a control centre for US drones, and claims to have captured a US drone near Qeshm."
     ],
     [
-     "Attacks on Hormuz shipping",
+     "Attacks on Gulf shipping",
      5,
-     "Iran will bar ships that call at Israeli ports from Hormuz for 24 months from 1 January, and the IRGC claims two more tankers hit mines; UKMTO says traffic remains about 80% below pre-war levels, while oil fell 6% to its lowest since August as the war premium fades."
+     "Iran says four to five more tankers caught fire after hitting mines on 13–14 December, which CENTCOM disputes, and has extended attacks to the Fujairah anchorage; Reuters reports Gulf oil exports have stalled as Iran widens its strike range."
     ],
     [
      "Economic squeeze and stalled talks",
@@ -1305,24 +1305,24 @@
    ],
    "src": [
     [
+     "Just Security: Early Edition, 14 December",
+     "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
+    ],
+    [
+     "US News/Reuters: Four tankers ablaze in Strait of Hormuz, Iran says (14 Dec)",
+     "https://www.usnews.com/news/world/articles/2026-12-14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines"
+    ],
+    [
+     "BOE Report/Reuters: Gulf oil exports stall as Iran expands tanker strike range (14 Dec)",
+     "https://boereport.com/2026/12/14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines/"
+    ],
+    [
+     "Straits Daily Brief (14 Dec)",
+     "https://straits.live/briefs/2026-12-14"
+    ],
+    [
      "Al Jazeera: Iran’s 24-month Hormuz ban on ships visiting Israeli ports (11 Dec)",
      "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
-    ],
-    [
-     "Investing.com: Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions (12 Dec)",
-     "https://www.yahoo.com/news/world/articles/iran-war-threatens-gulf-shipping-071155171.html"
-    ],
-    [
-     "Straits Daily Brief (12 Dec)",
-     "https://straits.live/briefs/2026-12-12"
-    ],
-    [
-     "Gulf News: Eisenkot replaces Netanyahu; Saudi–Houthi strikes escalate (12 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
-    ],
-    [
-     "Gulf News: UAE condemns Riyadh attack as Rubio vows to maintain pressure on Iran (10 Dec)",
-     "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1660,9 +1660,9 @@
      "Thousands of people fleeing clashes in Ethiopia have crossed into Moyale in northern Kenya."
     ],
     [
-     "Pre-election tension",
+     "Politics and US ties",
      3,
-     "Opposition leaders walked out of a meeting with the electoral commission on 19 November, and a World Bank report on corruption concerns has become campaign material ahead of the 2027 election."
+     "President Ruto is one of two African leaders invited to the G20 in Miami, while Kenya’s High Court has ruled a US health agreement unconstitutional."
     ]
    ],
    "r": "Sub-Saharan Africa",
@@ -1674,6 +1674,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Kenya’s Ruto at Trump’s Miami G20 summit (14 Dec)",
+     "https://www.riotimesonline.com/kenya-ruto-trump-miami-g20-summit-2026/"
+    ],
     [
      "Rio Times: Kenya’s Ruto says rivals have no candidate, opposition walks out on IEBC (20 Nov)",
      "https://www.riotimesonline.com/kenya-ruto-says-opposition-has-no-candidate-iebc-walkout/"
@@ -1828,9 +1832,9 @@
    "s": "Within range of Iranian drones; the first deadly strike in months killed two foreign technicians on 26 November.",
    "i": [
     [
-     "Deadly Iranian drone strike",
+     "Iranian attacks on US bases",
      5,
-     "Two Italian technicians were killed at an air-defence site on 26 November; Italy says the drone was Iranian-made, Iran denies involvement, and Canada and EU states condemned the attack."
+     "The IRGC attacked Ali Al Salem air base on 14 December; Kuwait’s military says it responded to a hostile drone attack."
     ],
     [
      "Export dependence on Hormuz",
@@ -1869,6 +1873,10 @@
    },
    "src": [
     [
+     "Just Security: Early Edition, 14 December",
+     "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
+    ],
+    [
      "Al Jazeera: Iran war live, 28 November",
      "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
     ],
@@ -1883,10 +1891,6 @@
     [
      "Gulf News: Trump signals victory as Iran offers Kuwait drone probe (27 Nov)",
      "https://gulfnews.com/world/mena/middle-east-tensions-trump-signals-victory-as-iran-offers-kuwait-drone-probe-1.500762639"
-    ],
-    [
-     "No1’s Daily Digest: 27 November",
-     "https://no1sdailydigest.substack.com/p/daily-digest-2026-11-27"
     ]
    ]
   },
@@ -2803,9 +2807,9 @@
      "Ukraine says its November deep strikes hit the Kerch Bridge, eight oil refineries and five airfields."
     ],
     [
-     "War aims and sanctions",
+     "Sanctions tighten",
      4,
-     "Putin has set no end date for the war, and the EU is due to decide on new sanctions on 14 December."
+     "The EU’s 22nd package, agreed on 11 December and up for formal approval on 14 December, extends sectoral sanctions for 36 months and targets 71 shadow-fleet tankers, 19 captains, two ports and two refineries, with visa bans for those who fought for Russia."
     ],
     [
      "Domestic fuel pressure",
@@ -2853,6 +2857,14 @@
    },
    "src": [
     [
+     "Militarnyi: EU agrees 22nd sanctions package (11 Dec)",
+     "https://militarnyi.com/en/news/22nd-sanctions-package-eu-visa-restrictions-on-russia/"
+    ],
+    [
+     "Eunews: EU ambassadors give the go-ahead to the 22nd package (11 Dec)",
+     "https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/"
+    ],
+    [
      "Rio Times: Europe Intelligence Brief (10 Dec)",
      "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-10-2026/"
     ],
@@ -2863,14 +2875,6 @@
     [
      "Ukraine Ministry of Defence: November deep strikes on the Kerch Bridge, 8 refineries and 5 airfields (3 Dec)",
      "https://mod.gov.ua/en/news/deep-strike-operations-kerch-bridge-november-2026"
-    ],
-    [
-     "Rio Times: Europe Intelligence Brief (24 Nov)",
-     "https://www.riotimesonline.com/europe-intelligence-brief-tuesday-november-24-2026/"
-    ],
-    [
-     "Interfax-Ukraine: Kerch Bridge strike to disrupt Russian shipping (17 Nov)",
-     "https://en.interfax.com.ua/news/general/1237852.html"
     ]
    ]
   },
@@ -2885,9 +2889,9 @@
      "Saudi strikes hit key Yemeni cities and the Houthis vow retaliation; the US mission issued a heightened security warning over attacks on airports and infrastructure, and Crown Prince Mohammed bin Salman cancelled his G20 trip."
     ],
     [
-     "New defence pact",
+     "Pressing for de-escalation",
      3,
-     "Türkiye has completed ratification of the Mecca Joint Defence Agreement with Saudi Arabia and Pakistan."
+     "Defence Minister Prince Khalid bin Salman urged Trump to ease tensions with Iran, and Pakistan is deploying troops to the kingdom under the Mecca defence pact."
     ],
     [
      "Energy infrastructure and finances",
@@ -2905,6 +2909,14 @@
    ],
    "src": [
     [
+     "Just Security: Early Edition, 14 December",
+     "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
+    ],
+    [
+     "Gulf News: What UAE residents need to know (14 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-conflict-what-uae-residents-need-to-know-today-dec-14-2026-1.500782579"
+    ],
+    [
      "Investing.com: Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions (12 Dec)",
      "https://www.yahoo.com/news/world/articles/iran-war-threatens-gulf-shipping-071155171.html"
     ],
@@ -2915,14 +2927,6 @@
     [
      "ABC News: 13 injured after Riyadh tower hit by Houthis (9 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
-    ],
-    [
-     "Gulf News: Gargash calls for Gulf unity after Riyadh tower attack (9 Dec)",
-     "https://gulfnews.com/uae/middle-east-war-8-things-uae-residents-need-to-know-tonight-december-9-1.500777389"
-    ],
-    [
-     "Gulf News: 13 hurt in Riyadh attack; US tightens Iran sanctions (9 Dec)",
-     "https://gulfnews.com/uae/middle-east-war-13-hurt-in-riyadh-attack-us-tightens-iran-sanctions-1.500776439"
     ]
    ],
    "e": {
@@ -3090,9 +3094,9 @@
    "s": "Stable coalition politics with infrastructure and trade pressures.",
    "i": [
     [
-     "Politics, graft and trade",
+     "Isolation from Washington",
      3,
-     "The economy grew 0.4% in the third quarter; the corruption verdict for Mapisa-Nqakula is postponed to 29 January 2027, and AGOA access ends in 2027."
+     "South Africa, a founding G20 member, was not invited to the US-hosted Miami summit, while AGOA access ends in 2027 and a corruption verdict is due on 29 January."
     ],
     [
      "Infrastructure and water",
@@ -3115,6 +3119,14 @@
    ],
    "src": [
     [
+     "Rio Times: Kenya’s Ruto at Trump’s Miami G20 summit (14 Dec)",
+     "https://www.riotimesonline.com/kenya-ruto-trump-miami-g20-summit-2026/"
+    ],
+    [
+     "Chicago Council: What to expect from the 2026 G20",
+     "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+    ],
+    [
      "Rio Times: Africa Intelligence Brief (2 Dec)",
      "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-december-2-2026/"
     ],
@@ -3125,14 +3137,6 @@
     [
      "EWN: Trump administration suspends South Africa from AGOA (2 Nov)",
      "https://www.ewn.co.za/2026/11/02/2-accused-in-phala-phala-farm-theft-found-guilty"
-    ],
-    [
-     "Rio Times: Africa Intelligence Brief (6 Nov)",
-     "https://www.riotimesonline.com/africa-intelligence-brief-friday-november-6-2026/"
-    ],
-    [
-     "Rio Times: Africa Intelligence Brief (19 Nov)",
-     "https://www.riotimesonline.com/africa-intelligence-brief-thursday-november-19-2026/"
     ]
    ],
    "e": {
@@ -3357,7 +3361,7 @@
     [
      "Attacks off Fujairah",
      4,
-     "A tanker attack off Fujairah injured five Filipino seafarers, and ship-to-ship transfers are shifting toward Oman as risks off Fujairah rise."
+     "Iran has expanded attacks to the Fujairah anchorage, a key hub for ship-to-ship transfers; the IRGC called a US proposal relayed by the UAE an ‘insult’."
     ],
     [
      "Hormuz chokepoint",
@@ -3396,6 +3400,14 @@
    },
    "src": [
     [
+     "Straits Daily Brief (14 Dec)",
+     "https://straits.live/briefs/2026-12-14"
+    ],
+    [
+     "Just Security: Early Edition, 14 December",
+     "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
+    ],
+    [
      "Straits Daily Brief (10 Dec)",
      "https://straits.live/briefs/2026-12-10"
     ],
@@ -3406,14 +3418,6 @@
     [
      "Straits Daily Brief (7 Dec)",
      "https://straits.live/briefs/2026-12-07"
-    ],
-    [
-     "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
-    ],
-    [
-     "Premium Times/Reuters: Somalia expels UAE ambassador (21 Nov)",
-     "https://www.premiumtimesng.com/news/top-news/926854-somalia-expels-uae-ambassador-recalls-envoy-from-abu-dhabi.html"
     ]
    ]
   },
@@ -3716,9 +3720,9 @@
    "s": "A party to the Iran war, now facing a Congress under Democratic control.",
    "i": [
     [
-     "Iran war and funding",
+     "Iran war and Congress",
      4,
-     "Central Command has redirected 170 vessels under the blockade; Congress averted a shutdown on 11 December with a stopgap to 19 March, passed by the Senate 82 to 14."
+     "Trump says he may veto the defence bill if it restricts Iran war funding; Saudi Arabia’s defence minister urged him to ease tensions with Iran. Trump is hosting the G20 at Doral on 14–15 December."
     ],
     [
      "Divided government",
@@ -3741,6 +3745,14 @@
    ],
    "src": [
     [
+     "Just Security: Early Edition, 14 December",
+     "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
+    ],
+    [
+     "Al Jazeera: Trump hosts world leaders near Miami for G20 summit (14 Dec)",
+     "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
+    ],
+    [
      "NPR: Senate passes stopgap bill, averting a shutdown (11 Dec)",
      "https://www.nhpr.org/politics/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
     ],
@@ -3751,14 +3763,6 @@
     [
      "Gulf News: UAE condemns Riyadh attack as Rubio vows to maintain pressure on Iran (10 Dec)",
      "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
-    ],
-    [
-     "Straits Daily Brief (10 Dec)",
-     "https://straits.live/briefs/2026-12-10"
-    ],
-    [
-     "Gulf News: 13 hurt in Riyadh attack; US tightens Iran sanctions (9 Dec)",
-     "https://gulfnews.com/uae/middle-east-war-13-hurt-in-riyadh-attack-us-tightens-iran-sanctions-1.500776439"
     ]
    ],
    "e": {
@@ -6710,7 +6714,7 @@
    "start": "2026-12-14",
    "when": "14–15 Dec",
    "title": "G20 leaders’ summit, Miami",
-   "text": "Leaders meet in Miami; Saudi Crown Prince Mohammed bin Salman has cancelled his attendance.",
+   "text": "Under way at Trump National Doral, with Xi attending and 14 invited leaders; South Africa was not invited and Saudi Arabia’s crown prince cancelled.",
    "c": [
     "840"
    ]
@@ -6718,8 +6722,8 @@
   {
    "start": "2026-12-14",
    "when": "14 Dec",
-   "title": "EU decision on new Russia sanctions",
-   "text": "EU ministers are due to decide on the 22nd sanctions package.",
+   "title": "EU formally adopts 22nd Russia sanctions package",
+   "text": "Foreign ministers approve the package agreed on 11 December: 36-month extension, 71 shadow-fleet vessels, visa bans for Russian fighters.",
    "c": [
     "643"
    ]
@@ -6803,6 +6807,31 @@
   }
  ],
  "log": [
+  {
+   "date": "14 Dec 2026",
+   "items": [
+    [
+     "414",
+     "IRGC attacks Kuwait’s Ali Al Salem air base."
+    ],
+    [
+     "364",
+     "Iran claims more tankers hit mines and extends attacks to Fujairah; Gulf oil exports stall."
+    ],
+    [
+     "643",
+     "EU agrees its 22nd sanctions package, targeting 71 shadow-fleet tankers."
+    ],
+    [
+     "840",
+     "G20 opens at Doral; Trump threatens to veto limits on Iran war funding."
+    ],
+    [
+     null,
+     "Also updated: Saudi Arabia, UAE, India, Germany, South Africa, Kenya, the Hormuz and Danish Straits chokepoints and events."
+    ]
+   ]
+  },
   {
    "date": "12 Dec 2026",
    "items": [
@@ -7517,9 +7546,9 @@
      "UKMTO says traffic remains about 80% below pre-war levels; IMF PortWatch logged two transits on 6 December, and Central Command has redirected 170 vessels under the blockade."
     ],
     [
-     "Attacks spreading to the Gulf of Oman",
+     "Mine war and Fujairah attacks",
      5,
-     "The Joint Maritime Information Center raised its Gulf of Oman threat level to ‘substantial’ after six vessels were attacked there in two weeks; Iran is now targeting ship-to-ship transfers, a key workaround for Gulf exports."
+     "Iran claims four to five more tankers hit mines on 13–14 December, disputed by CENTCOM, and has extended attacks to the Fujairah anchorage; Gulf oil exports have stalled."
     ],
     [
      "New Iranian restrictions",
@@ -7539,20 +7568,20 @@
    ],
    "src": [
     [
+     "US News/Reuters: Four tankers ablaze in Strait of Hormuz, Iran says (14 Dec)",
+     "https://www.usnews.com/news/world/articles/2026-12-14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines"
+    ],
+    [
+     "BOE Report/Reuters: Gulf oil exports stall as Iran expands tanker strike range (14 Dec)",
+     "https://boereport.com/2026/12/14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines/"
+    ],
+    [
+     "Straits Daily Brief (14 Dec)",
+     "https://straits.live/briefs/2026-12-14"
+    ],
+    [
      "Al Jazeera: Iran’s 24-month Hormuz ban on ships visiting Israeli ports (11 Dec)",
      "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
-    ],
-    [
-     "Straits Daily Brief (12 Dec)",
-     "https://straits.live/briefs/2026-12-12"
-    ],
-    [
-     "Investing.com: Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions (12 Dec)",
-     "https://www.yahoo.com/news/world/articles/iran-war-threatens-gulf-shipping-071155171.html"
-    ],
-    [
-     "Straits Daily Brief (10 Dec)",
-     "https://straits.live/briefs/2026-12-10"
     ]
    ]
   },
@@ -7834,9 +7863,9 @@
    "s": "The Baltic Sea’s gateway to the North Sea, used by Russia’s shadow fleet.",
    "i": [
     [
-     "Shadow fleet transits",
+     "Shadow-fleet tankers",
      3,
-     "Sanctioned and shadow-fleet tankers are tracked transiting from Russia’s Baltic ports, and the EU’s 16 November sanctions targeted the Saint Petersburg oil terminal."
+     "The EU’s 22nd sanctions package targets 71 more shadow-fleet vessels and 19 captains, raising enforcement risk on Baltic routes."
     ],
     [
      "Undersea infrastructure",
@@ -7856,6 +7885,10 @@
     "246"
    ],
    "src": [
+    [
+     "Militarnyi: EU agrees 22nd sanctions package (11 Dec)",
+     "https://militarnyi.com/en/news/22nd-sanctions-package-eu-visa-restrictions-on-russia/"
+    ],
     [
      "Baird Maritime: EU sanctions and the Midag boarding (16 Nov)",
      "https://www.bairdmaritime.com/security/incidents/piracy/midag-tanker-false-flag-confirmed"
