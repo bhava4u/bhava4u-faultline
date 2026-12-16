@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:51+00:00",
+ "updated": "2026-12-16T21:25+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
@@ -466,7 +466,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 1,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -511,7 +511,7 @@
     "tone7": -7.67,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Colombia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 59,
+   "score": 60,
    "band": 3,
    "watch": [
     "Conflict and protest events are running at 2.78× their recent average"
@@ -649,7 +649,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ecu.html"
    },
    "uk": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "url": "https://www.gov.uk/foreign-travel-advice/ecuador"
    },
    "hazards": [],
@@ -2938,7 +2938,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zaf.html"
    },
    "uk": {
-    "updated": "2026-11-05",
+    "updated": "2026-12-16",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa"
    },
    "hazards": [],
@@ -6529,7 +6529,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pan.html"
    },
    "uk": {
-    "updated": "2026-10-09",
+    "updated": "2026-12-16",
     "url": "https://www.gov.uk/foreign-travel-advice/panama"
    },
    "hazards": [],
