@@ -1,5 +1,5 @@
 {
- "assessed": "14 December 2026",
+ "assessed": "16 December 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -1164,9 +1164,9 @@
      "Relations remain hostile after the 2025 conflict, and another attack could trigger a crisis."
     ],
     [
-     "Rates and inflation",
-     3,
-     "The Reserve Bank of India raised its policy rate to 6% on 5 December as the Gulf war pushes up fuel costs."
+     "Trade deal with the US",
+     2,
+     "Prime Minister Modi joined the G20 in Miami, where the US announced a trade deal with India."
     ]
    ],
    "r": "South Asia",
@@ -1178,6 +1178,10 @@
     ]
    ],
    "src": [
+    [
+     "Fox News: Trump touts $625bn and the Doral Declaration as G20 ends (15 Dec)",
+     "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes"
+    ],
     [
      "Straits Daily Brief (14 Dec)",
      "https://straits.live/briefs/2026-12-14"
@@ -1193,10 +1197,6 @@
     [
      "Gulf News: Iran warns over Hormuz; Saudi Arabia and Houthis trade strikes (1 Dec)",
      "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
-    ],
-    [
-     "Press Insider: Quad leaders warn against coercion, plan first joint maritime patrol (17 Nov)",
-     "https://pressinsider.com/policy/quad-leaders-summit-2026-manila-coercion-maritime-surveillance/"
     ]
    ],
    "e": {
@@ -1288,14 +1288,14 @@
    "s": "At war with the US and Israel since 28 February. Fighting around Hormuz is at its most intense since the summer, and Tehran threatens the region’s energy infrastructure.",
    "i": [
     [
-     "Strikes on US bases",
+     "Confrontation with the US Navy",
      5,
-     "The IRGC attacked Kuwait’s Ali Al Salem air base on 14 December, saying it targeted a control centre for US drones, and claims to have captured a US drone near Qeshm."
+     "Security council chief Rezaei ordered forces to strike US warships that come close, after the IRGC hit Kuwait’s Ali Al Salem base; Iran faces severe winter power and gas shortages."
     ],
     [
      "Attacks on Gulf shipping",
      5,
-     "Iran says four to five more tankers caught fire after hitting mines on 13–14 December, which CENTCOM disputes, and has extended attacks to the Fujairah anchorage; Reuters reports Gulf oil exports have stalled as Iran widens its strike range."
+     "UKMTO confirmed four attacks in Hormuz on 15 December, and two seafarers are missing from a ship hit on 14 December; Iran claims more tankers hit mines and that it seized a third US unmanned boat."
     ],
     [
      "Economic squeeze and stalled talks",
@@ -1305,24 +1305,24 @@
    ],
    "src": [
     [
+     "ABC News: Several tankers attacked in Strait of Hormuz, UKMTO says (15 Dec)",
+     "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+    ],
+    [
+     "Garowe Online: Hormuz tensions flare as Iran warns US (16 Dec)",
+     "https://www.garoweonline.com/en/live/hormuz-tensions-flare-as-iran-warns-us"
+    ],
+    [
+     "Gulf News: Trump and regional leaders expand Asia–Europe corridor; Iran asserts Hormuz control (16 Dec)",
+     "https://gulfnews.com/uae/middle-east-war-trump-regional-leaders-expand-asia-europe-trade-corridor-as-iran-asserts-control-over-strait-of-hormuz-1.500784004"
+    ],
+    [
      "Just Security: Early Edition, 14 December",
      "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
     ],
     [
      "US News/Reuters: Four tankers ablaze in Strait of Hormuz, Iran says (14 Dec)",
      "https://www.usnews.com/news/world/articles/2026-12-14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines"
-    ],
-    [
-     "BOE Report/Reuters: Gulf oil exports stall as Iran expands tanker strike range (14 Dec)",
-     "https://boereport.com/2026/12/14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines/"
-    ],
-    [
-     "Straits Daily Brief (14 Dec)",
-     "https://straits.live/briefs/2026-12-14"
-    ],
-    [
-     "Al Jazeera: Iran’s 24-month Hormuz ban on ships visiting Israeli ports (11 Dec)",
-     "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -3506,12 +3506,16 @@
      "ISW assesses Russian forces took about 197 square kilometres in November while suffering their highest monthly casualties of the war."
     ],
     [
-     "Western support",
+     "Western support and talks",
      4,
-     "President Zelensky sought firm security guarantees in London as a Trump deadline on US aid approaches."
+     "At the G20, Trump claimed Putin wants a peace deal and Zelensky does not; the Doral Declaration did not name Russia’s war."
     ]
    ],
    "src": [
+    [
+     "Kyiv Independent: Trump claims Putin wants a peace deal, Zelensky doesn’t (16 Dec)",
+     "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/"
+    ],
     [
      "Rio Times: Europe Intelligence Brief (9 Dec)",
      "https://www.riotimesonline.com/europe-intelligence-brief-wednesday-december-9-2026/"
@@ -3527,10 +3531,6 @@
     [
      "ISW via Google News: Russian forces seized about 197 km² in November with record casualties (2 Dec)",
      "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lyeS15RkNCR3l4ZWFHU2IzNUNDZ0FQAQ"
-    ],
-    [
-     "General Staff of Ukraine via Google News (2 Dec)",
-     "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2l5eEtEWEJ4RTRCSWV2amtEd1NTZ0FQAQ"
     ]
    ],
    "r": "Europe",
@@ -3656,9 +3656,9 @@
      "The Bank of England raised its rate to 4% in November as the Gulf war pushes up energy costs."
     ],
     [
-     "Migration and espionage",
-     3,
-     "Small-boat Channel crossings have hit a record, and London summoned Iran’s ambassador over a spying charge."
+     "G20 presidency",
+     2,
+     "The UK took over the G20 presidency for 2027 from the US at the close of the Miami summit."
     ],
     [
      "EU reset and public finances",
@@ -3676,6 +3676,10 @@
    ],
    "src": [
     [
+     "Jerusalem Post: Trump concludes G20, hands presidency to UK (15 Dec)",
+     "https://www.jpost.com/international/article-918342"
+    ],
+    [
      "Rio Times: Europe Intelligence Brief (7 Dec)",
      "https://www.riotimesonline.com/europe-intelligence-brief-monday-december-7-2026/"
     ],
@@ -3690,10 +3694,6 @@
     [
      "Rio Times: Europe Intelligence Brief (21 Nov)",
      "https://www.riotimesonline.com/europe-intelligence-brief-saturday-november-21-2026/"
-    ],
-    [
-     "Rio Times: Europe Intelligence Brief (12 Nov)",
-     "https://www.riotimesonline.com/europe-intelligence-brief-thursday-november-12-2026/"
     ]
    ],
    "e": {
@@ -3717,12 +3717,12 @@
   "840": {
    "n": "United States",
    "l": 3,
-   "s": "A party to the Iran war, now facing a Congress under Democratic control.",
+   "s": "Hosting the G20 while waging a war of attrition with Iran; the US death toll in the Iran war has reached 25.",
    "i": [
     [
-     "Iran war and Congress",
+     "Iran war costs",
      4,
-     "Trump says he may veto the defence bill if it restricts Iran war funding; Saudi Arabia’s defence minister urged him to ease tensions with Iran. Trump is hosting the G20 at Doral on 14–15 December."
+     "Two more US deaths brought the toll to 25; Bessent says recovering Gulf oil output has weakened Iran’s leverage, and Trump threatens to veto limits on war funding."
     ],
     [
      "Divided government",
@@ -3730,9 +3730,9 @@
      "Democrats won both the House and Senate on 3 November, as called by CBS News and NBC News, setting up clashes with the White House over war powers, budgets and trade."
     ],
     [
-     "Funding deadline",
+     "Diplomacy at the G20",
      3,
-     "Federal funding runs out on 11 December, with Congress still divided over Iran war spending in the lame-duck session."
+     "The Miami summit ended on 15 December with a Doral Declaration signed by several countries rather than a joint statement, $625 billion in announced investments, deals with India and Vietnam, and an expanded Asia–Europe trade corridor."
     ]
    ],
    "r": "Americas",
@@ -3745,24 +3745,24 @@
    ],
    "src": [
     [
+     "ABC News: Several tankers attacked in Strait of Hormuz, UKMTO says (15 Dec)",
+     "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+    ],
+    [
+     "Fox News: Trump touts $625bn and the Doral Declaration as G20 ends (15 Dec)",
+     "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes"
+    ],
+    [
+     "Gulf News: Trump and regional leaders expand Asia–Europe corridor; Iran asserts Hormuz control (16 Dec)",
+     "https://gulfnews.com/uae/middle-east-war-trump-regional-leaders-expand-asia-europe-trade-corridor-as-iran-asserts-control-over-strait-of-hormuz-1.500784004"
+    ],
+    [
      "Just Security: Early Edition, 14 December",
      "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
     ],
     [
      "Al Jazeera: Trump hosts world leaders near Miami for G20 summit (14 Dec)",
      "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
-    ],
-    [
-     "NPR: Senate passes stopgap bill, averting a shutdown (11 Dec)",
-     "https://www.nhpr.org/politics/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
-    ],
-    [
-     "Gulf News: Eisenkot replaces Netanyahu; Saudi–Houthi strikes escalate (12 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
-    ],
-    [
-     "Gulf News: UAE condemns Riyadh attack as Rubio vows to maintain pressure on Iran (10 Dec)",
-     "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
     ]
    ],
    "e": {
@@ -5351,9 +5351,9 @@
    "s": "Pashinyan’s party won a majority in June, backing a US-brokered peace process with Azerbaijan.",
    "i": [
     [
-     "Peace deal with Azerbaijan",
+     "Peace and the TRIPP corridor",
      3,
-     "A framework agreed in Washington in 2025 has yet to be fully implemented."
+     "Agreements to advance the Trump Route for International Peace and Prosperity (TRIPP) were signed at the G20 in Miami, which Trump called the summit’s main outcome."
     ],
     [
      "Russian pressure",
@@ -5367,6 +5367,10 @@
     ]
    ],
    "src": [
+    [
+     "Report.az: Trump says Miami G20 will be remembered for the TRIPP agreements (15 Dec)",
+     "https://report.az/en/foreign-politics/trump-miami-g20-summit-will-be-remembered-for-signing-of-tripp-agreement"
+    ],
     [
      "AzerNews: Armenia appoints new ambassador to Russia amid growing diplomatic tensions (20 Nov)",
      "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NdUw4RFJJQUtGazBRN2NqREdsRlYwZ3NaNHp0WlYxVUFvNlM2T2NvUGV4VE5UX2poOG9yYkdhZHRJWTdrZ3FmSjVmYXl4TWttOVFiVw?oc=5"
@@ -5408,9 +5412,9 @@
    "s": "Gaining from the peace process but bordering Iran at war.",
    "i": [
     [
-     "Iran war spillover",
+     "Peace and the TRIPP corridor",
      3,
-     "A long border with Iran exposes Azerbaijan to refugee flows, airspace risks and strikes."
+     "Agreements to advance the Trump Route for International Peace and Prosperity (TRIPP) were signed at the G20 in Miami, which Trump called the summit’s main outcome."
     ],
     [
      "Strained ties with Russia",
@@ -5449,6 +5453,10 @@
     "p": []
    },
    "src": [
+    [
+     "Report.az: Trump says Miami G20 will be remembered for the TRIPP agreements (15 Dec)",
+     "https://report.az/en/foreign-politics/trump-miami-g20-summit-will-be-remembered-for-signing-of-tripp-agreement"
+    ],
     [
      "Nhan Dan: [In Pictures] Prime Minister Le Minh Hung meets with President of Azerbaijan Ilham Aliyev (20 Nov)",
      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNU1hQUtNbE1EOWk1MlB3ZzI0SDJtMHdrV2gxcXpyWmlfSlZoOW9RTWIxbFlWaWc5ejZiZGR1QnpLRG54LWpWMjlNV0hhSk8tbEhXVnluZWZxd2RYdmdiOG1PMUg1MFVPVlNkQ2QzT3NaTFN1VG9GcWlJa1RGbXpfTWFQcjUzeW1kYmVhdEdDU3Bsd0h3SGg2ZGtwMXlCUE1ZN1NoRUZnZjIzYnFpVzI0WDdhZU5mVzRWZVRaZEpfeGFfYU0?oc=5"
@@ -5696,9 +5704,9 @@
    "s": "A manufacturing hub exposed to US trade policy.",
    "i": [
     [
-     "US tariffs",
-     3,
-     "Heavy dependence on exports to the US leaves Vietnam exposed to tariff decisions."
+     "US trade deal",
+     2,
+     "The US announced a trade deal with Vietnam at the G20 in Miami."
     ],
     [
      "South China Sea",
@@ -5737,6 +5745,10 @@
     "p": []
    },
    "src": [
+    [
+     "Fox News: Trump touts $625bn and the Doral Declaration as G20 ends (15 Dec)",
+     "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes"
+    ],
     [
      "BigGo Finance: Vietnam's Government Asks National Assembly to Write Off Business License Fee Debts for Mo (20 Nov)",
      "https://news.google.com/rss/articles/CBMidkFVX3lxTE42VmI1aTJ1MzgyTjNzNmU3elJwS3F1Z0UtVUtlb1RtekNZUFgxSTRONmZXcERsc3BMNm1NZHpRT24yMnE4d2lvNUU4dTlVR1ZvYWNPcEx3ZGMyZU9UUWpCeVAxRVQwUXNRdlFobXBMeThGSlI3eEE?oc=5"
@@ -6701,30 +6713,12 @@
  },
  "events": [
   {
-   "start": "2026-11-27",
-   "when": "Early Dec (expected)",
+   "start": "2026-12-16",
+   "when": "Dec (still expected)",
    "title": "Russia–Ukraine prisoner exchange (expected)",
-   "text": "The large exchange agreed in Abu Dhabi on 11 November has not yet taken place.",
+   "text": "The large exchange agreed in Abu Dhabi on 11 November has still not taken place.",
    "c": [
     "804",
-    "643"
-   ]
-  },
-  {
-   "start": "2026-12-14",
-   "when": "14–15 Dec",
-   "title": "G20 leaders’ summit, Miami",
-   "text": "Under way at Trump National Doral, with Xi attending and 14 invited leaders; South Africa was not invited and Saudi Arabia’s crown prince cancelled.",
-   "c": [
-    "840"
-   ]
-  },
-  {
-   "start": "2026-12-14",
-   "when": "14 Dec",
-   "title": "EU formally adopts 22nd Russia sanctions package",
-   "text": "Foreign ministers approve the package agreed on 11 December: 36-month extension, 71 shadow-fleet vessels, visa bans for Russian fighters.",
-   "c": [
     "643"
    ]
   },
@@ -6807,6 +6801,27 @@
   }
  ],
  "log": [
+  {
+   "date": "16 Dec 2026",
+   "items": [
+    [
+     "840",
+     "G20 ends with a Doral Declaration, $625bn in announced investments and deals with India and Vietnam; the UK takes the presidency."
+    ],
+    [
+     "364",
+     "UKMTO confirms four attacks in Hormuz; Iran orders strikes on US warships that come close."
+    ],
+    [
+     "804",
+     "Trump claims Putin wants a peace deal and Zelensky does not."
+    ],
+    [
+     null,
+     "Also updated: United Kingdom, India, Vietnam, Armenia, Azerbaijan, the Hormuz chokepoint and events."
+    ]
+   ]
+  },
   {
    "date": "14 Dec 2026",
    "items": [
@@ -7546,9 +7561,9 @@
      "UKMTO says traffic remains about 80% below pre-war levels; IMF PortWatch logged two transits on 6 December, and Central Command has redirected 170 vessels under the blockade."
     ],
     [
-     "Mine war and Fujairah attacks",
+     "Attacks and missing crew",
      5,
-     "Iran claims four to five more tankers hit mines on 13–14 December, disputed by CENTCOM, and has extended attacks to the Fujairah anchorage; Gulf oil exports have stalled."
+     "UKMTO confirmed four attacks on 15 December, and two seafarers are missing from a ship hit on 14 December; Iran has ordered forces to strike US warships that come close."
     ],
     [
      "New Iranian restrictions",
@@ -7568,20 +7583,20 @@
    ],
    "src": [
     [
+     "ABC News: Several tankers attacked in Strait of Hormuz, UKMTO says (15 Dec)",
+     "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+    ],
+    [
+     "Garowe Online: Hormuz tensions flare as Iran warns US (16 Dec)",
+     "https://www.garoweonline.com/en/live/hormuz-tensions-flare-as-iran-warns-us"
+    ],
+    [
      "US News/Reuters: Four tankers ablaze in Strait of Hormuz, Iran says (14 Dec)",
      "https://www.usnews.com/news/world/articles/2026-12-14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines"
     ],
     [
      "BOE Report/Reuters: Gulf oil exports stall as Iran expands tanker strike range (14 Dec)",
      "https://boereport.com/2026/12/14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines/"
-    ],
-    [
-     "Straits Daily Brief (14 Dec)",
-     "https://straits.live/briefs/2026-12-14"
-    ],
-    [
-     "Al Jazeera: Iran’s 24-month Hormuz ban on ships visiting Israeli ports (11 Dec)",
-     "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
     ]
    ]
   },
