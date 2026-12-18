@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T13:26+00:00",
+ "updated": "2026-12-18T22:29+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 30 event files read, signals for 107 countries"
+  "gdelt": "ok: 36 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
@@ -25,7 +25,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgr.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/bulgaria"
    },
    "hazards": [],
@@ -342,7 +342,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 5,
+    "new30": 6,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -387,7 +387,7 @@
     "tone7": -3.82,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22China%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 36,
+   "score": 37,
    "band": 2,
    "watch": []
   },
@@ -461,7 +461,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.col.html"
    },
    "uk": {
-    "updated": "2026-11-23",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/colombia"
    },
    "hazards": [],
@@ -592,7 +592,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 13,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -637,10 +637,11 @@
     "tone7": -4.76,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Cuba%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 38,
-   "band": 2,
+   "score": 43,
+   "band": 3,
    "watch": [
-    "Conflict and protest events are running at 2.21× their recent average"
+    "Conflict and protest events are running at 2.21× their recent average",
+    "13 new US sanctions designations in 30 days"
    ]
   },
   "218": {
@@ -960,7 +961,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.deu.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/germany"
    },
    "hazards": [],
@@ -1148,7 +1149,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 5,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -1193,7 +1194,7 @@
     "tone7": -4.76,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22India%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 37,
+   "score": 39,
    "band": 2,
    "watch": []
   },
@@ -1272,7 +1273,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 17,
+    "new30": 19,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -1317,10 +1318,10 @@
     "tone7": -4.87,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Iran%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 71,
+   "score": 72,
    "band": 4,
    "watch": [
-    "17 new US sanctions designations in 30 days"
+    "19 new US sanctions designations in 30 days"
    ]
   },
   "368": {
@@ -1455,7 +1456,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html"
    },
    "uk": {
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/japan"
    },
    "hazards": [],
@@ -2139,7 +2140,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 1,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -2325,7 +2326,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 1,
+    "new30": 2,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -2370,7 +2371,7 @@
     "tone7": -5.63,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Pakistan%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 51,
+   "score": 52,
    "band": 3,
    "watch": []
   },
@@ -2506,7 +2507,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pol.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/poland"
    },
    "hazards": [],
@@ -2630,7 +2631,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.rou.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/romania"
    },
    "hazards": [],
@@ -2697,7 +2698,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 3,
+    "new30": 4,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3193,7 +3194,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 23,
+    "new30": 24,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3241,7 +3242,7 @@
    "score": 48,
    "band": 3,
    "watch": [
-    "23 new US sanctions designations in 30 days"
+    "24 new US sanctions designations in 30 days"
    ]
   },
   "792": {
@@ -3257,7 +3258,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 3,
+    "new30": 8,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3302,7 +3303,7 @@
     "tone7": -3.97,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=Turkey+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 31,
+   "score": 33,
    "band": 2,
    "watch": []
   },
@@ -3319,7 +3320,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 3,
+    "new30": 4,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3440,7 +3441,7 @@
    "uk": null,
    "hazards": [],
    "sanctions": {
-    "new30": 9,
+    "new30": 13,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
@@ -3485,9 +3486,11 @@
     "tone7": -4.08,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=Britain+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 39,
-   "band": 2,
-   "watch": []
+   "score": 40,
+   "band": 3,
+   "watch": [
+    "13 new US sanctions designations in 30 days"
+   ]
   },
   "840": {
    "us": null,
@@ -4047,7 +4050,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ita.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/italy"
    },
    "hazards": [],
@@ -4109,7 +4112,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.esp.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/spain"
    },
    "hazards": [],
@@ -4171,7 +4174,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nld.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/netherlands"
    },
    "hazards": [],
@@ -4233,7 +4236,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bel.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/belgium"
    },
    "hazards": [],
@@ -4295,7 +4298,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.swe.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/sweden"
    },
    "hazards": [],
@@ -4357,7 +4360,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nor.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/norway"
    },
    "hazards": [],
@@ -4419,7 +4422,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fin.html"
    },
    "uk": {
-    "updated": "2026-12-02",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/finland"
    },
    "hazards": [],
@@ -4481,7 +4484,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dnk.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/denmark"
    },
    "hazards": [],
@@ -4543,7 +4546,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.grc.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/greece"
    },
    "hazards": [],
@@ -4605,7 +4608,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hun.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/hungary"
    },
    "hazards": [],
@@ -4667,7 +4670,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cze.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/czechia"
    },
    "hazards": [],
@@ -4729,7 +4732,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.aut.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/austria"
    },
    "hazards": [],
@@ -4791,7 +4794,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.che.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/switzerland"
    },
    "hazards": [],
@@ -4853,7 +4856,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.prt.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/portugal"
    },
    "hazards": [],
@@ -4977,7 +4980,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ltu.html"
    },
    "uk": {
-    "updated": "2026-12-02",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/lithuania"
    },
    "hazards": [],
@@ -5039,7 +5042,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lva.html"
    },
    "uk": {
-    "updated": "2026-12-02",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/latvia"
    },
    "hazards": [],
@@ -5101,7 +5104,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.est.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-18",
     "url": "https://www.gov.uk/foreign-travel-advice/estonia"
    },
    "hazards": [],
@@ -6534,7 +6537,7 @@
    },
    "hazards": [],
    "sanctions": {
-    "new30": 0,
+    "new30": 1,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
