@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T05:46+00:00",
+ "updated": "2026-12-19T12:49+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 29 event files read, signals for 107 countries"
+  "gdelt": "ok: 28 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
@@ -1452,7 +1452,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html"
    },
    "uk": {
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "url": "https://www.gov.uk/foreign-travel-advice/japan"
    },
    "hazards": [],
