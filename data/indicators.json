@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T12:54+00:00",
+ "updated": "2026-12-20T21:57+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
-  "gdacs": "ok",
+  "gdacs": "failed: <urlopen error timed out>",
   "ofac": "ok",
-  "gdelt": "ok: 29 event files read, signals for 107 countries"
+  "gdelt": "ok: 36 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
