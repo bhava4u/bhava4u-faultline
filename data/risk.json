@@ -1,5 +1,5 @@
 {
- "assessed": "18 December 2026",
+ "assessed": "21 December 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -195,9 +195,9 @@
    "s": "Stable, with trade friction with the US.",
    "i": [
     [
-     "US tariffs",
+     "Majority government and US tariffs",
      3,
-     "Canada faces a 50% US tariff on cars from 1 January, as Ottawa diversifies trade with deals in Asia; a cyber breach in Ottawa has been contained."
+     "The Liberals reached 176 seats, a majority, while a 50% US tariff on Canadian cars takes effect on 1 January."
     ],
     [
      "Trade diversification",
@@ -219,6 +219,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: USA & Canada Intelligence Brief (8 Dec)",
+     "https://www.riotimesonline.com/usa-canada-intelligence-brief-tuesday-december-8-2026/"
+    ],
     [
      "Rio Times: USA & Canada Intelligence Brief (3 Dec)",
      "https://www.riotimesonline.com/usa-canada-intelligence-brief-thursday-december-3-2026/"
@@ -1293,17 +1297,29 @@
      "Security council chief Rezaei ordered forces to strike US warships that come close, after the IRGC hit Kuwait’s Ali Al Salem base; Iran faces severe winter power and gas shortages."
     ],
     [
-     "Record attacks on shipping",
+     "Attacks on shipping",
      5,
-     "Iran hit at least eight oil tankers in a single day, including on the Omani side of Hormuz and at ship-to-ship transfer hubs; three crew are missing from the Hong Kong-flagged Mulberry, and Iran released its first footage of mine-laying."
+     "A bulk carrier and a tanker were struck by projectiles on 20–21 December, and the IRGC claims more tankers hit mines; attacks on vessels since the war began now exceed 200, and Iran has hit a ship loading fuel in southern Iraq."
     ],
     [
-     "No deal in sight",
-     4,
-     "Araghchi says Iran will not back down until it reaches a ‘dignified agreement’ with the US, as regional mediators struggle to reopen Hormuz; oil is heading for a weekly gain of more than 5%."
+     "Economic strain and no deal",
+     5,
+     "Rubio says the sides are no closer to ending the conflict; President Pezeshkian says Iran will find alternative export routes, while new US oil sanctions and a cold wave bring energy rationing and sharp price rises."
     ]
    ],
    "src": [
+    [
+     "Iran International: Live updates (21 Dec)",
+     "https://www.iranintl.com/en/liveblog/202612126297"
+    ],
+    [
+     "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+    ],
+    [
+     "GlobalSecurity: Iran War Day 296 update (20 Dec)",
+     "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
+    ],
     [
      "Al Jazeera: Iran war live, eight oil tankers hit in record single-day toll (18 Dec)",
      "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
@@ -1311,18 +1327,6 @@
     [
      "Gulf News: Iran releases first footage of naval mines in Hormuz (18 Dec)",
      "https://gulfnews.com/world/americas/iran-releases-first-footage-of-naval-mines-in-strait-of-hormuz-warns-shipping-1.500788053"
-    ],
-    [
-     "The National: Oil on pace for 5% weekly gain as Iran escalates Hormuz attacks (18 Dec)",
-     "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
-    ],
-    [
-     "Au79 Macro Research: Geopolitical intelligence, 17 December",
-     "https://martyau79.substack.com/p/17dec2026-geopolitical-intelligence"
-    ],
-    [
-     "ABC News: Several tankers attacked in Strait of Hormuz, UKMTO says (15 Dec)",
-     "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1384,9 +1388,9 @@
      "Trump backed Prime Minister’s efforts to bring all weapons under state control and end oil smuggling, as Baghdad presses armed groups."
     ],
     [
-     "Regional diplomacy",
-     3,
-     "Foreign Minister Fuad Hussein proposed a meeting of Iran, Iraq and the six Gulf states on regional security, while Iran rejects an Iraqi army deployment along its border with Kurdistan."
+     "Gulf war reaches Iraqi ports",
+     4,
+     "Iran hit a ship loading fuel in southern Iraq, the Washington Post reports, and Maersk has suspended bookings to Iraq and other Gulf ports."
     ],
     [
      "Budget deadlock with Erbil",
@@ -1404,6 +1408,14 @@
    ],
    "src": [
     [
+     "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+    ],
+    [
+     "Straits.live: Hormuz tracker (21 Dec)",
+     "https://straits.live/"
+    ],
+    [
      "Gulf News: UAE condemns Riyadh attack as Rubio vows to maintain pressure on Iran (10 Dec)",
      "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
     ],
@@ -1414,14 +1426,6 @@
     [
      "Geopolitics Unplugged: Iran says it is moving to break the US blockade (1 Dec)",
      "https://geopoliticsunplugged.substack.com/p/iran-says-it-is-moving-to-break-the"
-    ],
-    [
-     "AND Magazine: Morning Brief, 28 November",
-     "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
-    ],
-    [
-     "LBCI: News bulletin (27 Nov)",
-     "https://www.lbcgroup.tv/watch/75224/news-bulletin-27112026/en"
     ]
    ],
    "e": {
@@ -1462,9 +1466,9 @@
      "The IDF is striking in Lebanon again while Iran is reported to have raised Hezbollah’s readiness."
     ],
     [
-     "New minority government",
+     "New government’s first tests",
      4,
-     "The Knesset confirmed Eisenkot’s government by 58 votes to 50, with 11 abstentions, the first Israeli government sworn in with less than half the Knesset’s votes; Avigdor Liberman is defence minister and Yair Lapid foreign minister. Netanyahu now leads the opposition and reportedly urged Eisenkot to strike Iran at their handover."
+     "Prime Minister Eisenkot meets Trump on 22 December, his first major test on the Iran war after Netanyahu urged him at their handover to strike Iran."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1477,6 +1481,14 @@
    ],
    "src": [
     [
+     "GlobalSecurity: Iran War Day 296 update (20 Dec)",
+     "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
+    ],
+    [
+     "Times of Israel: Eisenkot sworn in (10 Dec)",
+     "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    ],
+    [
      "Al Jazeera: Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu (10 Dec)",
      "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
     ],
@@ -1487,14 +1499,6 @@
     [
      "PBS/AP: Eisenkot sworn in after winning vote in parliament (10 Dec)",
      "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
-    ],
-    [
-     "Investing.com: Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions (12 Dec)",
-     "https://www.yahoo.com/news/world/articles/iran-war-threatens-gulf-shipping-071155171.html"
-    ],
-    [
-     "Al Jazeera: Ahead of Eisenkot’s vote of confidence, who stands where (10 Dec)",
-     "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"
     ]
    ],
    "e": {
@@ -2888,9 +2892,9 @@
    "s": "Houthi strikes are reaching the heart of Riyadh, injuring 13 at the Kingdom Tower on 8–9 December.",
    "i": [
     [
-     "Escalating Houthi war",
+     "Houthi war on energy and ports",
      5,
-     "Saudi strikes hit key Yemeni cities and the Houthis vow retaliation; the US mission issued a heightened security warning over attacks on airports and infrastructure, and Crown Prince Mohammed bin Salman cancelled his G20 trip."
+     "The Houthis struck a power station in Jazan and threaten Saudi Red Sea ports; Houthi media say Saudi strikes killed seven people in Sanaa."
     ],
     [
      "Shipping under attack",
@@ -2913,6 +2917,14 @@
    ],
    "src": [
     [
+     "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+    ],
+    [
+     "GlobalSecurity: Iran War Day 296 update (20 Dec)",
+     "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
+    ],
+    [
      "Gulf News: What UAE residents need to know, incl. tanker attack off Djibouti (18 Dec)",
      "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-18-1.500788105"
     ],
@@ -2923,14 +2935,6 @@
     [
      "Gulf News: What UAE residents need to know (14 Dec)",
      "https://gulfnews.com/world/mena/middle-east-conflict-what-uae-residents-need-to-know-today-dec-14-2026-1.500782579"
-    ],
-    [
-     "Investing.com: Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions (12 Dec)",
-     "https://www.yahoo.com/news/world/articles/iran-war-threatens-gulf-shipping-071155171.html"
-    ],
-    [
-     "Gulf News: Eisenkot replaces Netanyahu; Saudi–Houthi strikes escalate (12 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
     ]
    ],
    "e": {
@@ -3167,9 +3171,9 @@
    "s": "At risk of sliding back into civil war.",
    "i": [
     [
-     "Election without a register",
+     "Delayed first election",
      4,
-     "South Sudan is due to vote on 22 December, but there is still no voter register, raising the risk of a disputed or postponed election."
+     "The vote was postponed on 14 November from 22 December to 11 February 2027, only 11 days before the transitional period expires; Kiir dissolved the unity government in September and rules through a caretaker administration, and the campaign opens on 27 December."
     ],
     [
      "Oil revenue",
@@ -3212,6 +3216,14 @@
     ]
    },
    "src": [
+    [
+     "Al Jazeera: South Sudan postpones first-ever national elections until February (14 Nov)",
+     "https://aljazeera.com/news/2026/11/14/south-sudan-postpones-first-ever-national-elections-until-february"
+    ],
+    [
+     "Rift Valley Institute/Info-Res: Countdown to 11 February (3 Dec)",
+     "https://www.info-res.org/south-sudan/reports/countdown-to-11-february-the-state-of-south-sudans-electoral-field/"
+    ],
     [
      "Rio Times: Africa Intelligence Brief (23 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-monday-november-23-2026/"
@@ -3510,12 +3522,16 @@
      "ISW assesses Russian forces took about 197 square kilometres in November while suffering their highest monthly casualties of the war."
     ],
     [
-     "EU path and support",
+     "Prisoners home, EU path open",
      3,
-     "EU leaders agreed on 16 December to open Ukraine’s remaining accession clusters by the end of 2026, said they are ready to provide security guarantees and pledged more energy aid; Trump claims Zelensky does not want a peace deal."
+     "Ukraine got 1,002 prisoners of war back in mid-December, the exchange agreed in Abu Dhabi; EU leaders agreed to open its remaining accession clusters by year-end, but EU budget talks have slipped to January."
     ]
    ],
    "src": [
+    [
+     "Rio Times: Europe Intelligence Brief (17 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-17-2026/"
+    ],
     [
      "Kyiv Independent: EU leaders agree to open Ukraine’s final accession clusters by year-end (17 Dec)",
      "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
@@ -3531,10 +3547,6 @@
     [
      "Rio Times: Europe Intelligence Brief (9 Dec)",
      "https://www.riotimesonline.com/europe-intelligence-brief-wednesday-december-9-2026/"
-    ],
-    [
-     "Rio Times: Europe Intelligence Brief (7 Dec)",
-     "https://www.riotimesonline.com/europe-intelligence-brief-monday-december-7-2026/"
     ]
    ],
    "r": "Europe",
@@ -3724,9 +3736,9 @@
    "s": "Hosting the G20 while waging a war of attrition with Iran; the US death toll in the Iran war has reached 25.",
    "i": [
     [
-     "Iran war costs",
+     "Iran war decisions",
      4,
-     "Two more US deaths brought the toll to 25; Bessent says recovering Gulf oil output has weakened Iran’s leverage, and Trump threatens to veto limits on war funding."
+     "Central Command says it has redirected 174 vessels and disabled seven under the blockade; Rubio says Hormuz flows are 80% restored, counting escorted and Omani-side traffic. Trump meets Israel’s new prime minister on 22 December."
     ],
     [
      "Divided government",
@@ -3749,6 +3761,14 @@
    ],
    "src": [
     [
+     "Iran International: Live updates (21 Dec)",
+     "https://www.iranintl.com/en/liveblog/202612126297"
+    ],
+    [
+     "GlobalSecurity: Iran War Day 296 update (20 Dec)",
+     "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
+    ],
+    [
      "ABC News: Several tankers attacked in Strait of Hormuz, UKMTO says (15 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
     ],
@@ -3759,14 +3779,6 @@
     [
      "Gulf News: Trump and regional leaders expand Asia–Europe corridor; Iran asserts Hormuz control (16 Dec)",
      "https://gulfnews.com/uae/middle-east-war-trump-regional-leaders-expand-asia-europe-trade-corridor-as-iran-asserts-control-over-strait-of-hormuz-1.500784004"
-    ],
-    [
-     "Just Security: Early Edition, 14 December",
-     "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
-    ],
-    [
-     "Al Jazeera: Trump hosts world leaders near Miami for G20 summit (14 Dec)",
-     "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
     ]
    ],
    "e": {
@@ -3931,7 +3943,7 @@
     [
      "War with Saudi Arabia",
      5,
-     "Saudi air strikes hit key cities in Houthi-held Yemen, and the Houthis vow retaliation after their strike on Riyadh’s Kingdom Tower."
+     "The Houthis hit a Jazan power station and threaten Saudi Red Sea ports; Saudi strikes on Sanaa killed seven, Houthi media say."
     ],
     [
      "Red Sea shipping",
@@ -3954,6 +3966,10 @@
    ],
    "src": [
     [
+     "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+    ],
+    [
      "Gulf News: Eisenkot replaces Netanyahu; Saudi–Houthi strikes escalate (12 Dec)",
      "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
     ],
@@ -3968,10 +3984,6 @@
     [
      "France 24: US fighter jet downed over the Strait of Hormuz (5 Dec)",
      "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
-    ],
-    [
-     "Al Jazeera: Iran war live, 5 December",
-     "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
     ]
    ],
    "e": {
@@ -6721,22 +6733,14 @@
  },
  "events": [
   {
-   "start": "2026-12-16",
-   "when": "Dec (still expected)",
-   "title": "Russia–Ukraine prisoner exchange (expected)",
-   "text": "The large exchange agreed in Abu Dhabi on 11 November has still not taken place.",
-   "c": [
-    "804",
-    "643"
-   ]
-  },
-  {
    "start": "2026-12-22",
    "when": "22 Dec",
-   "title": "South Sudan general election (scheduled)",
-   "text": "The first election since independence is still scheduled, but domestic observers warn of a fifth delay.",
+   "title": "Trump meets Israel’s new prime minister",
+   "text": "Gadi Eisenkot’s first meeting with Trump since taking office, with the Iran war at the top of the agenda.",
    "c": [
-    "728"
+    "376",
+    "840",
+    "364"
    ]
   },
   {
@@ -6788,6 +6792,15 @@
    ]
   },
   {
+   "start": "2027-02-11",
+   "when": "11 Feb 2027",
+   "title": "South Sudan’s first general election",
+   "text": "Postponed from 22 December; the campaign runs from 27 December to 9 February, and the transitional period expires on 22 February.",
+   "c": [
+    "728"
+   ]
+  },
+  {
    "start": "2027-03-19",
    "when": "19 Mar 2027",
    "title": "Next US funding deadline",
@@ -6798,6 +6811,31 @@
   }
  ],
  "log": [
+  {
+   "date": "21 Dec 2026",
+   "items": [
+    [
+     "364",
+     "Attacks on ships pass 200; two more vessels hit; Iran says it will find alternative export routes."
+    ],
+    [
+     "804",
+     "Ukraine gets 1,002 prisoners of war back in the Abu Dhabi exchange."
+    ],
+    [
+     "728",
+     "Correction: South Sudan’s election was postponed to 11 February 2027."
+    ],
+    [
+     "376",
+     "Eisenkot meets Trump on 22 December."
+    ],
+    [
+     null,
+     "Also updated: United States, Saudi Arabia, Yemen, Iraq, Canada, Uganda, the Hormuz and Bab el-Mandeb chokepoints and events."
+    ]
+   ]
+  },
   {
    "date": "18 Dec 2026",
    "items": [
@@ -7571,17 +7609,17 @@
    "lat": 26.57,
    "lon": 56.25,
    "l": 5,
-   "s": "A record eight tankers were hit in one day on 17–18 December, including on the Omani side of the strait.",
+   "s": "Effectively closed to normal traffic: IMF PortWatch logged one transit on 13 December, though the US says escorted and Omani-side flows are 80% restored.",
    "i": [
     [
-     "Effectively closed",
+     "Closed to normal traffic",
      5,
-     "UKMTO says traffic remains about 80% below pre-war levels; IMF PortWatch logged two transits on 6 December, and Central Command has redirected 170 vessels under the blockade."
+     "IMF PortWatch recorded one transit on 13 December against 85 a day before the war; Rubio says flows are 80% restored counting escorted and Omani-side routes, and Maersk has suspended bookings to most Gulf ports."
     ],
     [
-     "Record wave of attacks",
+     "Over 200 ships attacked",
      5,
-     "At least eight tankers were struck in a single day, including at ship-to-ship transfer hubs relied on to route crude around Hormuz; Iran released footage of mine-laying."
+     "Two more vessels were hit on 20–21 December, and attacks on ships since the war began now exceed 200."
     ],
     [
      "New Iranian restrictions",
@@ -7601,20 +7639,20 @@
    ],
    "src": [
     [
+     "Straits.live: Hormuz tracker (21 Dec)",
+     "https://straits.live/"
+    ],
+    [
+     "Iran International: Live updates (21 Dec)",
+     "https://www.iranintl.com/en/liveblog/202612126297"
+    ],
+    [
+     "GlobalSecurity: Iran War Day 296 update (20 Dec)",
+     "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
+    ],
+    [
      "Al Jazeera: Iran war live, eight oil tankers hit in record single-day toll (18 Dec)",
      "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
-    ],
-    [
-     "Gulf News: Iran releases first footage of naval mines in Hormuz (18 Dec)",
-     "https://gulfnews.com/world/americas/iran-releases-first-footage-of-naval-mines-in-strait-of-hormuz-warns-shipping-1.500788053"
-    ],
-    [
-     "The National: Oil on pace for 5% weekly gain as Iran escalates Hormuz attacks (18 Dec)",
-     "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
-    ],
-    [
-     "ABC News: Several tankers attacked in Strait of Hormuz, UKMTO says (15 Dec)",
-     "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
     ]
    ]
   },
@@ -7627,9 +7665,9 @@
    "s": "The Houthis hold almost all of Yemen’s shore on the strait and are pushing towards Aden.",
    "i": [
     [
-     "Houthi control of the coast",
+     "Calls for safe passage",
      5,
-     "Government-aligned forces withdrew on 15 November; Houthi forces have since moved east along the Gulf of Aden coast."
+     "Eight nations called for safe passage through Hormuz and Bab el-Mandeb as the Houthis threaten Saudi Red Sea ports."
     ],
     [
      "Houthi–Saudi war",
@@ -7652,6 +7690,10 @@
    ],
    "src": [
     [
+     "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
+     "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+    ],
+    [
      "Gulf News: What UAE residents need to know, incl. tanker attack off Djibouti (18 Dec)",
      "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-18-1.500788105"
     ],
@@ -7662,10 +7704,6 @@
     [
      "Al Jazeera: Iran war live, 28 November",
      "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
-    ],
-    [
-     "Red Sea Futures: The Houthis menace Aden (19 Nov)",
-     "https://redseafutures.substack.com/p/red-sea-brief-23-the-houthis-menace"
     ]
    ]
   },
