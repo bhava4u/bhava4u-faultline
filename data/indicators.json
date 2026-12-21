@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T06:28+00:00",
+ "updated": "2026-12-21T16:19+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 34 event files read, signals for 107 countries"
+  "gdelt": "ok: 40 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
@@ -834,7 +834,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.geo.html"
    },
    "uk": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-21",
     "url": "https://www.gov.uk/foreign-travel-advice/georgia"
    },
    "hazards": [],
@@ -3179,7 +3179,7 @@
    "us": {
     "level": 3,
     "label": "Reconsider Travel",
-    "updated": "2026-10-22",
+    "updated": "2026-12-20",
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html"
    },
    "uk": {
