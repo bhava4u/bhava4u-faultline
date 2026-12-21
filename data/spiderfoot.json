@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:20+00:00",
+ "updated": "2026-12-21T10:24+00:00",
  "tool": "SpiderFoot 4.0",
  "modules": [
   "sfp_dnsresolve",
@@ -16,7 +16,7 @@
    "companies": [
     "Hoshine Silicon Industry (Shanshan) Co., Ltd."
    ],
-   "scanned": "2026-12-14",
+   "scanned": "2026-12-21",
    "status": "ok",
    "subdomain_count": 3,
    "subdomains": [
@@ -62,7 +62,7 @@
    "companies": [
     "Xinjiang Daqo New Energy Co., Ltd."
    ],
-   "scanned": "2026-12-14",
+   "scanned": "2026-12-21",
    "status": "ok",
    "subdomain_count": 2,
    "subdomains": [
@@ -99,33 +99,20 @@
    "companies": [
     "Xinjiang Goens Energy Technology Co., Ltd."
    ],
-   "scanned": "2026-12-14",
+   "scanned": "2026-12-21",
    "status": "ok",
-   "subdomain_count": 4,
+   "subdomain_count": 2,
    "subdomains": [
-    {
-     "v": "ar2022.gcltech.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
     {
      "v": "gcltech.com",
      "by": [
-      "SpiderFoot UI",
-      "sfp_dnsresolve"
+      "SpiderFoot UI"
      ]
     },
     {
      "v": "mail.gcltech.com",
      "by": [
       "sfp_dnsraw",
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "www.gcltech.com",
-     "by": [
       "sfp_dnsresolve"
      ]
     }
@@ -139,7 +126,7 @@
      ]
     },
     {
-     "v": "Xin Net Technology Corporation",
+     "v": "Marcaria International LLC",
      "by": [
       "sfp_whois"
      ]
@@ -157,123 +144,14 @@
     "BGI Genomics Co., Ltd.",
     "Shenzhen BGI Technology Co., Ltd."
    ],
-   "scanned": "2026-12-14",
+   "scanned": "2026-12-21",
    "status": "ok",
-   "subdomain_count": 19,
+   "subdomain_count": 1,
    "subdomains": [
-    {
-     "v": "arrhythmia.cvsgenetics.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "autodiscover.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "autopvs1.genetics.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
     {
      "v": "bgi.com",
      "by": [
-      "SpiderFoot UI",
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "cardiomyopathy.cvsgenetics.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "cdn.it.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "chat.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "csfy.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "genetics.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "hearing.genetics.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "info.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "mail.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "monogenichtn.cvsgenetics.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "orca.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "peta.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "precise.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "search.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "services.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "www.bgi.com",
-     "by": [
-      "sfp_dnsresolve"
+      "SpiderFoot UI"
      ]
     }
    ],
@@ -289,14 +167,7 @@
    "networks": [],
    "nameservers": [],
    "mail": [],
-   "analytics": [
-    {
-     "v": "Google Site Verification: -cenQDdyM9zO6XYSRhAhqbod3Dy_c2Z50LkJDh8RfWY",
-     "by": [
-      "sfp_webanalytics"
-     ]
-    }
-   ],
+   "analytics": [],
    "server_countries": [],
    "domain_created": "1998-05-11"
   },
@@ -304,7 +175,7 @@
    "companies": [
     "MGI Tech Co., Ltd."
    ],
-   "scanned": "2026-12-14",
+   "scanned": "2026-12-21",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -335,7 +206,7 @@
    "companies": [
     "Zhuhai Pantum Electronics Co., Ltd."
    ],
-   "scanned": "2026-12-14",
+   "scanned": "2026-12-21",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -385,7 +256,7 @@
    "companies": [
     "Donghai JA Solar Technology Co., Ltd."
    ],
-   "scanned": "2026-12-14",
+   "scanned": "2026-12-21",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -429,7 +300,7 @@
    "companies": [
     "Esquel Group"
    ],
-   "scanned": "2026-12-14",
+   "scanned": "2026-12-21",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -452,7 +323,14 @@
    "networks": [],
    "nameservers": [],
    "mail": [],
-   "analytics": [],
+   "analytics": [
+    {
+     "v": "Facebook Domain Verification: kg48hupx6m0vq5x7e8qhhcdbojaa5l",
+     "by": [
+      "sfp_webanalytics"
+     ]
+    }
+   ],
    "server_countries": [],
    "domain_created": "1997-04-28"
   },
@@ -460,7 +338,7 @@
    "companies": [
     "Fujian Septwolves Industry Co., Ltd."
    ],
-   "scanned": "2026-12-14",
+   "scanned": "2026-12-21",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -491,7 +369,7 @@
    "companies": [
     "TBEA Co., Ltd."
    ],
-   "scanned": "2026-12-14",
+   "scanned": "2026-12-21",
    "status": "ok",
    "subdomain_count": 4,
    "subdomains": [
@@ -543,7 +421,7 @@
    "companies": [
     "Zijin Mining Group Co., Ltd."
    ],
-   "scanned": "2026-12-14",
+   "scanned": "2026-12-21",
    "status": "ok",
    "subdomain_count": 2,
    "subdomains": [
