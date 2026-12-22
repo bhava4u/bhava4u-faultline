@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T01:02+00:00",
+ "updated": "2026-12-22T14:40+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 35 event files read, signals for 107 countries"
+  "gdelt": "ok: 48 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
@@ -1326,7 +1326,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.irq.html"
    },
    "uk": {
-    "updated": "2026-11-18",
+    "updated": "2026-12-22",
     "url": "https://www.gov.uk/foreign-travel-advice/iraq"
    },
    "hazards": [],
@@ -2813,7 +2813,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.srb.html"
    },
    "uk": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-22",
     "url": "https://www.gov.uk/foreign-travel-advice/serbia"
    },
    "hazards": [],
@@ -5484,7 +5484,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tha.html"
    },
    "uk": {
-    "updated": "2026-10-12",
+    "updated": "2026-12-22",
     "url": "https://www.gov.uk/foreign-travel-advice/thailand"
    },
    "hazards": [],
