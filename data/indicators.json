@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T14:40+00:00",
+ "updated": "2026-12-22T23:36+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 48 event files read, signals for 107 countries"
+  "gdelt": "ok: 37 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
@@ -5236,7 +5236,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.aze.html"
    },
    "uk": {
-    "updated": "2026-10-23",
+    "updated": "2026-12-22",
     "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan"
    },
    "hazards": [],
