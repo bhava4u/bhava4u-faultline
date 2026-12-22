@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T16:19+00:00",
+ "updated": "2026-12-22T01:02+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 40 event files read, signals for 107 countries"
+  "gdelt": "ok: 35 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
@@ -34,12 +34,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 10.5,
+    "v7": 11.0,
     "base": 6.9,
-    "ratio": 1.54,
-    "events7": 51,
+    "ratio": 1.6,
+    "events7": 66,
     "series": [
-     4,
      0,
      3,
      13,
@@ -69,10 +68,11 @@
      1,
      0,
      11,
-     11
+     11,
+     16
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.49,
+    "tone7": -4.38,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Bulgaria%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 14,
@@ -96,12 +96,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 10.0,
+    "v7": 6.0,
     "base": 8.2,
-    "ratio": 1.22,
-    "events7": 46,
+    "ratio": 0.73,
+    "events7": 39,
     "series": [
-     2,
      13,
      8,
      9,
@@ -131,14 +130,15 @@
      13,
      10,
      0,
-     0
+     0,
+     6
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -6.44,
+    "tone7": -5.48,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Myanmar%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 60,
-   "band": 4,
+   "score": 56,
+   "band": 3,
    "watch": []
   },
   "112": {
@@ -161,9 +161,8 @@
     "v7": 10.5,
     "base": 4.8,
     "ratio": 2.2,
-    "events7": 72,
+    "events7": 79,
     "series": [
-     4,
      3,
      1,
      7,
@@ -193,13 +192,14 @@
      14,
      28,
      15,
-     4
+     4,
+     7
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.58,
+    "tone7": -3.86,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Belarus%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 63,
+   "score": 62,
    "band": 4,
    "watch": []
   },
@@ -221,11 +221,10 @@
    },
    "news": {
     "v7": 254.0,
-    "base": 293.0,
-    "ratio": 0.87,
-    "events7": 1398,
+    "base": 260.6,
+    "ratio": 0.97,
+    "events7": 1491,
     "series": [
-     381,
      199,
      106,
      259,
@@ -255,10 +254,11 @@
      263,
      254,
      217,
-     91
+     91,
+     239
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.86,
+    "tone7": -3.87,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Canada%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 19,
@@ -284,10 +284,9 @@
    "news": {
     "v7": 5.1,
     "base": 4.0,
-    "ratio": 1.26,
-    "events7": 42,
+    "ratio": 1.28,
+    "events7": 43,
     "series": [
-     2,
      0,
      8,
      1,
@@ -317,10 +316,11 @@
      5,
      17,
      5,
-     6
+     6,
+     3
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.11,
+    "tone7": -3.75,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Chad%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 55,
@@ -344,12 +344,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 306.7,
+    "v7": 291.5,
     "base": 295.1,
-    "ratio": 1.04,
-    "events7": 2081,
+    "ratio": 0.99,
+    "events7": 2121,
     "series": [
-     374,
      189,
      149,
      270,
@@ -379,13 +378,14 @@
      630,
      458,
      194,
-     158
+     158,
+     256
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.62,
+    "tone7": -3.32,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22China%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 36,
+   "score": 35,
    "band": 2,
    "watch": []
   },
@@ -406,12 +406,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 24.6,
+    "v7": 25.0,
     "base": 24.0,
-    "ratio": 1.02,
-    "events7": 149,
+    "ratio": 1.04,
+    "events7": 173,
     "series": [
-     40,
      16,
      15,
      18,
@@ -441,13 +440,14 @@
      22,
      31,
      36,
-     13
+     13,
+     25
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -2.55,
+    "tone7": -3.07,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Taiwan%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 11,
+   "score": 12,
    "band": 1,
    "watch": []
   },
@@ -471,9 +471,8 @@
     "v7": 44.0,
     "base": 31.5,
     "ratio": 1.39,
-    "events7": 289,
+    "events7": 281,
     "series": [
-     16,
      15,
      4,
      29,
@@ -503,10 +502,11 @@
      22,
      44,
      9,
-     25
+     25,
+     48
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -6.31,
+    "tone7": -5.99,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Colombia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 50,
@@ -530,12 +530,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 4.7,
+    "v7": 5.1,
     "base": 14.1,
-    "ratio": null,
-    "events7": 24,
+    "ratio": 0.36,
+    "events7": 46,
     "series": [
-     2,
      0,
      5,
      39,
@@ -565,10 +564,11 @@
      1,
      1,
      5,
-     9
+     9,
+     25
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.91,
+    "tone7": -5.86,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22DR+Congo%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 56,
@@ -592,12 +592,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 78.5,
+    "v7": 78.0,
     "base": 35.4,
-    "ratio": 2.22,
-    "events7": 452,
+    "ratio": 2.21,
+    "events7": 476,
     "series": [
-     67,
      18,
      30,
      26,
@@ -627,16 +626,17 @@
      78,
      82,
      65,
-     44
+     44,
+     78
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.68,
+    "tone7": -4.35,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Cuba%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 43,
    "band": 3,
    "watch": [
-    "Conflict and protest events are running at 2.22× their recent average",
+    "Conflict and protest events are running at 2.21× their recent average",
     "13 new US sanctions designations in 30 days"
    ]
   },
@@ -657,12 +657,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 9.2,
+    "v7": 7.0,
     "base": 5.6,
-    "ratio": 1.65,
-    "events7": 70,
+    "ratio": 1.26,
+    "events7": 61,
     "series": [
-     2,
      22,
      0,
      0,
@@ -692,13 +691,14 @@
      10,
      25,
      9,
-     2
+     2,
+     5
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -6.44,
+    "tone7": -6.0,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Ecuador%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 32,
+   "score": 29,
    "band": 2,
    "watch": []
   },
@@ -720,11 +720,10 @@
    },
    "news": {
     "v7": 14.0,
-    "base": 17.9,
-    "ratio": 0.78,
-    "events7": 202,
+    "base": 17.0,
+    "ratio": 0.82,
+    "events7": 211,
     "series": [
-     33,
      24,
      8,
      18,
@@ -754,13 +753,14 @@
      49,
      14,
      90,
-     10
+     10,
+     11
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.31,
+    "tone7": -5.53,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Ethiopia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 43,
+   "score": 44,
    "band": 3,
    "watch": []
   },
@@ -781,12 +781,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 140.0,
-    "base": 147.5,
-    "ratio": 0.95,
-    "events7": 860,
+    "v7": 146.0,
+    "base": 135.7,
+    "ratio": 1.08,
+    "events7": 981,
     "series": [
-     328,
      135,
      98,
      81,
@@ -816,13 +815,14 @@
      156,
      140,
      163,
-     146
+     146,
+     205
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.41,
+    "tone7": -4.69,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22France%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 33,
+   "score": 34,
    "band": 2,
    "watch": []
   },
@@ -843,12 +843,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 5.9,
+    "v7": 5.0,
     "base": 5.0,
-    "ratio": 1.17,
-    "events7": 39,
+    "ratio": 1.0,
+    "events7": 33,
     "series": [
-     4,
      4,
      2,
      10,
@@ -878,13 +877,14 @@
      9,
      4,
      6,
-     5
+     5,
+     2
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -6.06,
+    "tone7": -6.37,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=Tbilisi+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 13,
+   "score": 12,
    "band": 1,
    "watch": []
   },
@@ -902,12 +902,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 71.4,
+    "v7": 83.0,
     "base": 72.4,
-    "ratio": 0.99,
-    "events7": 481,
+    "ratio": 1.15,
+    "events7": 539,
     "series": [
-     52,
      42,
      155,
      85,
@@ -937,13 +936,14 @@
      109,
      52,
      94,
-     83
+     83,
+     103
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.92,
+    "tone7": -5.79,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=Gaza+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 63,
+   "score": 64,
    "band": 4,
    "watch": []
   },
@@ -965,11 +965,10 @@
    },
    "news": {
     "v7": 107.2,
-    "base": 96.0,
-    "ratio": 1.12,
-    "events7": 613,
+    "base": 95.0,
+    "ratio": 1.13,
+    "events7": 646,
     "series": [
-     100,
      94,
      83,
      87,
@@ -999,10 +998,11 @@
      99,
      122,
      107,
-     62
+     62,
+     93
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.9,
+    "tone7": -3.93,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Germany%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 32,
@@ -1023,12 +1023,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 3.1,
+    "v7": 5.2,
     "base": 1.5,
-    "ratio": null,
-    "events7": 24,
+    "ratio": 3.6,
+    "events7": 39,
     "series": [
-     9,
      2,
      1,
      0,
@@ -1058,13 +1057,14 @@
      1,
      6,
      0,
-     0
+     0,
+     17
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -2.63,
+    "tone7": -2.54,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Greenland%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 20,
+   "score": 32,
    "band": 2,
    "watch": []
   },
@@ -1085,12 +1085,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 43.0,
+    "v7": 24.0,
     "base": 27.4,
-    "ratio": 1.57,
-    "events7": 189,
+    "ratio": 0.88,
+    "events7": 167,
     "series": [
-     96,
      70,
      7,
      33,
@@ -1120,14 +1119,15 @@
      43,
      24,
      13,
-     4
+     4,
+     8
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.42,
+    "tone7": -4.32,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Haiti%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 63,
-   "band": 4,
+   "score": 58,
+   "band": 3,
    "watch": []
   },
   "356": {
@@ -1147,12 +1147,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 865.0,
-    "base": 700.0,
-    "ratio": 1.24,
-    "events7": 4703,
+    "v7": 696.4,
+    "base": 704.0,
+    "ratio": 0.99,
+    "events7": 4749,
     "series": [
-     729,
      559,
      415,
      700,
@@ -1182,14 +1181,15 @@
      936,
      865,
      618,
-     566
+     566,
+     605
     ],
     "unit": "conflict and protest events a day",
     "tone7": -5.3,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22India%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 40,
-   "band": 3,
+   "score": 39,
+   "band": 2,
    "watch": []
   },
   "360": {
@@ -1209,12 +1209,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 44.0,
-    "base": 48.0,
-    "ratio": 0.92,
-    "events7": 252,
+    "v7": 42.0,
+    "base": 49.0,
+    "ratio": 0.86,
+    "events7": 229,
     "series": [
-     40,
      32,
      57,
      81,
@@ -1244,10 +1243,11 @@
      42,
      44,
      15,
-     8
+     8,
+     21
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.5,
+    "tone7": -4.3,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Indonesia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 30,
@@ -1272,11 +1272,10 @@
    },
    "news": {
     "v7": 244.0,
-    "base": 280.9,
-    "ratio": 0.87,
-    "events7": 1424,
+    "base": 276.9,
+    "ratio": 0.88,
+    "events7": 1607,
     "series": [
-     489,
      280,
      284,
      226,
@@ -1306,10 +1305,11 @@
      244,
      284,
      171,
-     265
+     265,
+     356
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.18,
+    "tone7": -5.26,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Iran%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 72,
@@ -1335,12 +1335,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 45.4,
-    "base": 47.0,
-    "ratio": 0.97,
-    "events7": 313,
+    "v7": 61.0,
+    "base": 44.0,
+    "ratio": 1.39,
+    "events7": 408,
     "series": [
-     134,
      60,
      46,
      47,
@@ -1370,14 +1369,15 @@
      68,
      61,
      22,
-     42
+     42,
+     107
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.2,
+    "tone7": -4.37,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Iraq%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 60,
-   "band": 3,
+   "score": 63,
+   "band": 4,
    "watch": []
   },
   "376": {
@@ -1397,12 +1397,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 762.1,
+    "v7": 767.0,
     "base": 642.4,
     "ratio": 1.19,
-    "events7": 4326,
+    "events7": 4687,
     "series": [
-     652,
      478,
      642,
      666,
@@ -1432,10 +1431,11 @@
      776,
      767,
      537,
-     867
+     867,
+     809
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.52,
+    "tone7": -5.62,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Israel%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 53,
@@ -1459,12 +1459,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 85.0,
-    "base": 69.0,
-    "ratio": 1.23,
-    "events7": 457,
+    "v7": 67.0,
+    "base": 69.7,
+    "ratio": 0.96,
+    "events7": 440,
     "series": [
-     64,
      42,
      34,
      50,
@@ -1494,13 +1493,14 @@
      67,
      85,
      35,
-     49
+     49,
+     57
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.27,
+    "tone7": -3.03,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Japan%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 16,
+   "score": 14,
    "band": 1,
    "watch": []
   },
@@ -1524,9 +1524,8 @@
     "v7": 36.0,
     "base": 26.0,
     "ratio": 1.38,
-    "events7": 276,
+    "events7": 290,
     "series": [
-     12,
      26,
      11,
      21,
@@ -1556,10 +1555,11 @@
      15,
      36,
      21,
-     126
+     126,
+     33
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -6.8,
+    "tone7": -7.28,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=Amman+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 50,
@@ -1583,12 +1583,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 63.0,
+    "v7": 60.9,
     "base": 53.5,
-    "ratio": 1.18,
-    "events7": 423,
+    "ratio": 1.14,
+    "events7": 438,
     "series": [
-     16,
      26,
      39,
      48,
@@ -1618,13 +1617,14 @@
      87,
      107,
      51,
-     37
+     37,
+     55
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.92,
+    "tone7": -5.68,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Kenya%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 49,
+   "score": 48,
    "band": 3,
    "watch": []
   },
@@ -1645,12 +1645,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 13.0,
+    "v7": 12.3,
     "base": 17.2,
-    "ratio": 0.76,
-    "events7": 111,
+    "ratio": 0.71,
+    "events7": 95,
     "series": [
-     4,
      13,
      9,
      8,
@@ -1680,13 +1679,14 @@
      13,
      17,
      12,
-     2
+     2,
+     11
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.83,
+    "tone7": -3.53,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22North+Korea%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 56,
+   "score": 55,
    "band": 3,
    "watch": []
   },
@@ -1707,12 +1707,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 39.8,
-    "base": 39.8,
-    "ratio": 1.0,
-    "events7": 246,
+    "v7": 41.0,
+    "base": 35.4,
+    "ratio": 1.16,
+    "events7": 280,
     "series": [
-     31,
      17,
      24,
      30,
@@ -1742,13 +1741,14 @@
      41,
      48,
      39,
-     31
+     31,
+     55
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -2.05,
+    "tone7": -2.16,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22South+Korea%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 11,
+   "score": 12,
    "band": 1,
    "watch": []
   },
@@ -1772,9 +1772,8 @@
     "v7": 5.0,
     "base": 15.8,
     "ratio": 0.32,
-    "events7": 71,
+    "events7": 55,
     "series": [
-     24,
      10,
      6,
      8,
@@ -1804,14 +1803,15 @@
      22,
      2,
      4,
-     5
+     5,
+     10
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.97,
+    "tone7": -4.68,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Kuwait%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 40,
-   "band": 3,
+   "band": 2,
    "watch": []
   },
   "422": {
@@ -1834,9 +1834,8 @@
     "v7": 89.0,
     "base": 67.7,
     "ratio": 1.32,
-    "events7": 544,
+    "events7": 669,
     "series": [
-     31,
      30,
      43,
      39,
@@ -1866,10 +1865,11 @@
      64,
      76,
      70,
-     121
+     121,
+     189
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -6.07,
+    "tone7": -5.95,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Lebanon%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 66,
@@ -1893,12 +1893,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 8.0,
+    "v7": 10.5,
     "base": 19.2,
-    "ratio": 0.42,
-    "events7": 47,
+    "ratio": 0.55,
+    "events7": 68,
     "series": [
-     19,
      8,
      58,
      131,
@@ -1928,13 +1927,14 @@
      8,
      11,
      3,
-     12
+     12,
+     24
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.94,
+    "tone7": -5.34,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Libya%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 56,
+   "score": 58,
    "band": 3,
    "watch": []
   },
@@ -1955,12 +1955,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 3.0,
+    "v7": 7.0,
     "base": 4.0,
-    "ratio": 0.74,
-    "events7": 31,
+    "ratio": 1.73,
+    "events7": 41,
     "series": [
-     2,
      2,
      11,
      6,
@@ -1990,13 +1989,14 @@
      14,
      7,
      0,
-     3
+     3,
+     10
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.68,
+    "tone7": -3.86,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mali%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 52,
+   "score": 58,
    "band": 3,
    "watch": []
   },
@@ -2012,12 +2012,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 66.4,
-    "base": 110.0,
-    "ratio": 0.6,
-    "events7": 469,
+    "v7": 79.6,
+    "base": 100.0,
+    "ratio": 0.8,
+    "events7": 519,
     "series": [
-     163,
      123,
      115,
      165,
@@ -2047,13 +2046,14 @@
      110,
      104,
      66,
-     59
+     59,
+     86
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.0,
+    "tone7": -4.89,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mexico%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 45,
+   "score": 46,
    "band": 3,
    "watch": [
     "33 new US sanctions designations in 30 days"
@@ -2076,12 +2076,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 1.0,
+    "v7": 4.0,
     "base": 2.7,
     "ratio": null,
-    "events7": 18,
+    "events7": 24,
     "series": [
-     4,
      3,
      3,
      4,
@@ -2111,13 +2110,14 @@
      1,
      4,
      0,
-     0
+     0,
+     6
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.93,
+    "tone7": -3.87,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Moldova%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 22,
+   "score": 25,
    "band": 2,
    "watch": []
   },
@@ -2138,12 +2138,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 11.7,
-    "base": 9.1,
-    "ratio": 1.29,
-    "events7": 69,
+    "v7": 8.0,
+    "base": 9.6,
+    "ratio": 0.83,
+    "events7": 53,
     "series": [
-     14,
      12,
      7,
      15,
@@ -2173,14 +2172,15 @@
      8,
      12,
      4,
-     1
+     1,
+     7
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.41,
+    "tone7": -3.74,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Oman%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 42,
-   "band": 3,
+   "score": 40,
+   "band": 2,
    "watch": []
   },
   "562": {
@@ -2200,12 +2200,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 12.9,
+    "v7": 15.0,
     "base": 9.4,
-    "ratio": 1.36,
-    "events7": 79,
+    "ratio": 1.59,
+    "events7": 125,
     "series": [
-     16,
      14,
      23,
      11,
@@ -2235,14 +2234,15 @@
      15,
      17,
      9,
-     16
+     16,
+     51
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.82,
+    "tone7": -4.45,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Niger%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 59,
-   "band": 3,
+   "score": 60,
+   "band": 4,
    "watch": []
   },
   "566": {
@@ -2265,9 +2265,8 @@
     "v7": 310.7,
     "base": 346.0,
     "ratio": 0.9,
-    "events7": 1975,
+    "events7": 2063,
     "series": [
-     148,
      235,
      250,
      365,
@@ -2297,13 +2296,14 @@
      389,
      302,
      244,
-     286
+     286,
+     389
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.11,
+    "tone7": -3.91,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Nigeria%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 50,
+   "score": 49,
    "band": 3,
    "watch": []
   },
@@ -2325,11 +2325,10 @@
    },
    "news": {
     "v7": 225.2,
-    "base": 240.0,
-    "ratio": 0.94,
-    "events7": 1371,
+    "base": 230.4,
+    "ratio": 0.98,
+    "events7": 1459,
     "series": [
-     230,
      177,
      183,
      194,
@@ -2359,10 +2358,11 @@
      277,
      146,
      157,
-     202
+     202,
+     234
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.7,
+    "tone7": -5.74,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Pakistan%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 52,
@@ -2387,11 +2387,10 @@
    },
    "news": {
     "v7": 10.5,
-    "base": 7.7,
-    "ratio": 1.37,
-    "events7": 72,
+    "base": 7.0,
+    "ratio": 1.51,
+    "events7": 76,
     "series": [
-     38,
      4,
      4,
      7,
@@ -2421,13 +2420,14 @@
      13,
      19,
      20,
-     2
+     2,
+     7
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -6.32,
+    "tone7": -7.03,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Peru%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 31,
+   "score": 33,
    "band": 2,
    "watch": []
   },
@@ -2439,7 +2439,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.phl.html"
    },
    "uk": {
-    "updated": "2026-07-15",
+    "updated": "2026-12-21",
     "url": "https://www.gov.uk/foreign-travel-advice/philippines"
    },
    "hazards": [],
@@ -2448,12 +2448,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 154.2,
+    "v7": 142.0,
     "base": 107.0,
-    "ratio": 1.44,
-    "events7": 1234,
+    "ratio": 1.33,
+    "events7": 1278,
     "series": [
-     62,
      54,
      55,
      84,
@@ -2483,13 +2482,14 @@
      411,
      282,
      114,
-     96
+     96,
+     142
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.57,
+    "tone7": -4.41,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Philippines%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 36,
+   "score": 35,
    "band": 2,
    "watch": []
   },
@@ -2511,11 +2511,10 @@
    },
    "news": {
     "v7": 22.0,
-    "base": 42.2,
-    "ratio": 0.52,
-    "events7": 141,
+    "base": 50.4,
+    "ratio": 0.44,
+    "events7": 172,
     "series": [
-     314,
      128,
      62,
      85,
@@ -2545,13 +2544,14 @@
      22,
      19,
      26,
-     12
+     12,
+     63
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.88,
+    "tone7": -4.1,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Poland%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 12,
+   "score": 13,
    "band": 1,
    "watch": []
   },
@@ -2573,11 +2573,10 @@
    },
    "news": {
     "v7": 9.0,
-    "base": 13.9,
-    "ratio": 0.65,
-    "events7": 50,
+    "base": 13.1,
+    "ratio": 0.69,
+    "events7": 52,
     "series": [
-     2,
      16,
      7,
      20,
@@ -2607,10 +2606,11 @@
      13,
      9,
      6,
-     4
+     4,
+     6
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -1.88,
+    "tone7": -1.69,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Qatar%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 37,
@@ -2634,12 +2634,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 23.0,
+    "v7": 28.1,
     "base": 12.1,
-    "ratio": 1.9,
-    "events7": 210,
+    "ratio": 2.32,
+    "events7": 237,
     "series": [
-     12,
      12,
      4,
      17,
@@ -2669,15 +2668,18 @@
      23,
      18,
      80,
-     49
+     49,
+     37
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.9,
+    "tone7": -4.13,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Romania%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 18,
-   "band": 1,
-   "watch": []
+   "score": 21,
+   "band": 2,
+   "watch": [
+    "Conflict and protest events are running at 2.32× their recent average"
+   ]
   },
   "643": {
    "us": {
@@ -2696,12 +2698,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 352.0,
-    "base": 453.0,
-    "ratio": 0.78,
-    "events7": 1947,
+    "v7": 333.4,
+    "base": 408.7,
+    "ratio": 0.82,
+    "events7": 1980,
     "series": [
-     657,
      461,
      306,
      646,
@@ -2731,10 +2732,11 @@
      352,
      406,
      230,
-     234
+     234,
+     266
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.64,
+    "tone7": -4.72,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Russia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 67,
@@ -2758,12 +2760,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 68.4,
+    "v7": 83.0,
     "base": 107.1,
-    "ratio": 0.64,
-    "events7": 503,
+    "ratio": 0.77,
+    "events7": 595,
     "series": [
-     168,
      77,
      66,
      64,
@@ -2793,13 +2794,14 @@
      141,
      49,
      68,
-     83
+     83,
+     133
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.48,
+    "tone7": -4.68,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Saudi+Arabia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 46,
+   "score": 47,
    "band": 3,
    "watch": []
   },
@@ -2823,9 +2825,8 @@
     "v7": 12.9,
     "base": 8.1,
     "ratio": 1.59,
-    "events7": 89,
+    "events7": 95,
     "series": [
-     12,
      1,
      3,
      3,
@@ -2855,13 +2856,14 @@
      7,
      6,
      5,
-     26
+     26,
+     32
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.48,
+    "tone7": -5.59,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Serbia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 31,
+   "score": 32,
    "band": 2,
    "watch": []
   },
@@ -2882,12 +2884,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 44.0,
-    "base": 39.8,
-    "ratio": 1.11,
-    "events7": 266,
+    "v7": 54.0,
+    "base": 36.0,
+    "ratio": 1.5,
+    "events7": 332,
     "series": [
-     12,
      30,
      45,
      35,
@@ -2917,13 +2918,14 @@
      24,
      44,
      72,
-     54
+     54,
+     78
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.19,
+    "tone7": -4.61,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Somalia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 60,
+   "score": 63,
    "band": 4,
    "watch": []
   },
@@ -2944,12 +2946,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 105.4,
+    "v7": 112.0,
     "base": 141.5,
-    "ratio": 0.75,
-    "events7": 587,
+    "ratio": 0.79,
+    "events7": 632,
     "series": [
-     388,
      105,
      52,
      202,
@@ -2979,10 +2980,11 @@
      92,
      129,
      33,
-     53
+     53,
+     112
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.52,
+    "tone7": -5.41,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22South+Africa%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 34,
@@ -3006,12 +3008,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 14.2,
+    "v7": 14.0,
     "base": 8.1,
-    "ratio": 1.75,
-    "events7": 80,
+    "ratio": 1.74,
+    "events7": 74,
     "series": [
-     4,
      3,
      27,
      32,
@@ -3041,13 +3042,14 @@
      21,
      27,
      2,
-     0
+     0,
+     3
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.29,
+    "tone7": -5.3,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22South+Sudan%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 61,
+   "score": 62,
    "band": 4,
    "watch": []
   },
@@ -3071,9 +3073,8 @@
     "v7": 48.0,
     "base": 41.0,
     "ratio": 1.17,
-    "events7": 295,
+    "events7": 337,
     "series": [
-     26,
      38,
      58,
      72,
@@ -3103,10 +3104,11 @@
      35,
      43,
      70,
-     23
+     23,
+     79
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.38,
+    "tone7": -5.56,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Sudan%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 63,
@@ -3133,9 +3135,8 @@
     "v7": 56.0,
     "base": 75.8,
     "ratio": 0.74,
-    "events7": 476,
+    "events7": 487,
     "series": [
-     26,
      22,
      46,
      74,
@@ -3165,10 +3166,11 @@
      129,
      83,
      42,
-     56
+     56,
+     42
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.44,
+    "tone7": -5.4,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Syria%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 62,
@@ -3195,9 +3197,8 @@
     "v7": 20.0,
     "base": 20.2,
     "ratio": 0.99,
-    "events7": 121,
+    "events7": 158,
     "series": [
-     57,
      14,
      10,
      10,
@@ -3227,13 +3228,14 @@
      41,
      20,
      8,
-     20
+     20,
+     46
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.12,
+    "tone7": -3.83,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=UAE+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 49,
+   "score": 50,
    "band": 3,
    "watch": [
     "23 new US sanctions designations in 30 days"
@@ -3264,12 +3266,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 39.0,
+    "v7": 45.4,
     "base": 57.0,
-    "ratio": 0.68,
-    "events7": 238,
+    "ratio": 0.8,
+    "events7": 304,
     "series": [
-     57,
      30,
      56,
      71,
@@ -3299,13 +3300,14 @@
      48,
      39,
      19,
-     21
+     21,
+     80
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.88,
+    "tone7": -4.29,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=Turkey+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 39,
+   "score": 40,
    "band": 2,
    "watch": [
     "Orange alert: earthquake (19 Dec)"
@@ -3328,12 +3330,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 203.2,
-    "base": 273.9,
-    "ratio": 0.74,
-    "events7": 1340,
+    "v7": 255.0,
+    "base": 270.8,
+    "ratio": 0.94,
+    "events7": 1489,
     "series": [
-     496,
      290,
      219,
      505,
@@ -3363,13 +3364,14 @@
      269,
      273,
      203,
-     166
+     166,
+     255
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.98,
+    "tone7": -5.19,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Ukraine%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 66,
+   "score": 67,
    "band": 4,
    "watch": []
   },
@@ -3390,12 +3392,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 26.8,
-    "base": 28.8,
-    "ratio": 0.93,
-    "events7": 173,
+    "v7": 26.0,
+    "base": 27.3,
+    "ratio": 0.95,
+    "events7": 181,
     "series": [
-     38,
      22,
      22,
      30,
@@ -3425,10 +3426,11 @@
      26,
      33,
      13,
-     15
+     15,
+     25
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.84,
+    "tone7": -3.61,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Egypt%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 28,
@@ -3449,12 +3451,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 700.1,
+    "v7": 699.0,
     "base": 711.0,
     "ratio": 0.98,
-    "events7": 3627,
+    "events7": 3798,
     "series": [
-     1080,
      505,
      429,
      619,
@@ -3484,10 +3485,11 @@
      759,
      699,
      304,
-     358
+     358,
+     681
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.18,
+    "tone7": -4.15,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=Britain+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 41,
@@ -3506,11 +3508,10 @@
    },
    "news": {
     "v7": 5496.0,
-    "base": 4285.4,
-    "ratio": 1.28,
-    "events7": 27115,
+    "base": 3812.6,
+    "ratio": 1.44,
+    "events7": 28435,
     "series": [
-     6177,
      3101,
      2009,
      3738,
@@ -3540,13 +3541,14 @@
      5496,
      5635,
      3537,
-     2054
+     2054,
+     3648
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.52,
+    "tone7": -5.56,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22United+States%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 43,
+   "score": 45,
    "band": 3,
    "watch": []
   },
@@ -3570,9 +3572,8 @@
     "v7": 6.0,
     "base": 1.0,
     "ratio": 6.0,
-    "events7": 50,
+    "events7": 53,
     "series": [
-     0,
      10,
      0,
      1,
@@ -3602,13 +3603,14 @@
      14,
      6,
      0,
-     0
+     0,
+     16
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.82,
+    "tone7": -4.26,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Burkina+Faso%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 66,
+   "score": 65,
    "band": 4,
    "watch": []
   },
@@ -3632,9 +3634,8 @@
     "v7": 90.9,
     "base": 38.4,
     "ratio": 2.37,
-    "events7": 427,
+    "events7": 465,
     "series": [
-     36,
      14,
      5,
      17,
@@ -3664,10 +3665,11 @@
      92,
      62,
      90,
-     16
+     16,
+     57
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.66,
+    "tone7": -5.73,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Venezuela%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 56,
@@ -3696,9 +3698,8 @@
     "v7": 67.4,
     "base": 88.0,
     "ratio": 0.77,
-    "events7": 368,
+    "events7": 391,
     "series": [
-     110,
      50,
      48,
      51,
@@ -3728,13 +3729,14 @@
      62,
      34,
      67,
-     50
+     50,
+     69
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.66,
+    "tone7": -5.5,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Yemen%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 64,
+   "score": 63,
    "band": 4,
    "watch": []
   },
@@ -3755,12 +3757,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 31.4,
-    "base": 74.2,
-    "ratio": 0.42,
-    "events7": 212,
+    "v7": 33.0,
+    "base": 69.7,
+    "ratio": 0.47,
+    "events7": 274,
     "series": [
-     50,
      18,
      43,
      63,
@@ -3790,10 +3791,11 @@
      65,
      33,
      40,
-     17
+     17,
+     76
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.45,
+    "tone7": -5.78,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Afghanistan%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 61,
@@ -3817,12 +3819,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 116.5,
-    "base": 124.0,
-    "ratio": 0.94,
-    "events7": 839,
+    "v7": 127.4,
+    "base": 121.5,
+    "ratio": 1.05,
+    "events7": 909,
     "series": [
-     93,
      120,
      121,
      130,
@@ -3852,10 +3853,11 @@
      91,
      113,
      187,
-     208
+     208,
+     144
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -6.58,
+    "tone7": -6.78,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Bangladesh%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 36,
@@ -3879,12 +3881,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 32.0,
+    "v7": 40.0,
     "base": 32.0,
-    "ratio": 1.0,
-    "events7": 187,
+    "ratio": 1.25,
+    "events7": 221,
     "series": [
-     50,
      37,
      16,
      24,
@@ -3914,13 +3915,14 @@
      40,
      32,
      13,
-     28
+     28,
+     45
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.31,
+    "tone7": -3.63,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Brazil%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 27,
+   "score": 30,
    "band": 2,
    "watch": []
   },
@@ -3941,12 +3943,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 7.1,
-    "base": 15.2,
-    "ratio": 0.47,
-    "events7": 72,
+    "v7": 13.0,
+    "base": 14.0,
+    "ratio": 0.93,
+    "events7": 87,
     "series": [
-     7,
      3,
      15,
      8,
@@ -3976,13 +3977,14 @@
      13,
      23,
      7,
-     6
+     6,
+     19
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -2.26,
+    "tone7": -2.4,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Argentina%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 7,
+   "score": 9,
    "band": 1,
    "watch": []
   },
@@ -3994,7 +3996,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.aus.html"
    },
    "uk": {
-    "updated": "2026-12-04",
+    "updated": "2026-12-21",
     "url": "https://www.gov.uk/foreign-travel-advice/australia"
    },
    "hazards": [],
@@ -4003,12 +4005,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 299.0,
+    "v7": 218.0,
     "base": 308.6,
-    "ratio": 0.97,
-    "events7": 1638,
+    "ratio": 0.71,
+    "events7": 1666,
     "series": [
-     278,
      142,
      125,
      315,
@@ -4038,13 +4039,14 @@
      443,
      363,
      99,
-     144
+     144,
+     218
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.3,
+    "tone7": -4.16,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Australia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 20,
+   "score": 19,
    "band": 1,
    "watch": []
   },
@@ -4065,12 +4067,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 55.0,
-    "base": 59.6,
-    "ratio": 0.92,
-    "events7": 317,
+    "v7": 48.9,
+    "base": 58.2,
+    "ratio": 0.84,
+    "events7": 321,
     "series": [
-     74,
      67,
      48,
      89,
@@ -4100,13 +4101,14 @@
      65,
      55,
      37,
-     36
+     36,
+     41
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.78,
+    "tone7": -3.79,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Italy%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 30,
+   "score": 29,
    "band": 2,
    "watch": []
   },
@@ -4127,12 +4129,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 39.0,
-    "base": 69.2,
-    "ratio": 0.56,
-    "events7": 277,
+    "v7": 59.7,
+    "base": 67.0,
+    "ratio": 0.89,
+    "events7": 324,
     "series": [
-     84,
      42,
      33,
      67,
@@ -4162,13 +4163,14 @@
      71,
      39,
      27,
-     23
+     23,
+     69
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.76,
+    "tone7": -4.05,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Spain%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 29,
+   "score": 30,
    "band": 2,
    "watch": []
   },
@@ -4192,9 +4194,8 @@
     "v7": 37.8,
     "base": 39.4,
     "ratio": 0.96,
-    "events7": 206,
+    "events7": 199,
     "series": [
-     26,
      50,
      26,
      46,
@@ -4224,10 +4225,11 @@
      26,
      42,
      37,
+     17,
      17
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.84,
+    "tone7": -4.89,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Netherlands%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 30,
@@ -4251,12 +4253,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 27.9,
-    "base": 26.6,
-    "ratio": 1.05,
-    "events7": 141,
+    "v7": 24.0,
+    "base": 28.3,
+    "ratio": 0.85,
+    "events7": 135,
     "series": [
-     24,
      28,
      26,
      37,
@@ -4286,13 +4287,14 @@
      24,
      28,
      2,
-     12
+     12,
+     20
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.36,
+    "tone7": -3.96,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Belgium%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 29,
+   "score": 28,
    "band": 2,
    "watch": []
   },
@@ -4313,12 +4315,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 14.2,
+    "v7": 13.0,
     "base": 15.0,
-    "ratio": 0.94,
-    "events7": 93,
+    "ratio": 0.87,
+    "events7": 95,
     "series": [
-     21,
      17,
      14,
      6,
@@ -4348,10 +4349,11 @@
      13,
      22,
      12,
-     7
+     7,
+     11
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.6,
+    "tone7": -3.86,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Sweden%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 26,
@@ -4375,12 +4377,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 18.9,
-    "base": 14.1,
-    "ratio": 1.33,
-    "events7": 113,
+    "v7": 19.0,
+    "base": 16.2,
+    "ratio": 1.18,
+    "events7": 125,
     "series": [
-     24,
      12,
      7,
      8,
@@ -4410,10 +4411,11 @@
      20,
      17,
      18,
-     19
+     19,
+     24
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -2.29,
+    "tone7": -2.67,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Norway%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 11,
@@ -4440,9 +4442,8 @@
     "v7": 8.2,
     "base": 14.0,
     "ratio": 0.59,
-    "events7": 86,
+    "events7": 91,
     "series": [
-     14,
      65,
      111,
      102,
@@ -4472,10 +4473,11 @@
      41,
      16,
      3,
-     8
+     8,
+     7
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -2.48,
+    "tone7": -2.39,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Finland%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 8,
@@ -4502,9 +4504,8 @@
     "v7": 12.0,
     "base": 11.0,
     "ratio": 1.09,
-    "events7": 84,
+    "events7": 95,
     "series": [
-     86,
      43,
      21,
      26,
@@ -4534,10 +4535,11 @@
      15,
      12,
      9,
-     6
+     6,
+     27
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -2.78,
+    "tone7": -2.87,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Denmark%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 25,
@@ -4561,12 +4563,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 22.0,
+    "v7": 27.0,
     "base": 25.3,
-    "ratio": 0.87,
-    "events7": 147,
+    "ratio": 1.07,
+    "events7": 161,
     "series": [
-     12,
      11,
      18,
      29,
@@ -4596,13 +4597,14 @@
      20,
      27,
      12,
-     4
+     4,
+     28
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.9,
+    "tone7": -5.17,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Greece%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 16,
+   "score": 18,
    "band": 1,
    "watch": []
   },
@@ -4623,12 +4625,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 7.0,
-    "base": 7.0,
-    "ratio": 1.0,
-    "events7": 42,
+    "v7": 5.0,
+    "base": 9.0,
+    "ratio": 0.56,
+    "events7": 40,
     "series": [
-     12,
      1,
      3,
      7,
@@ -4658,13 +4659,14 @@
      7,
      3,
      3,
-     0
+     0,
+     5
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -2.23,
+    "tone7": -1.83,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Hungary%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 7,
+   "score": 5,
    "band": 1,
    "watch": []
   },
@@ -4685,12 +4687,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 3.5,
+    "v7": 6.1,
     "base": 5.0,
-    "ratio": 0.7,
-    "events7": 31,
+    "ratio": 1.23,
+    "events7": 39,
     "series": [
-     33,
      8,
      9,
      7,
@@ -4720,13 +4721,14 @@
      3,
      10,
      6,
-     3
+     3,
+     10
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -2.57,
+    "tone7": -2.91,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Czechia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 6,
+   "score": 9,
    "band": 1,
    "watch": []
   },
@@ -4748,11 +4750,10 @@
    },
    "news": {
     "v7": 5.2,
-    "base": 13.0,
+    "base": 13.1,
     "ratio": 0.4,
-    "events7": 44,
+    "events7": 46,
     "series": [
-     21,
      16,
      3,
      22,
@@ -4782,13 +4783,14 @@
      14,
      7,
      2,
-     5
+     5,
+     11
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.45,
+    "tone7": -5.13,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Austria%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 11,
+   "score": 10,
    "band": 1,
    "watch": []
   },
@@ -4809,12 +4811,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 15.7,
+    "v7": 21.1,
     "base": 27.0,
-    "ratio": 0.58,
-    "events7": 117,
+    "ratio": 0.78,
+    "events7": 129,
     "series": [
-     40,
      39,
      16,
      25,
@@ -4844,13 +4845,14 @@
      38,
      32,
      4,
-     8
+     8,
+     22
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -2.4,
+    "tone7": -2.46,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Switzerland%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 9,
+   "score": 10,
    "band": 1,
    "watch": []
   },
@@ -4872,11 +4874,10 @@
    },
    "news": {
     "v7": 21.0,
-    "base": 15.3,
-    "ratio": 1.37,
-    "events7": 146,
+    "base": 15.0,
+    "ratio": 1.4,
+    "events7": 140,
     "series": [
-     21,
      27,
      42,
      20,
@@ -4906,13 +4907,14 @@
      37,
      19,
      10,
-     21
+     21,
+     2
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -2.59,
+    "tone7": -3.34,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Portugal%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 12,
+   "score": 14,
    "band": 1,
    "watch": []
   },
@@ -4933,12 +4935,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 153.0,
-    "base": 107.0,
-    "ratio": 1.43,
-    "events7": 707,
+    "v7": 128.0,
+    "base": 109.1,
+    "ratio": 1.17,
+    "events7": 737,
     "series": [
-     96,
      60,
      69,
      124,
@@ -4968,13 +4969,14 @@
      153,
      122,
      60,
-     41
+     41,
+     128
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.87,
+    "tone7": -3.92,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Ireland%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 20,
+   "score": 18,
    "band": 1,
    "watch": []
   },
@@ -4995,12 +4997,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 6.3,
-    "base": 12.7,
-    "ratio": 0.5,
+    "v7": 6.0,
+    "base": 10.0,
+    "ratio": 0.6,
     "events7": 52,
     "series": [
-     4,
      2,
      19,
      19,
@@ -5030,13 +5031,14 @@
      6,
      11,
      5,
-     8
+     8,
+     4
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.01,
+    "tone7": -4.62,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Lithuania%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 9,
+   "score": 10,
    "band": 1,
    "watch": []
   },
@@ -5057,12 +5059,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 6.3,
-    "base": 5.1,
-    "ratio": 1.25,
-    "events7": 39,
+    "v7": 5.0,
+    "base": 6.3,
+    "ratio": 0.79,
+    "events7": 40,
     "series": [
-     12,
      14,
      1,
      1,
@@ -5092,13 +5093,14 @@
      9,
      8,
      1,
-     0
+     0,
+     5
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.11,
+    "tone7": -5.42,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Latvia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 12,
+   "score": 11,
    "band": 1,
    "watch": []
   },
@@ -5120,11 +5122,10 @@
    },
    "news": {
     "v7": 6.1,
-    "base": 17.2,
-    "ratio": 0.36,
-    "events7": 54,
+    "base": 18.0,
+    "ratio": 0.34,
+    "events7": 51,
     "series": [
-     38,
      26,
      10,
      14,
@@ -5154,10 +5155,11 @@
      6,
      6,
      6,
-     12
+     12,
+     13
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.83,
+    "tone7": -4.58,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Estonia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 10,
@@ -5181,12 +5183,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 13.3,
+    "v7": 18.0,
     "base": 15.3,
-    "ratio": 0.87,
-    "events7": 119,
+    "ratio": 1.18,
+    "events7": 143,
     "series": [
-     38,
      11,
      6,
      23,
@@ -5216,13 +5217,14 @@
      30,
      18,
      13,
-     4
+     4,
+     31
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.8,
+    "tone7": -3.89,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Armenia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 26,
+   "score": 28,
    "band": 2,
    "watch": []
   },
@@ -5244,11 +5246,10 @@
    },
    "news": {
     "v7": 28.6,
-    "base": 21.2,
-    "ratio": 1.35,
-    "events7": 194,
+    "base": 17.3,
+    "ratio": 1.65,
+    "events7": 208,
     "series": [
-     55,
      14,
      6,
      30,
@@ -5278,13 +5279,14 @@
      37,
      50,
      28,
-     18
+     18,
+     23
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.15,
+    "tone7": -3.75,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Azerbaijan%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 44,
+   "score": 46,
    "band": 3,
    "watch": []
   },
@@ -5305,12 +5307,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 1.0,
+    "v7": 1.7,
     "base": 1.6,
     "ratio": null,
-    "events7": 20,
+    "events7": 23,
     "series": [
-     0,
      0,
      0,
      4,
@@ -5340,13 +5341,14 @@
      12,
      1,
      1,
-     0
+     0,
+     3
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -0.21,
+    "tone7": -0.5,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Kazakhstan%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 0,
+   "score": 1,
    "band": 1,
    "watch": []
   },
@@ -5367,12 +5369,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 66.3,
+    "v7": 68.0,
     "base": 41.0,
-    "ratio": 1.62,
-    "events7": 357,
+    "ratio": 1.66,
+    "events7": 410,
     "series": [
-     26,
      33,
      19,
      47,
@@ -5402,10 +5403,11 @@
      73,
      63,
      85,
-     71
+     71,
+     68
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.95,
+    "tone7": -4.85,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Sri+Lanka%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 35,
@@ -5434,7 +5436,6 @@
     "ratio": 1.68,
     "events7": 229,
     "series": [
-     16,
      6,
      22,
      27,
@@ -5464,13 +5465,14 @@
      65,
      47,
      25,
+     16,
      16
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.27,
+    "tone7": -4.0,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Nepal%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 32,
+   "score": 31,
    "band": 2,
    "watch": []
   },
@@ -5494,9 +5496,8 @@
     "v7": 29.6,
     "base": 34.8,
     "ratio": 0.85,
-    "events7": 169,
+    "events7": 186,
     "series": [
-     0,
      14,
      17,
      36,
@@ -5526,10 +5527,11 @@
      19,
      47,
      29,
-     16
+     16,
+     37
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.06,
+    "tone7": -5.15,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Thailand%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 15,
@@ -5553,12 +5555,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 25.0,
+    "v7": 19.4,
     "base": 27.3,
-    "ratio": 0.92,
-    "events7": 154,
+    "ratio": 0.71,
+    "events7": 148,
     "series": [
-     24,
      27,
      31,
      27,
@@ -5588,10 +5589,11 @@
      25,
      39,
      19,
+     15,
      15
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -2.35,
+    "tone7": -2.4,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Vietnam%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 10,
@@ -5615,12 +5617,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 30.4,
-    "base": 45.5,
-    "ratio": 0.67,
-    "events7": 189,
+    "v7": 42.0,
+    "base": 43.5,
+    "ratio": 0.97,
+    "events7": 222,
     "series": [
-     45,
      17,
      20,
      56,
@@ -5650,10 +5651,11 @@
      54,
      42,
      9,
-     15
+     15,
+     48
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.71,
+    "tone7": -3.24,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Malaysia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 13,
@@ -5678,11 +5680,10 @@
    },
    "news": {
     "v7": 60.0,
-    "base": 33.5,
-    "ratio": 1.79,
-    "events7": 316,
+    "base": 37.8,
+    "ratio": 1.59,
+    "events7": 303,
     "series": [
-     31,
      22,
      30,
      47,
@@ -5712,13 +5713,14 @@
      60,
      68,
      32,
-     20
+     20,
+     21
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.52,
+    "tone7": -3.84,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22New+Zealand%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 19,
+   "score": 18,
    "band": 1,
    "watch": []
   },
@@ -5742,9 +5744,8 @@
     "v7": 12.9,
     "base": 13.0,
     "ratio": 0.99,
-    "events7": 95,
+    "events7": 97,
     "series": [
-     4,
      5,
      0,
      3,
@@ -5774,10 +5775,11 @@
      28,
      22,
      15,
-     11
+     11,
+     8
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.17,
+    "tone7": -5.6,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Chile%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 28,
@@ -5801,12 +5803,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 1.6,
+    "v7": 3.0,
     "base": 5.1,
-    "ratio": null,
-    "events7": 19,
+    "ratio": 0.59,
+    "events7": 33,
     "series": [
-     0,
      6,
      0,
      4,
@@ -5836,13 +5837,14 @@
      0,
      6,
      1,
-     3
+     3,
+     15
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.07,
+    "tone7": -4.57,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Bolivia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 21,
+   "score": 23,
    "band": 2,
    "watch": []
   },
@@ -5863,12 +5865,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 3.0,
+    "v7": 4.0,
     "base": 5.8,
     "ratio": null,
-    "events7": 16,
+    "events7": 27,
     "series": [
-     0,
      6,
      1,
      3,
@@ -5898,10 +5899,11 @@
      4,
      3,
      0,
-     0
+     0,
+     11
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.06,
+    "tone7": -3.5,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Algeria%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 22,
@@ -5925,12 +5927,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 9.4,
-    "base": 10.0,
-    "ratio": 0.94,
-    "events7": 54,
+    "v7": 11.0,
+    "base": 9.6,
+    "ratio": 1.15,
+    "events7": 63,
     "series": [
-     50,
      33,
      1,
      13,
@@ -5960,13 +5961,14 @@
      17,
      11,
      3,
-     3
+     3,
+     14
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -1.32,
+    "tone7": -1.64,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Morocco%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 21,
+   "score": 23,
    "band": 2,
    "watch": []
   },
@@ -5990,9 +5992,8 @@
     "v7": 17.5,
     "base": 4.1,
     "ratio": 4.24,
-    "events7": 135,
+    "events7": 147,
     "series": [
-     24,
      15,
      4,
      11,
@@ -6022,13 +6023,14 @@
      54,
      23,
      27,
-     6
+     6,
+     13
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.97,
+    "tone7": -6.25,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Tunisia%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 40,
+   "score": 41,
    "band": 3,
    "watch": [
     "Conflict and protest events are running at 4.24× their recent average"
@@ -6054,9 +6056,8 @@
     "v7": 75.6,
     "base": 49.4,
     "ratio": 1.53,
-    "events7": 486,
+    "events7": 510,
     "series": [
-     52,
      13,
      14,
      49,
@@ -6086,10 +6087,11 @@
      66,
      65,
      75,
-     41
+     41,
+     105
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.49,
+    "tone7": -4.38,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Ghana%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 34,
@@ -6113,12 +6115,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 11.0,
-    "base": 6.9,
-    "ratio": 1.61,
-    "events7": 68,
+    "v7": 9.0,
+    "base": 7.0,
+    "ratio": 1.29,
+    "events7": 70,
     "series": [
-     7,
      1,
      3,
      4,
@@ -6148,13 +6149,14 @@
      14,
      12,
      3,
-     2
+     2,
+     9
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.29,
+    "tone7": -5.89,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Mozambique%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 31,
+   "score": 29,
    "band": 2,
    "watch": []
   },
@@ -6178,9 +6180,8 @@
     "v7": 7.0,
     "base": 6.1,
     "ratio": 1.16,
-    "events7": 52,
+    "events7": 51,
     "series": [
-     12,
      0,
      0,
      11,
@@ -6210,13 +6211,14 @@
      13,
      15,
      2,
-     4
+     4,
+     2
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.06,
+    "tone7": -4.35,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Tanzania%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 24,
+   "score": 26,
    "band": 2,
    "watch": []
   },
@@ -6237,12 +6239,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 11.0,
+    "v7": 12.0,
     "base": 8.1,
-    "ratio": 1.36,
-    "events7": 75,
+    "ratio": 1.48,
+    "events7": 84,
     "series": [
-     7,
      39,
      36,
      21,
@@ -6272,13 +6273,14 @@
      20,
      11,
      6,
-     6
+     6,
+     12
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -7.8,
+    "tone7": -7.13,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Bahrain%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 47,
+   "score": 48,
    "band": 3,
    "watch": []
   },
@@ -6302,9 +6304,8 @@
     "v7": 6.0,
     "base": 10.1,
     "ratio": 0.59,
-    "events7": 33,
+    "events7": 37,
     "series": [
-     12,
      10,
      10,
      5,
@@ -6334,10 +6335,11 @@
      6,
      8,
      3,
-     7
+     7,
+     6
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -4.49,
+    "tone7": -4.38,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Djibouti%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 25,
@@ -6364,9 +6366,8 @@
     "v7": 3.5,
     "base": 1.4,
     "ratio": 2.55,
-    "events7": 36,
+    "events7": 37,
     "series": [
-     0,
      4,
      1,
      0,
@@ -6396,10 +6397,11 @@
      14,
      11,
      3,
-     0
+     0,
+     1
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -5.47,
+    "tone7": -5.72,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Eritrea%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 33,
@@ -6423,12 +6425,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 36.2,
-    "base": 23.2,
-    "ratio": 1.56,
-    "events7": 197,
+    "v7": 42.1,
+    "base": 23.7,
+    "ratio": 1.78,
+    "events7": 233,
     "series": [
-     7,
      14,
      29,
      35,
@@ -6458,13 +6459,14 @@
      56,
      46,
      17,
-     7
+     7,
+     59
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.46,
+    "tone7": -3.53,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Singapore%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 16,
+   "score": 18,
    "band": 1,
    "watch": []
   },
@@ -6485,12 +6487,11 @@
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
    },
    "news": {
-    "v7": 3.5,
+    "v7": 3.0,
     "base": 7.1,
     "ratio": null,
-    "events7": 24,
+    "events7": 21,
     "series": [
-     7,
      7,
      4,
      3,
@@ -6520,7 +6521,8 @@
      3,
      2,
      6,
-     2
+     2,
+     0
     ],
     "unit": "conflict and protest events a day",
     "tone7": -5.2,
@@ -6550,9 +6552,8 @@
     "v7": 4.0,
     "base": 7.0,
     "ratio": null,
-    "events7": 25,
+    "events7": 26,
     "series": [
-     9,
      4,
      7,
      8,
@@ -6582,10 +6583,11 @@
      4,
      8,
      6,
-     0
+     0,
+     3
     ],
     "unit": "conflict and protest events a day",
-    "tone7": -3.25,
+    "tone7": -3.36,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Panama%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
    "score": 22,
@@ -6615,6 +6617,12 @@
   }
  },
  "alerts": [
+  {
+   "date": "2026-12-22",
+   "code": "642",
+   "text": "Reported conflict and protest events in Romania have jumped to 2.32× their recent average.",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Romania%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
+  },
   {
    "date": "2026-12-20",
    "code": "862",
