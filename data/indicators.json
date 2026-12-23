@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T06:37+00:00",
+ "updated": "2026-12-23T14:26+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 28 event files read, signals for 107 countries"
+  "gdelt": "ok: 31 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
@@ -5360,7 +5360,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lka.html"
    },
    "uk": {
-    "updated": "2026-09-21",
+    "updated": "2026-12-23",
     "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka"
    },
    "hazards": [],
