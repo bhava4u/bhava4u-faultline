@@ -1383,9 +1383,9 @@
    "s": "A battleground between Iran-aligned militias and the US.",
    "i": [
     [
-     "Militias versus the state",
+     "Militias and US strikes",
      4,
-     "Trump backed Prime Minister’s efforts to bring all weapons under state control and end oil smuggling, as Baghdad presses armed groups."
+     "A reported US strike on a vehicle in southern Iraq killed three Iranians on 21 December; the IRGC says four Iranians were killed and vows a response, as Kataib Hezbollah supporters rally in Baghdad."
     ],
     [
      "Threats to Iraqi oil",
@@ -1408,6 +1408,14 @@
    ],
    "src": [
     [
+     "Iran International: Three Iranians killed in reported US strike in southern Iraq (21 Dec)",
+     "https://www.iranintl.com/en/202612211687"
+    ],
+    [
+     "Al Jazeera: IRGC says four Iranians killed in Iraq attack, vows response (23 Dec)",
+     "https://aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
+    ],
+    [
      "AND Magazine: Morning Brief, 24 December",
      "https://andmagazine.substack.com/p/morning-brief-24-december-2026"
     ],
@@ -1418,14 +1426,6 @@
     [
      "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
      "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
-    ],
-    [
-     "Straits.live: Hormuz tracker (21 Dec)",
-     "https://straits.live/"
-    ],
-    [
-     "Gulf News: UAE condemns Riyadh attack as Rubio vows to maintain pressure on Iran (10 Dec)",
-     "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
     ]
    ],
    "e": {
@@ -6419,7 +6419,7 @@
     [
      "Red Sea and Gulf of Aden shipping",
      4,
-     "A Saudi-linked vessel was struck and set on fire off Djibouti in the Gulf of Aden on 17–18 December, with several crew missing."
+     "The tanker MT Lilac sank off Djibouti after being struck by a projectile on 16 December, and a Saudi-linked vessel was later set on fire nearby with crew missing."
     ],
     [
      "Ethiopia–Eritrea tensions",
@@ -6433,6 +6433,10 @@
     ]
    ],
    "src": [
+    [
+     "ABC News: Oil tanker sinks off Djibouti after projectile strike (17 Dec)",
+     "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait?id=139085063"
+    ],
     [
      "Gulf News: What UAE residents need to know, incl. tanker attack off Djibouti (18 Dec)",
      "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-18-1.500788105"
@@ -6818,6 +6822,10 @@
     [
      "422",
      "Israel and Lebanon sign a US-brokered framework."
+    ],
+    [
+     "368",
+     "A reported US strike in southern Iraq kills Iranians; the IRGC vows a response."
     ],
     [
      null,
