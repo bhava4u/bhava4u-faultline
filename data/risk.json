@@ -1,5 +1,5 @@
 {
- "assessed": "21 December 2026",
+ "assessed": "25 December 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -809,9 +809,9 @@
      "Marine Le Pen leads a new poll ahead of the 2027 presidential election, while Lecornu’s 2027 budget faces a possible no-confidence vote."
     ],
     [
-     "Cyberattacks",
-     2,
-     "A cyberattack hit France’s blood bank in early November, and Paris has accused Iran of cyber operations."
+     "Iranian cyber threat",
+     3,
+     "President Macron urged Iran to stop hostile acts against France amid claims of Iranian cyberattacks."
     ]
    ],
    "r": "Europe",
@@ -823,6 +823,10 @@
     ]
    ],
    "src": [
+    [
+     "Gulf News: Multiple casualties in tanker attack off Oman; UAE condemns Iran (25 Dec)",
+     "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+    ],
     [
      "Rio Times: Europe Intelligence Brief (10 Dec)",
      "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-10-2026/"
@@ -838,10 +842,6 @@
     [
      "Le JDD: Lecornu replies to LFI attacks on the 2027 budget",
      "https://www.lejdd.fr/politique/de-lescroquerie-a-letat-pur-sebastien-lecornu-repond-aux-attaques-de-lfi-sur-le-budget-181710"
-    ],
-    [
-     "European Interest: Europe news, 11 November",
-     "https://www.europeaninterest.eu/drones-enter-baltic-countries-during-night-of-airstrikes/"
     ]
    ],
    "e": {
@@ -1289,7 +1289,7 @@
   "364": {
    "n": "Iran",
    "l": 5,
-   "s": "At war with the US and Israel since 28 February. Iran struck a record eight tankers in one day on 17–18 December and says it wants a ‘dignified’ end to the war without backing down.",
+   "s": "300 days into the war with the US and Israel. Iran is widening attacks on Gulf shipping while facing power cuts six days a week.",
    "i": [
     [
      "Confrontation with the US Navy",
@@ -1297,36 +1297,36 @@
      "Security council chief Rezaei ordered forces to strike US warships that come close, after the IRGC hit Kuwait’s Ali Al Salem base; Iran faces severe winter power and gas shortages."
     ],
     [
-     "Attacks on shipping",
+     "War on Gulf shipping",
      5,
-     "A bulk carrier and a tanker were struck by projectiles on 20–21 December, and the IRGC claims more tankers hit mines; attacks on vessels since the war began now exceed 200, and Iran has hit a ship loading fuel in southern Iraq."
+     "Iran claims up to 14 vessels hit mines in two days, which the US denies; attacks have spread to Fujairah, Sohar and Basra, and the IMO counts 183 incidents and 30 seafarer casualties in Hormuz since March."
     ],
     [
-     "Economic strain and no deal",
+     "Economic collapse and outreach",
      5,
-     "Rubio says the sides are no closer to ending the conflict; President Pezeshkian says Iran will find alternative export routes, while new US oil sanctions and a cold wave bring energy rationing and sharp price rises."
+     "Iran has announced scheduled power cuts six days a week and is linking its payment system with Russia’s, while Araghchi courts Central Asia; Trump says there is ‘no immediate plan’ for new strikes but warns Iran to ‘behave’."
     ]
    ],
    "src": [
     [
+     "Gulf News: Trump claims US controls Iran’s oil and Hormuz; Iran says three US drones downed (25 Dec)",
+     "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+    ],
+    [
+     "The National: Iran steps up attacks on shipping as year draws to close (24 Dec)",
+     "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+    ],
+    [
+     "Eurasia Review: Iran claims more Hormuz mine strikes amid power cuts (24 Dec)",
+     "https://www.eurasiareview.com/24122026-iran-claims-more-hormuz-mine-strikes-amid-power-cuts-and-russia-banking-push-analysis/"
+    ],
+    [
+     "ABC News: Trump says ‘no immediate’ plans for military action against Iran (23 Dec)",
+     "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
+    ],
+    [
      "Iran International: Live updates (21 Dec)",
      "https://www.iranintl.com/en/liveblog/202612126297"
-    ],
-    [
-     "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
-    ],
-    [
-     "GlobalSecurity: Iran War Day 296 update (20 Dec)",
-     "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
-    ],
-    [
-     "Al Jazeera: Iran war live, eight oil tankers hit in record single-day toll (18 Dec)",
-     "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
-    ],
-    [
-     "Gulf News: Iran releases first footage of naval mines in Hormuz (18 Dec)",
-     "https://gulfnews.com/world/americas/iran-releases-first-footage-of-naval-mines-in-strait-of-hormuz-warns-shipping-1.500788053"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1341,7 +1341,7 @@
     [
      "Base case",
      50,
-     "The dual blockade and mine war grind on: Hormuz stays mostly shut while Washington restrains Israel and indirect talks stall."
+     "The war of attrition continues: Hormuz traffic stays far below normal as Iran widens attacks on Gulf shipping, while Washington holds off new strikes and talks stall."
     ],
     [
      "Downside",
@@ -1388,9 +1388,9 @@
      "Trump backed Prime Minister’s efforts to bring all weapons under state control and end oil smuggling, as Baghdad presses armed groups."
     ],
     [
-     "Gulf war reaches Iraqi ports",
+     "Threats to Iraqi oil",
      4,
-     "Iran hit a ship loading fuel in southern Iraq, the Washington Post reports, and Maersk has suspended bookings to Iraq and other Gulf ports."
+     "Tanker strikes near Basra have continued since 15 December, and Iran is threatening more attacks on vessels carrying Iraqi crude unless Prime Minister Ali al-Zaydi eases curbs on Iran-backed militias."
     ],
     [
      "Budget deadlock with Erbil",
@@ -1408,6 +1408,14 @@
    ],
    "src": [
     [
+     "AND Magazine: Morning Brief, 24 December",
+     "https://andmagazine.substack.com/p/morning-brief-24-december-2026"
+    ],
+    [
+     "The National: Iran steps up attacks on shipping as year draws to close (24 Dec)",
+     "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+    ],
+    [
      "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
      "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
     ],
@@ -1418,14 +1426,6 @@
     [
      "Gulf News: UAE condemns Riyadh attack as Rubio vows to maintain pressure on Iran (10 Dec)",
      "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
-    ],
-    [
-     "Iran International: Live updates (10 Dec)",
-     "https://www.iranintl.com/en/liveblog/202612052272"
-    ],
-    [
-     "Geopolitics Unplugged: Iran says it is moving to break the US blockade (1 Dec)",
-     "https://geopoliticsunplugged.substack.com/p/iran-says-it-is-moving-to-break-the"
     ]
    ],
    "e": {
@@ -1453,7 +1453,7 @@
   "376": {
    "n": "Israel",
    "l": 4,
-   "s": "Gadi Eisenkot was sworn in as prime minister on 10 December, ending Netanyahu’s rule, at the head of a minority government while the Iran war continues.",
+   "s": "Prime Minister Eisenkot has won Trump’s trust in their first meeting, with no immediate plan for new strikes on Iran.",
    "i": [
     [
      "Return to war with Iran",
@@ -1466,9 +1466,9 @@
      "The IDF is striking in Lebanon again while Iran is reported to have raised Hezbollah’s readiness."
     ],
     [
-     "New government’s first tests",
+     "New government’s course",
      4,
-     "Prime Minister Eisenkot meets Trump on 22 December, his first major test on the Iran war after Netanyahu urged him at their handover to strike Iran."
+     "At Mar-a-Lago on 22 December, Trump said there is no immediate plan to strike Iran and left decisions on Hamas to Eisenkot; Netanyahu claims Eisenkot cancelled a planned operation against Iran on taking office."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1481,6 +1481,14 @@
    ],
    "src": [
     [
+     "Times of Israel: Trump lauds Eisenkot’s victory, says no immediate plan to attack Iran (23 Dec)",
+     "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran/"
+    ],
+    [
+     "ABC News: Trump says ‘no immediate’ plans for military action against Iran (23 Dec)",
+     "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
+    ],
+    [
      "GlobalSecurity: Iran War Day 296 update (20 Dec)",
      "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
     ],
@@ -1491,14 +1499,6 @@
     [
      "Al Jazeera: Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu (10 Dec)",
      "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
-    ],
-    [
-     "Times of Israel: Eisenkot sworn in as Israel’s 15th prime minister (10 Dec)",
-     "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
-    ],
-    [
-     "PBS/AP: Eisenkot sworn in after winning vote in parliament (10 Dec)",
-     "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
     ]
    ],
    "e": {
@@ -1836,9 +1836,9 @@
    "s": "Within range of Iranian drones; the first deadly strike in months killed two foreign technicians on 26 November.",
    "i": [
     [
-     "Iranian attacks on US bases",
+     "Iranian strikes",
      5,
-     "The IRGC attacked Ali Al Salem air base on 14 December; Kuwait’s military says it responded to a hostile drone attack."
+     "Iran struck Kuwait again on 22 December, the day of the Trump–Eisenkot meeting."
     ],
     [
      "Export dependence on Hormuz",
@@ -1877,6 +1877,10 @@
    },
    "src": [
     [
+     "ABC News: Trump says ‘no immediate’ plans for military action against Iran (23 Dec)",
+     "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
+    ],
+    [
      "Just Security: Early Edition, 14 December",
      "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
     ],
@@ -1891,10 +1895,6 @@
     [
      "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
      "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
-    ],
-    [
-     "Gulf News: Trump signals victory as Iran offers Kuwait drone probe (27 Nov)",
-     "https://gulfnews.com/world/mena/middle-east-tensions-trump-signals-victory-as-iran-offers-kuwait-drone-probe-1.500762639"
     ]
    ]
   },
@@ -1904,9 +1904,9 @@
    "s": "Caught between Israeli strikes and Hezbollah’s ties to Iran, with a weak state in the middle.",
    "i": [
     [
-     "Israel–Hezbollah escalation",
-     5,
-     "Israeli jets struck dozens of Hezbollah rockets and launchers in the Beqaa Valley on 26 November, and strikes continue in the south."
+     "Israel–Hezbollah front",
+     4,
+     "Israel and Lebanon have signed a US-brokered trilateral framework aimed at ending the conflict, but the south remains tense."
     ],
     [
      "Disarming Hezbollah",
@@ -1929,6 +1929,10 @@
    ],
    "src": [
     [
+     "CP24/AP: Trump and Eisenkot meet to discuss Iran, Gaza and Syria (22 Dec)",
+     "https://www.cp24.com/news/world/2026/12/22/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
+    ],
+    [
      "Iran International: Live updates (10 Dec)",
      "https://www.iranintl.com/en/liveblog/202612052272"
     ],
@@ -1943,10 +1947,6 @@
     [
      "Times of Israel: Live updates, 26 November",
      "https://www.timesofisrael.com/liveblog-november-26-2026/"
-    ],
-    [
-     "Times of Israel: Live updates, 27 November",
-     "https://www.timesofisrael.com/liveblog-november-27-2026/"
     ]
    ],
    "sx": {
@@ -2221,9 +2221,9 @@
    "s": "Outside the fighting but close to the shipping lanes where it happens.",
    "i": [
     [
-     "Attacks on the Omani side",
+     "Attacks off Sohar and Khasab",
      5,
-     "Iran is now striking tankers on the Omani side of Hormuz, near Khasab, as part of a record wave of attacks on 17–18 December."
+     "Two tankers at anchor off Oman were hit by projectiles, one 22 nautical miles north of Sohar with multiple casualties, and another tanker was attacked near Khasab on 24 December."
     ],
     [
      "Mediation channel",
@@ -2246,6 +2246,14 @@
    ],
    "src": [
     [
+     "AND Magazine: Morning Brief, 24 December",
+     "https://andmagazine.substack.com/p/morning-brief-24-december-2026"
+    ],
+    [
+     "The National: Oil settles flat for the week even as Iran escalates ship attacks (25 Dec)",
+     "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+    ],
+    [
      "Al Jazeera: Iran war live, eight oil tankers hit in record single-day toll (18 Dec)",
      "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
     ],
@@ -2256,14 +2264,6 @@
     [
      "Insurance Journal/Bloomberg: JMIC raises Gulf of Oman threat level to substantial (9 Dec)",
      "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
-    ],
-    [
-     "Bloomberg: Rising attacks outside Hormuz heap pressure on Gulf oil and gas (8 Dec)",
-     "https://www.bloomberg.com/news/articles/2026-12-08/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas"
-    ],
-    [
-     "Al Jazeera: Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships? (6 Dec)",
-     "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships"
     ]
    ],
    "e": {
@@ -2690,9 +2690,9 @@
      "Al Udeid makes Qatar a likely target if strikes on Iran resume. The US is drawing down embassy staff."
     ],
     [
-     "LNG exports under fire",
+     "LNG carriers targeted",
      4,
-     "The Nakilat LNG carrier Umm Salal was damaged by an unidentified object, and Qatar accuses Iran; Doha says Saudi security is inseparable from its own after the Riyadh tower strike."
+     "The LNG carrier GasLog Greece was hit in the Gulf; Qatar condemned Iran’s targeting of LNG ships and reserves the right to protect its interests."
     ],
     [
      "Mediation under strain",
@@ -2726,6 +2726,14 @@
    },
    "src": [
     [
+     "Gulf News: 300 days of war: what UAE residents need to know (25 Dec)",
+     "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829"
+    ],
+    [
+     "Gulf News: Multiple casualties in tanker attack off Oman; UAE condemns Iran (25 Dec)",
+     "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+    ],
+    [
      "Straits Daily Brief (9 Dec)",
      "https://straits.live/briefs/2026-12-09"
     ],
@@ -2736,14 +2744,6 @@
     [
      "ABC News: Qatar condemns attack on LNG tanker in Strait of Hormuz (8 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
-    ],
-    [
-     "Bloomberg: Rising attacks outside Hormuz heap pressure on Gulf oil and gas (8 Dec)",
-     "https://www.bloomberg.com/news/articles/2026-12-08/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas"
-    ],
-    [
-     "Gulf News: Saudi Arabia and Houthis trade strikes; US blockade and Iran claims (28 Nov)",
-     "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810"
     ]
    ]
   },
@@ -2892,9 +2892,9 @@
    "s": "Houthi strikes are reaching the heart of Riyadh, injuring 13 at the Kingdom Tower on 8–9 December.",
    "i": [
     [
-     "Houthi war on energy and ports",
+     "Houthi war on energy",
      5,
-     "The Houthis struck a power station in Jazan and threaten Saudi Red Sea ports; Houthi media say Saudi strikes killed seven people in Sanaa."
+     "The Houthis keep targeting Saudi energy sites, and another missile was intercepted on 24–25 December."
     ],
     [
      "Shipping under attack",
@@ -2917,6 +2917,14 @@
    ],
    "src": [
     [
+     "Gulf News: Multiple casualties in tanker attack off Oman; UAE condemns Iran (25 Dec)",
+     "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+    ],
+    [
+     "AND Magazine: Morning Brief, 24 December",
+     "https://andmagazine.substack.com/p/morning-brief-24-december-2026"
+    ],
+    [
      "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
      "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
     ],
@@ -2927,14 +2935,6 @@
     [
      "Gulf News: What UAE residents need to know, incl. tanker attack off Djibouti (18 Dec)",
      "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-18-1.500788105"
-    ],
-    [
-     "Just Security: Early Edition, 14 December",
-     "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
-    ],
-    [
-     "Gulf News: What UAE residents need to know (14 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-what-uae-residents-need-to-know-today-dec-14-2026-1.500782579"
     ]
    ],
    "e": {
@@ -3375,9 +3375,9 @@
    "s": "High exposure to Iranian retaliation as a host of US operations and a Gulf business hub.",
    "i": [
     [
-     "Attacks off Fujairah",
+     "Attacks on shipping and hubs",
      4,
-     "The Marshall Islands-flagged Ocean Loyalty was struck off Fujairah, one of at least eight ships hit across the region from 14 to 17 December."
+     "The UAE condemned Iran over attacks on shipping as strikes spread to Fujairah and other energy hubs."
     ],
     [
      "Hormuz chokepoint",
@@ -3416,6 +3416,14 @@
    },
    "src": [
     [
+     "Gulf News: Multiple casualties in tanker attack off Oman; UAE condemns Iran (25 Dec)",
+     "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+    ],
+    [
+     "The National: Iran steps up attacks on shipping as year draws to close (24 Dec)",
+     "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+    ],
+    [
      "Au79 Macro Research: Geopolitical intelligence, 17 December",
      "https://martyau79.substack.com/p/17dec2026-geopolitical-intelligence"
     ],
@@ -3426,14 +3434,6 @@
     [
      "Straits Daily Brief (14 Dec)",
      "https://straits.live/briefs/2026-12-14"
-    ],
-    [
-     "Just Security: Early Edition, 14 December",
-     "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
-    ],
-    [
-     "Straits Daily Brief (10 Dec)",
-     "https://straits.live/briefs/2026-12-10"
     ]
    ]
   },
@@ -3736,9 +3736,9 @@
    "s": "Hosting the G20 while waging a war of attrition with Iran; the US death toll in the Iran war has reached 25.",
    "i": [
     [
-     "Iran war decisions",
+     "Iran war posture",
      4,
-     "Central Command says it has redirected 174 vessels and disabled seven under the blockade; Rubio says Hormuz flows are 80% restored, counting escorted and Omani-side traffic. Trump meets Israel’s new prime minister on 22 December."
+     "Trump says there is ‘no immediate plan’ for new military action, while claiming the US ‘controls’ Iran’s oil and Hormuz and nears a ‘tremendous victory’; Iran says it downed three US drones."
     ],
     [
      "Divided government",
@@ -3761,6 +3761,14 @@
    ],
    "src": [
     [
+     "ABC News: Trump says ‘no immediate’ plans for military action against Iran (23 Dec)",
+     "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
+    ],
+    [
+     "Gulf News: Trump claims US controls Iran’s oil and Hormuz; Iran says three US drones downed (25 Dec)",
+     "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+    ],
+    [
      "Iran International: Live updates (21 Dec)",
      "https://www.iranintl.com/en/liveblog/202612126297"
     ],
@@ -3771,14 +3779,6 @@
     [
      "ABC News: Several tankers attacked in Strait of Hormuz, UKMTO says (15 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
-    ],
-    [
-     "Fox News: Trump touts $625bn and the Doral Declaration as G20 ends (15 Dec)",
-     "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes"
-    ],
-    [
-     "Gulf News: Trump and regional leaders expand Asia–Europe corridor; Iran asserts Hormuz control (16 Dec)",
-     "https://gulfnews.com/uae/middle-east-war-trump-regional-leaders-expand-asia-europe-trade-corridor-as-iran-asserts-control-over-strait-of-hormuz-1.500784004"
     ]
    ],
    "e": {
@@ -6733,17 +6733,6 @@
  },
  "events": [
   {
-   "start": "2026-12-22",
-   "when": "22 Dec",
-   "title": "Trump meets Israel’s new prime minister",
-   "text": "Gadi Eisenkot’s first meeting with Trump since taking office, with the Iran war at the top of the agenda.",
-   "c": [
-    "376",
-    "840",
-    "364"
-   ]
-  },
-  {
    "start": "2027-01-01",
    "when": "1 Jan 2027",
    "title": "US 50% tariff on Canadian cars",
@@ -6811,6 +6800,31 @@
   }
  ],
  "log": [
+  {
+   "date": "25 Dec 2026",
+   "items": [
+    [
+     "376",
+     "Trump and Eisenkot meet: ‘no immediate plan’ for new strikes on Iran."
+    ],
+    [
+     "364",
+     "300 days of war: Iran widens attacks to Sohar, Fujairah and Basra; IMO counts 183 incidents since March."
+    ],
+    [
+     "512",
+     "Tankers hit off Sohar with multiple casualties."
+    ],
+    [
+     "422",
+     "Israel and Lebanon sign a US-brokered framework."
+    ],
+    [
+     null,
+     "Also updated: United States, Qatar, Iraq, UAE, Kuwait, France, Saudi Arabia, the Hormuz chokepoint, Iran scenarios and events."
+    ]
+   ]
+  },
   {
    "date": "21 Dec 2026",
    "items": [
@@ -7609,17 +7623,17 @@
    "lat": 26.57,
    "lon": 56.25,
    "l": 5,
-   "s": "Effectively closed to normal traffic: IMF PortWatch logged one transit on 13 December, though the US says escorted and Omani-side flows are 80% restored.",
+   "s": "Shipping is under the heaviest pressure of the war: crossings fell 41% in the latest week, and attacks reach Fujairah, Sohar and Basra.",
    "i": [
     [
-     "Closed to normal traffic",
+     "Traffic falling again",
      5,
-     "IMF PortWatch recorded one transit on 13 December against 85 a day before the war; Rubio says flows are 80% restored counting escorted and Omani-side routes, and Maersk has suspended bookings to most Gulf ports."
+     "Crossings fell to 126 in the latest reported week, down 41% from 215; the Joint Maritime Information Centre calls deliberate hostile action ‘highly likely’."
     ],
     [
-     "Over 200 ships attacked",
+     "183 incidents since March",
      5,
-     "Two more vessels were hit on 20–21 December, and attacks on ships since the war began now exceed 200."
+     "The IMO counts 183 shipping incidents and 30 seafarer casualties in Hormuz since 1 March; Iran claims up to 14 more ships hit mines in two days, which the US denies."
     ],
     [
      "New Iranian restrictions",
@@ -7639,20 +7653,20 @@
    ],
    "src": [
     [
+     "The National: Iran steps up attacks on shipping as year draws to close (24 Dec)",
+     "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+    ],
+    [
+     "The National: Oil settles flat for the week even as Iran escalates ship attacks (25 Dec)",
+     "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+    ],
+    [
+     "Gulf News: 300 days of war: what UAE residents need to know (25 Dec)",
+     "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829"
+    ],
+    [
      "Straits.live: Hormuz tracker (21 Dec)",
      "https://straits.live/"
-    ],
-    [
-     "Iran International: Live updates (21 Dec)",
-     "https://www.iranintl.com/en/liveblog/202612126297"
-    ],
-    [
-     "GlobalSecurity: Iran War Day 296 update (20 Dec)",
-     "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
-    ],
-    [
-     "Al Jazeera: Iran war live, eight oil tankers hit in record single-day toll (18 Dec)",
-     "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
     ]
    ]
   },
