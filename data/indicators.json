@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T06:46+00:00",
+ "updated": "2026-12-26T13:49+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 47 event files read, signals for 107 countries"
+  "gdelt": "ok: 28 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
@@ -338,7 +338,15 @@
     "updated": "2026-12-02",
     "url": "https://www.gov.uk/foreign-travel-advice/china"
    },
-   "hazards": [],
+   "hazards": [
+    {
+     "type": "Earthquake",
+     "alert": "Orange",
+     "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+     "date": "2026-12-26",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449"
+    }
+   ],
    "sanctions": {
     "new30": 4,
     "url": "https://www.opensanctions.org/datasets/us_ofac_sdn/"
@@ -385,9 +393,11 @@
     "tone7": -3.49,
     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22China%22+%28attack+OR+killed+OR+clashes+OR+protest+OR+explosion+OR+militants+OR+troops+OR+coup+OR+airstrike%29&mode=ArtList&timespan=7d"
    },
-   "score": 35,
-   "band": 2,
-   "watch": []
+   "score": 42,
+   "band": 3,
+   "watch": [
+    "Orange alert: earthquake (26 Dec)"
+   ]
   },
   "158": {
    "us": {
@@ -6602,6 +6612,12 @@
   }
  },
  "alerts": [
+  {
+   "date": "2026-12-26",
+   "code": "156",
+   "text": "Orange UN disaster alert in China: Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km..",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449"
+  },
   {
    "date": "2026-12-25",
    "code": "562",
