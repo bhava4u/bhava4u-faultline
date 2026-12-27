@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T06:39+00:00",
+ "updated": "2026-12-27T14:02+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 33 event files read, signals for 107 countries"
+  "gdelt": "ok: 30 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
@@ -1832,7 +1832,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lbn.html"
    },
    "uk": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-27",
     "url": "https://www.gov.uk/foreign-travel-advice/lebanon"
    },
    "hazards": [],
