@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:24+00:00",
+ "updated": "2026-12-28T11:08+00:00",
  "tool": "SpiderFoot 4.0",
  "modules": [
   "sfp_dnsresolve",
@@ -16,33 +16,18 @@
    "companies": [
     "Hoshine Silicon Industry (Shanshan) Co., Ltd."
    ],
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-28",
    "status": "ok",
-   "subdomain_count": 3,
+   "subdomain_count": 1,
    "subdomains": [
-    {
-     "v": "eln.hoshinesilicon.com",
-     "by": [
-      "sfp_crt",
-      "sfp_dnsresolve"
-     ]
-    },
     {
      "v": "hoshinesilicon.com",
      "by": [
-      "SpiderFoot UI",
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "www.hoshinesilicon.com",
-     "by": [
-      "sfp_crt",
-      "sfp_dnsresolve"
+      "SpiderFoot UI"
      ]
     }
    ],
-   "ip_count": 2,
+   "ip_count": 1,
    "registrar": [
     {
      "v": "Alibaba Cloud Computing (Beijing) Co., Ltd.",
@@ -62,20 +47,14 @@
    "companies": [
     "Xinjiang Daqo New Energy Co., Ltd."
    ],
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-28",
    "status": "ok",
-   "subdomain_count": 2,
+   "subdomain_count": 1,
    "subdomains": [
     {
      "v": "dqsolar.com",
      "by": [
       "SpiderFoot UI"
-     ]
-    },
-    {
-     "v": "www.dqsolar.com",
-     "by": [
-      "sfp_dnsresolve"
      ]
     }
    ],
@@ -99,20 +78,33 @@
    "companies": [
     "Xinjiang Goens Energy Technology Co., Ltd."
    ],
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-28",
    "status": "ok",
-   "subdomain_count": 2,
+   "subdomain_count": 4,
    "subdomains": [
+    {
+     "v": "ar2022.gcltech.com",
+     "by": [
+      "sfp_dnsresolve"
+     ]
+    },
     {
      "v": "gcltech.com",
      "by": [
-      "SpiderFoot UI"
+      "SpiderFoot UI",
+      "sfp_dnsresolve"
      ]
     },
     {
      "v": "mail.gcltech.com",
      "by": [
       "sfp_dnsraw",
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "www.gcltech.com",
+     "by": [
       "sfp_dnsresolve"
      ]
     }
@@ -126,7 +118,7 @@
      ]
     },
     {
-     "v": "Marcaria International LLC",
+     "v": "Xin Net Technology Corporation",
      "by": [
       "sfp_whois"
      ]
@@ -144,7 +136,7 @@
     "BGI Genomics Co., Ltd.",
     "Shenzhen BGI Technology Co., Ltd."
    ],
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-28",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -167,7 +159,14 @@
    "networks": [],
    "nameservers": [],
    "mail": [],
-   "analytics": [],
+   "analytics": [
+    {
+     "v": "Google Site Verification: -cenQDdyM9zO6XYSRhAhqbod3Dy_c2Z50LkJDh8RfWY",
+     "by": [
+      "sfp_webanalytics"
+     ]
+    }
+   ],
    "server_countries": [],
    "domain_created": "1998-05-11"
   },
@@ -175,7 +174,7 @@
    "companies": [
     "MGI Tech Co., Ltd."
    ],
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-28",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -206,7 +205,7 @@
    "companies": [
     "Zhuhai Pantum Electronics Co., Ltd."
    ],
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-28",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -256,18 +255,61 @@
    "companies": [
     "Donghai JA Solar Technology Co., Ltd."
    ],
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-28",
    "status": "ok",
-   "subdomain_count": 1,
+   "subdomain_count": 7,
    "subdomains": [
+    {
+     "v": "cn.jasolar.com",
+     "by": [
+      "sfp_crt",
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "fr.jasolar.com",
+     "by": [
+      "sfp_crt",
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "imap.jasolar.com",
+     "by": [
+      "sfp_crt",
+      "sfp_dnsresolve"
+     ]
+    },
     {
      "v": "jasolar.com",
      "by": [
-      "SpiderFoot UI"
+      "SpiderFoot UI",
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "oa.jasolar.com",
+     "by": [
+      "sfp_crt",
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "smtp.jasolar.com",
+     "by": [
+      "sfp_crt",
+      "sfp_dnsresolve"
+     ]
+    },
+    {
+     "v": "www.jasolar.com",
+     "by": [
+      "sfp_crt",
+      "sfp_dnsresolve"
      ]
     }
    ],
-   "ip_count": 1,
+   "ip_count": 9,
    "registrar": [
     {
      "v": "Alibaba Cloud Computing (Beijing) Co., Ltd.",
@@ -300,7 +342,7 @@
    "companies": [
     "Esquel Group"
    ],
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-28",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -323,14 +365,7 @@
    "networks": [],
    "nameservers": [],
    "mail": [],
-   "analytics": [
-    {
-     "v": "Facebook Domain Verification: kg48hupx6m0vq5x7e8qhhcdbojaa5l",
-     "by": [
-      "sfp_webanalytics"
-     ]
-    }
-   ],
+   "analytics": [],
    "server_countries": [],
    "domain_created": "1997-04-28"
   },
@@ -338,7 +373,7 @@
    "companies": [
     "Fujian Septwolves Industry Co., Ltd."
    ],
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-28",
    "status": "ok",
    "subdomain_count": 1,
    "subdomains": [
@@ -369,39 +404,18 @@
    "companies": [
     "TBEA Co., Ltd."
    ],
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-28",
    "status": "ok",
-   "subdomain_count": 4,
+   "subdomain_count": 1,
    "subdomains": [
-    {
-     "v": "e.tbea.com",
-     "by": [
-      "sfp_crt",
-      "sfp_dnsresolve"
-     ]
-    },
-    {
-     "v": "mail.tbea.com",
-     "by": [
-      "sfp_crt",
-      "sfp_dnsresolve"
-     ]
-    },
     {
      "v": "tbea.com",
      "by": [
       "SpiderFoot UI"
      ]
-    },
-    {
-     "v": "www.tbea.com",
-     "by": [
-      "sfp_crt",
-      "sfp_dnsresolve"
-     ]
     }
    ],
-   "ip_count": 7,
+   "ip_count": 0,
    "registrar": [
     {
      "v": "Alibaba Cloud Computing (Beijing) Co., Ltd.",
@@ -421,17 +435,10 @@
    "companies": [
     "Zijin Mining Group Co., Ltd."
    ],
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-28",
    "status": "ok",
-   "subdomain_count": 2,
+   "subdomain_count": 1,
    "subdomains": [
-    {
-     "v": "www.zijinmining.com",
-     "by": [
-      "sfp_crt",
-      "sfp_dnsresolve"
-     ]
-    },
     {
      "v": "zijinmining.com",
      "by": [
@@ -439,7 +446,7 @@
      ]
     }
    ],
-   "ip_count": 1,
+   "ip_count": 0,
    "registrar": [
     {
      "v": "Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)",
