@@ -1,5 +1,5 @@
 {
- "assessed": "25 December 2026",
+ "assessed": "30 December 2026",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -321,9 +321,9 @@
      "Large-scale military activity around Taiwan keeps the risk of a crisis present."
     ],
     [
-     "Trade friction with the US",
+     "Cuba and Taiwan",
      3,
-     "Beijing opposes newly proposed US tariffs, and the US–China truce on rare earths and export controls runs to 10 January."
+     "Beijing condemned the US strikes on Cuba and requested an emergency UN Security Council meeting with Russia, while running maritime operations around Taiwan."
     ],
     [
      "Economic slowdown",
@@ -341,6 +341,14 @@
    ],
    "src": [
     [
+     "Business Day/Reuters: Trump calls Cuba a ‘direct threat’; Russia, China, Brazil denounce strikes (28 Dec)",
+     "https://www.businessday.co.za/world/americas/2026-12-28-trump-calls-cuba-direct-threat-to-us-after-ordering-strikes-on-havana/"
+    ],
+    [
+     "Rio Times: Asia Intelligence Brief (28 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-monday-december-28-2026/"
+    ],
+    [
      "Asia News Network: China opposes proposed US tariffs (27 Nov)",
      "https://asianews.network/"
     ],
@@ -351,14 +359,6 @@
     [
      "CFR: Six experts on the Trump–Xi–Putin meeting (19 Nov)",
      "https://www.cfr.org/articles/six-experts-on-what-trump-xi-and-putins-first-trilateral-means"
-    ],
-    [
-     "Al Jazeera: Trump–Xi–Putin summit, five key takeaways (19 Nov)",
-     "https://www.aljazeera.com/news/2026/11/19/groundbreaking-trump-xi-putin-summit-five-key-takeaways"
-    ],
-    [
-     "South China Morning Post: China trade and Xi–Trump talks coverage",
-     "https://www.scmp.com/topics/south-korea"
     ]
    ],
    "e": {
@@ -391,7 +391,7 @@
   "158": {
    "n": "Taiwan",
    "l": 4,
-   "s": "President Lai’s DPP gained ground in the 28 November local elections; Beijing answered with warplanes and a call for ‘reunification’.",
+   "s": "China is stepping up maritime operations around Taiwan, and a reported Trump remark that Taiwan is ‘part of China’ has raised fears of a US shift.",
    "i": [
     [
      "PLA coercion",
@@ -399,9 +399,9 @@
      "Chinese ships and aircraft continue to operate around the island; Taiwan’s coast guard drove four Chinese ships from Kinmen waters on 10 November."
     ],
     [
-     "After the local elections",
-     3,
-     "The DPP flipped six local leadership seats, including Taichung and Hsinchu County, while the KMT held Taipei; a nuclear energy referendum passed, and China sent warplanes and renewed its call for ‘reunification’."
+     "US reliability",
+     4,
+     "Axios reported a Trump text to Republican lawmakers calling Taiwan part of China and warning a chip-export bill could make an attack ‘inevitable’; China opened a second maritime operation east of Taiwan on 24 December before ending it on 28 December."
     ],
     [
      "Chip concentration",
@@ -436,24 +436,24 @@
    ],
    "src": [
     [
+     "Rio Times: Asia Intelligence Brief (29 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-tuesday-december-29-2026/"
+    ],
+    [
+     "Rio Times: Asia Intelligence Brief (28 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-monday-december-28-2026/"
+    ],
+    [
+     "Rio Times: Asia Intelligence Brief (24 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-thursday-december-24-2026-2/"
+    ],
+    [
      "Focus Taiwan: DPP flips Taichung and 5 other seats; KMT holds Taipei (29 Nov)",
      "https://focustaiwan.tw/politics/202611290003"
     ],
     [
      "BusinessDay/Reuters: China vows ‘reunification’ after DPP election gains (29 Nov)",
      "https://www.businessday.co.za/world/asia/2026-11-29-china-vows-reunification-after-taiwan-election-gains-for-dpp/"
-    ],
-    [
-     "Taipei Times: DPP gains as Lai expands party’s local presence (30 Nov)",
-     "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868629"
-    ],
-    [
-     "Wikipedia: 2026 Taiwanese local elections",
-     "https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections"
-    ],
-    [
-     "The Star: ASEAN news headlines (28 Nov)",
-     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/asean-news-headlines-at-10pm-on-saturday-nov-28-2026"
     ]
    ],
    "e": {
@@ -490,9 +490,9 @@
      "Fears of a hostage siege in Cartagena add to the risks of the government’s bombing campaign against armed groups."
     ],
     [
-     "Inflation",
+     "New taxes and wages",
      3,
-     "Inflation has risen to 6.62%, squeezing households ahead of the 2026–27 political cycle."
+     "Congress passed a rescue law with new taxes from 2027, and the minimum wage rises 10.1%."
     ]
    ],
    "r": "Americas",
@@ -505,6 +505,14 @@
    ],
    "src": [
     [
+     "Rio Times: Latin American Pulse (26 Dec)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-26-2026/"
+    ],
+    [
+     "Rio Times: Latin American Pulse (16 Dec)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-16-2026/"
+    ],
+    [
      "Rio Times: Latin American Pulse (9 Dec)",
      "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-9-2026/"
     ],
@@ -515,14 +523,6 @@
     [
      "Rio Times: Latin America Defense Monitor (15–21 Nov)",
      "https://www.riotimesonline.com/latin-america-defense-monitor-november-15-21-2026/"
-    ],
-    [
-     "Al Jazeera: Thousands protest Colombia’s tax plans amid row over US military role (20 Nov)",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWEtkVEVlSlJMM240ak54dmE1aFhya0hJUHFiS0NWdEZUMldJLXV5Mkt4aUlLQzd6TDQ0dTR6b2RjLXFPMGlGN2lzNjRVM0tTaHI4S25PVnJCVzVwRDRFdnR6bm9OX3ZWaDNVM1NJQzF0anl1elEyLVlnRThKdXVtZUxBSlcxQm5jX1doY3JHQ2pHUHQ0UU1CWlNRM1BIWWppeWg3bzR6ZzU5MkJteVg0YVNvMTHSAbQBQVVfeXFMTVhLZFRFZUpSTDNuNGpOeHZhNWhYcmtISVBxYktDVnRGVDJXSS11eTJLeGlJS0M3ekw0NHU0em9kYy1xTzBpRjdpczY0VTNLU2hyOEtuT1ZyQlc1cEQ0RXZ0em5vTl92VmgzVTNTSUMxdGp5dXpRMi1ZZ0U4SnV1bWVMQUpXMUJuY19XaGNyR0NqR1B0NFFNQlpTUTNQSFlqaXloN280emc1OTJCbXlYNGFTbzEx?oc=5"
-    ],
-    [
-     "The New York Times: Colombia Rejects Joint Plan With U.S. to Target Drug Gangs (18 Nov)",
-     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnNkaGhTRmNHOWx1Vm9xa2pobVgzNTBxNEVyX0tjaDFfM29WWmt4QUIzRkF3U2NnT1lHVmdkSjgxTEFnU1RLTHdpLXpaTHIxLUpXTjkzbWlyQXR1WlN3cE5vY1E2LTVNNTJTTzAwOEVvcXF6WmJ5cEVfRnJVYVdXdGxHTlZ1empZ?oc=5"
     ]
    ],
    "e": {
@@ -549,9 +549,9 @@
    "s": "War in the east, now led by a Kabila-backed rebel coalition.",
    "i": [
     [
-     "Kabila-led rebellion",
+     "War spreading in the east",
      5,
-     "Former president Joseph Kabila joined M23 in October to lead a new coalition, the FRN, which controls large parts of the east including Goma."
+     "Fighting with the FRN moved toward Uvira in late December, raising fears that the war is drawing in neighbouring states."
     ],
     [
      "Stalled peace process",
@@ -574,6 +574,14 @@
    ],
    "src": [
     [
+     "Rio Times: Africa Intelligence Brief (24 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-24-2026/"
+    ],
+    [
+     "Rio Times: Africa Intelligence Brief (29 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-29-2026/"
+    ],
+    [
      "Rio Times: Africa Intelligence Brief (3 Dec)",
      "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-3-2026-2/"
     ],
@@ -584,14 +592,6 @@
     [
      "Rio Times: Africa Intelligence Brief (24 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-november-24-2026/"
-    ],
-    [
-     "Rio Times: Africa Intelligence Brief (6 Nov)",
-     "https://www.riotimesonline.com/africa-intelligence-brief-friday-november-6-2026/"
-    ],
-    [
-     "Rio Times: Africa Intelligence Brief (23 Nov)",
-     "https://www.riotimesonline.com/africa-intelligence-brief-monday-november-23-2026/"
     ]
    ],
    "e": {
@@ -618,45 +618,57 @@
   },
   "192": {
    "n": "Cuba",
-   "l": 4,
-   "s": "Energy collapse and growing pressure from Washington.",
+   "l": 5,
+   "s": "The US struck Havana on 28 December after months of blockade and threats; Cuba has cut diplomatic ties as its economy shrinks by about 12%.",
    "i": [
     [
-     "Energy and blackout crisis",
+     "US military strikes",
      5,
-     "The loss of a Turkish power ship has deepened blackouts, on top of fuel shortages since Venezuelan oil stopped."
+     "US F-35s struck a military facility and naval shipyard in the Port of Havana on 28 December, which Trump said targeted a drone and missile programme; Trump says no further strikes are imminent but threatens a ‘much more powerful’ attack if Cuba retaliates, and the NYT reports Washington has pressed Cuba’s leaders to go into exile."
     ],
     [
-     "US pressure",
-     4,
-     "President Díaz-Canel says Cuba is preparing for a possible US attack and has demanded an end to the embargo; prediction markets price US military action by year-end at under 10%."
+     "Diplomatic rupture",
+     5,
+     "Cuba severed diplomatic relations with the US on 28 December as thousands marched in Havana; Russia, China, Brazil and South Africa condemned the strikes, the UN Security Council met in emergency session, and the EU was split."
     ],
     [
-     "Migration",
-     3,
-     "Economic collapse is driving emigration."
+     "Energy and economic collapse",
+     5,
+     "The US fuel blockade has deepened blackouts and shortages, and the economy minister expects GDP to shrink about 12% in 2026."
     ]
    ],
    "r": "Americas",
-   "b": "Blackouts, fuel shortages and US sanctions make commercial activity extremely difficult.",
+   "b": "US strikes, a severed diplomatic relationship and a comprehensive US embargo make almost any business with Cuba legally and physically hazardous; several governments have told their citizens to leave.",
    "h": [
     [
      "2026-11-04",
      4
+    ],
+    [
+     "2026-12-28",
+     5
     ]
    ],
    "src": [
     [
-     "Rio Times: Latin American Pulse (4 Nov)",
-     "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-november-4-2026/"
+     "AP via OPB: US strikes Cuba in a major escalation (28 Dec)",
+     "https://opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months"
     ],
     [
-     "Rio Times: Latin America Defense Monitor (15–21 Nov)",
-     "https://www.riotimesonline.com/latin-america-defense-monitor-november-15-21-2026/"
+     "PBS NewsHour: What we know about the US military strike on Cuba (28 Dec)",
+     "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
     ],
     [
-     "The Rio Times: Latin America Defense Monitor, 1–7 November",
-     "https://www.riotimesonline.com/latin-america-defense-monitor-november-1-7-2026"
+     "Business Day/Reuters: Trump calls Cuba a ‘direct threat’; Russia, China, Brazil denounce strikes (28 Dec)",
+     "https://www.businessday.co.za/world/americas/2026-12-28-trump-calls-cuba-direct-threat-to-us-after-ordering-strikes-on-havana/"
+    ],
+    [
+     "Nation Thailand/Reuters: Cuba breaks diplomatic ties with US after Havana strikes (28 Dec)",
+     "https://www.nationthailand.com/news/world/40075180"
+    ],
+    [
+     "Clash Report: Cuba tells Eurasian bloc it faces ‘exceptionally adverse conditions’; GDP to shrink 12% (24 Dec)",
+     "https://clashreport.com/world/articles/d-az-canel-tells-russia-led-bloc-cuba-faces-exceptionally-adverse-conditions-0q4skhrpcpcm"
     ]
    ],
    "sx": {
@@ -739,9 +751,9 @@
    "s": "Internal insurgencies and tension with Eritrea.",
    "i": [
     [
-     "Amhara and Oromia insurgencies",
+     "Tigray and Amhara",
      4,
-     "Fano militias contest much of Amhara, and clashes in the south have driven thousands across the border into Kenya."
+     "Tigray’s leadership is openly defying the federal government, while Fano militias contest much of Amhara."
     ],
     [
      "Tension with Eritrea",
@@ -763,6 +775,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Africa Intelligence Brief (24 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-24-2026/"
+    ],
     [
      "Rio Times: Africa Intelligence Brief (21 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-saturday-november-21-2026/"
@@ -1158,9 +1174,9 @@
    "s": "Strong growth, but highly exposed to the Gulf war through energy and its workers there.",
    "i": [
     [
-     "Gulf energy and diaspora exposure",
+     "Seafarers and Gulf energy",
      4,
-     "A tanker with 19 Indian crew was targeted in Hormuz on 12 December, as Gulf oil exports stall."
+     "India condemned an attack in Hormuz that killed an Indian seafarer at the end of December, as Gulf shipping risks rise."
     ],
     [
      "Tensions with Pakistan",
@@ -1183,6 +1199,10 @@
    ],
    "src": [
     [
+     "Khaleej Times: Live updates, 29 December",
+     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
+    ],
+    [
      "Fox News: Trump touts $625bn and the Doral Declaration as G20 ends (15 Dec)",
      "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes"
     ],
@@ -1197,10 +1217,6 @@
     [
      "Straits Daily Brief (2 Dec)",
      "https://straits.live/briefs/2026-12-02"
-    ],
-    [
-     "Gulf News: Iran warns over Hormuz; Saudi Arabia and Houthis trade strikes (1 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
     ]
    ],
    "e": {
@@ -1297,36 +1313,36 @@
      "Security council chief Rezaei ordered forces to strike US warships that come close, after the IRGC hit Kuwait’s Ali Al Salem base; Iran faces severe winter power and gas shortages."
     ],
     [
-     "War on Gulf shipping",
+     "Worst month for shipping",
      5,
-     "Iran claims up to 14 vessels hit mines in two days, which the US denies; attacks have spread to Fujairah, Sohar and Basra, and the IMO counts 183 incidents and 30 seafarer casualties in Hormuz since March."
+     "The IMO has confirmed 191 incidents since the war began, with December the worst month; CENTCOM says it escorted only about 35 ships a day on 24–26 December against 138 before the war, and around 310 ships were waiting at anchor on 27 December."
     ],
     [
-     "Economic collapse and outreach",
+     "Talks blocked, war may resume",
      5,
-     "Iran has announced scheduled power cuts six days a week and is linking its payment system with Russia’s, while Araghchi courts Central Asia; Trump says there is ‘no immediate plan’ for new strikes but warns Iran to ‘behave’."
+     "Tehran rules out talks unless sanctions and the blockade are lifted, while Trump is reported to be weighing renewed strikes; Iran urged the UN Security Council to condemn the US strikes on Cuba."
     ]
    ],
    "src": [
     [
+     "UANI: Iran shipping update (29 Dec)",
+     "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-29-2026"
+    ],
+    [
+     "Gulf News: What UAE residents need to know (29 Dec)",
+     "https://gulfnews.com/uae/usisrael-iran-war-9-things-uae-residents-need-to-know-today-dec-29-2026-1.500799113"
+    ],
+    [
+     "Times of Israel: Trump ‘seriously considering renewing Iran war’ — report (29 Dec)",
+     "https://www.timesofisrael.com/liveblog-december-29-2026/"
+    ],
+    [
+     "Khaleej Times: Live updates, 29 December",
+     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
+    ],
+    [
      "Gulf News: Trump claims US controls Iran’s oil and Hormuz; Iran says three US drones downed (25 Dec)",
      "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
-    ],
-    [
-     "The National: Iran steps up attacks on shipping as year draws to close (24 Dec)",
-     "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
-    ],
-    [
-     "Eurasia Review: Iran claims more Hormuz mine strikes amid power cuts (24 Dec)",
-     "https://www.eurasiareview.com/24122026-iran-claims-more-hormuz-mine-strikes-amid-power-cuts-and-russia-banking-push-analysis/"
-    ],
-    [
-     "ABC News: Trump says ‘no immediate’ plans for military action against Iran (23 Dec)",
-     "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
-    ],
-    [
-     "Iran International: Live updates (21 Dec)",
-     "https://www.iranintl.com/en/liveblog/202612126297"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1385,7 +1401,7 @@
     [
      "Militias and US strikes",
      4,
-     "A reported US strike on a vehicle in southern Iraq killed three Iranians on 21 December; the IRGC says four Iranians were killed and vows a response, as Kataib Hezbollah supporters rally in Baghdad."
+     "Kataib Hezbollah says it is committed to a weapons agreement with the government, after a reported US strike in southern Iraq killed Iranians."
     ],
     [
      "Threats to Iraqi oil",
@@ -1408,6 +1424,10 @@
    ],
    "src": [
     [
+     "Iran International: Vance holds three-hour talks with Israeli security adviser (30 Dec)",
+     "https://www.iranintl.com/en/liveblog/202612267802"
+    ],
+    [
      "Iran International: Three Iranians killed in reported US strike in southern Iraq (21 Dec)",
      "https://www.iranintl.com/en/202612211687"
     ],
@@ -1422,10 +1442,6 @@
     [
      "The National: Iran steps up attacks on shipping as year draws to close (24 Dec)",
      "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
-    ],
-    [
-     "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
     ]
    ],
    "e": {
@@ -1466,9 +1482,9 @@
      "The IDF is striking in Lebanon again while Iran is reported to have raised Hezbollah’s readiness."
     ],
     [
-     "New government’s course",
+     "Iran decision pending",
      4,
-     "At Mar-a-Lago on 22 December, Trump said there is no immediate plan to strike Iran and left decisions on Hamas to Eisenkot; Netanyahu claims Eisenkot cancelled a planned operation against Iran on taking office."
+     "Vice President Vance and National Security Adviser Nitzan Alon held three hours of talks on Iran, as Washington weighs renewing the war."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1481,6 +1497,14 @@
    ],
    "src": [
     [
+     "Iran International: Vance holds three-hour talks with Israeli security adviser (30 Dec)",
+     "https://www.iranintl.com/en/liveblog/202612267802"
+    ],
+    [
+     "Times of Israel: Trump ‘seriously considering renewing Iran war’ — report (29 Dec)",
+     "https://www.timesofisrael.com/liveblog-december-29-2026/"
+    ],
+    [
      "Times of Israel: Trump lauds Eisenkot’s victory, says no immediate plan to attack Iran (23 Dec)",
      "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran/"
     ],
@@ -1491,14 +1515,6 @@
     [
      "GlobalSecurity: Iran War Day 296 update (20 Dec)",
      "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
-    ],
-    [
-     "Times of Israel: Eisenkot sworn in (10 Dec)",
-     "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
-    ],
-    [
-     "Al Jazeera: Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu (10 Dec)",
-     "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
     ]
    ],
    "e": {
@@ -1535,9 +1551,9 @@
      "Most of Japan’s crude passes through Hormuz."
     ],
     [
-     "Quad and US ties",
+     "Defence build-up",
      2,
-     "Prime Minister Takaichi joined the first Quad leaders’ summit since 2024 in Manila on 17 November, which agreed a first joint maritime patrol drill and warned against economic coercion."
+     "The government set a $410 billion defence plan, and host-nation support for US forces tops $9.9 billion."
     ]
    ],
    "r": "East Asia & Pacific",
@@ -1550,6 +1566,14 @@
    ],
    "src": [
     [
+     "Rio Times: Asia Intelligence Brief (22 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-tuesday-december-22-2026/"
+    ],
+    [
+     "Rio Times: Asia Intelligence Brief (24 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-thursday-december-24-2026-2/"
+    ],
+    [
      "Rio Times: Asia Intelligence Brief (25 Nov)",
      "https://www.riotimesonline.com/asia-intelligence-brief-wednesday-november-25-2026/"
     ],
@@ -1560,14 +1584,6 @@
     [
      "India’s World: Explainer on the Quad’s Manila summit (19 Nov)",
      "https://indiasworld.in/explainer-the-quads-manila-summit/"
-    ],
-    [
-     "South China Morning Post: This Week in Asia (12 Nov)",
-     "https://www.scmp.com/week-asia"
-    ],
-    [
-     "Pacific Winds: Indo-Pacific security digest (12 Nov)",
-     "https://pcisguam.substack.com/p/pacific-winds-20261112"
     ]
    ],
    "e": {
@@ -1664,9 +1680,9 @@
      "Thousands of people fleeing clashes in Ethiopia have crossed into Moyale in northern Kenya."
     ],
     [
-     "Politics and US ties",
+     "Cost of living and the 2027 race",
      3,
-     "President Ruto is one of two African leaders invited to the G20 in Miami, while Kenya’s High Court has ruled a US health agreement unconstitutional."
+     "Opposition leaders are campaigning on a 10.8% rise in food prices and 16.9% in transport costs in 2026."
     ]
    ],
    "r": "Sub-Saharan Africa",
@@ -1678,6 +1694,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Africa Intelligence Brief (26 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-saturday-december-26-2026/"
+    ],
     [
      "Rio Times: Kenya’s Ruto at Trump’s Miami G20 summit (14 Dec)",
      "https://www.riotimesonline.com/kenya-ruto-trump-miami-g20-summit-2026/"
@@ -1777,9 +1797,9 @@
      "Seoul has told Tehran it will stay out of the war with the US, while remaining exposed to Gulf energy disruption."
     ],
     [
-     "Courts and cyber attacks",
+     "Courts, data and Hormuz",
      3,
-     "Judges are resisting the ruling party’s impeachment drive against the chief justice, and LG restarted plants after a cyber attack."
+     "The chief justice has been impeached, nearly 398,000 foreign nationals’ records may have been exposed, and parliament approved extending the naval mission closer to Hormuz."
     ]
    ],
    "r": "East Asia & Pacific",
@@ -1792,6 +1812,14 @@
    ],
    "src": [
     [
+     "Khaleej Times: Live updates, 29 December",
+     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
+    ],
+    [
+     "Rio Times: Asia Intelligence Brief (29 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-tuesday-december-29-2026/"
+    ],
+    [
      "Rio Times: Asia Intelligence Brief (5 Dec)",
      "https://www.riotimesonline.com/asia-intelligence-brief-saturday-december-5-2026/"
     ],
@@ -1802,14 +1830,6 @@
     [
      "Iran International: Israeli military says it is ready to strike Iran without US support (26 Nov)",
      "https://www.iranintl.com/en/liveblog/202611214578"
-    ],
-    [
-     "Rio Times: Asia Intelligence Brief (21 Nov)",
-     "https://www.riotimesonline.com/asia-intelligence-brief-saturday-november-21-2026/"
-    ],
-    [
-     "Rio Times: Asia Intelligence Brief (12 Nov)",
-     "https://www.riotimesonline.com/asia-intelligence-brief-thursday-november-12-2026/"
     ]
    ],
    "e": {
@@ -1965,9 +1985,9 @@
    "s": "Divided between rival governments and armed groups.",
    "i": [
     [
-     "Rival governments and foreign forces",
+     "Rival governments and succession",
      4,
-     "Zelensky says Ukrainian naval drones sank the Russian corvette Merkury in Benghazi port on 23 November, a sign that the Russia–Ukraine war is reaching Libya."
+     "Saddam Haftar was named head of the eastern army, replacing his father, around 21 December."
     ],
     [
      "Militia clashes in Tripoli",
@@ -1989,6 +2009,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Africa Intelligence Brief (23 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-december-23-2026/"
+    ],
     [
      "Geopolitical Monitor: Ukraine war timeline, 16–23 November",
      "https://www.geopoliticalmonitor.com/?p=57151"
@@ -2105,9 +2129,9 @@
      "With US intelligence, Mexican forces arrested CJNG regional leader Rafael Álvarez, alias ‘R2’, on 8 November, raising the risk of cartel retaliation."
     ],
     [
-     "Trust in institutions",
+     "US trade and Cuba",
      3,
-     "Doubts are growing over the independence of the National Electoral Institute, alongside US tariff threats over migration."
+     "The US ruled Mexico’s factory policies unfair, and Mexico urged Washington to refrain from more military action in Cuba."
     ]
    ],
    "r": "Americas",
@@ -2120,6 +2144,14 @@
    ],
    "src": [
     [
+     "Rio Times: Latin American Pulse (16 Dec)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-16-2026/"
+    ],
+    [
+     "Rio Times: Europe Intelligence Brief (29 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-tuesday-december-29-2026/"
+    ],
+    [
      "Rio Times: Latin American Pulse (28 Nov)",
      "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/"
     ],
@@ -2130,10 +2162,6 @@
     [
      "South China Morning Post: Mexican president’s economy-class journey to Apec summit draws praise in China (20 Nov)",
      "https://news.google.com/rss/articles/CBMizAFBVV95cUxORFFqVzRiM0pqWlBuMVdaWXVkZUMweldRdlZxX0UxYjdMM0I0d3pkbVFpN2FnM3JISURlSTh1Z3NLT0dfU1NqNUJVR0dTck1YMWZQVUxoUFlHNUhIYkRCbFdTZ09Ec2RETzNTOWFNMVhoOGFGSGE3SWxFWmxuVXNVUklMclg1ZHhpczJJT1AzazlDMnFvNDdqY01rUWlQNmdRTXY2alozUmZGQlpwUWYzR2QwT0wtZ3N4NF9WVWRqSFYyV0JtTEtrakd0VTDSAcwBQVVfeXFMTTVfeW1vY2xjejFSNUtKSFZ5WElIZmFNX2s3U3BudVhoT0dhdHdpaU5ENHRpaXVJWWxfckZtdG9MeFZHS0RHTm5SZ180QzZySVYyTDJhSkJ1R0t4b0ZSMWMtMXBvT1NvRDdLNUJySjE3TjBjUC1MN0FRc0l2QWZSWVVGRzVxZjdlMVRMLU1RNDc1YlNmeTRoZ2VGYjVSbmZYcWE3MVZlYVpTNUY4M1RPMDVCTFNrOUJmZ19PazhVQVMtU1FodjdGM3ZjTGts?oc=5"
-    ],
-    [
-     "Wikipedia: Current events, November 2026",
-     "https://en.wikipedia.org/wiki/Portal:Current_events/November_2026"
     ]
    ],
    "e": {
@@ -2221,9 +2249,9 @@
    "s": "Outside the fighting but close to the shipping lanes where it happens.",
    "i": [
     [
-     "Attacks off Sohar and Khasab",
+     "Attacks off Khasab and Sohar",
      5,
-     "Two tankers at anchor off Oman were hit by projectiles, one 22 nautical miles north of Sohar with multiple casualties, and another tanker was attacked near Khasab on 24 December."
+     "Two tankers were hit near Khasab on 28 December, injuring a crew member, after attacks off Sohar caused multiple casualties."
     ],
     [
      "Mediation channel",
@@ -2246,6 +2274,10 @@
    ],
    "src": [
     [
+     "Gulf News: Trump claims ‘total control’ as two tankers hit off Oman (29 Dec)",
+     "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+    ],
+    [
      "AND Magazine: Morning Brief, 24 December",
      "https://andmagazine.substack.com/p/morning-brief-24-december-2026"
     ],
@@ -2260,10 +2292,6 @@
     [
      "Gulf News: What UAE residents need to know, incl. tanker attack off Djibouti (18 Dec)",
      "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-18-1.500788105"
-    ],
-    [
-     "Insurance Journal/Bloomberg: JMIC raises Gulf of Oman threat level to substantial (9 Dec)",
-     "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
     ]
    ],
    "e": {
@@ -2359,9 +2387,9 @@
      "Washington has pressed Abuja over attacks on Christians."
     ],
     [
-     "State police reform",
+     "Border closure and police reform",
      3,
-     "President Tinubu has signed a law allowing state police forces, a major change in how insecurity is tackled."
+     "Nigeria closed its border with Niger, as President Tinubu’s new law allows state police forces."
     ]
    ],
    "r": "Sub-Saharan Africa",
@@ -2373,6 +2401,10 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Africa Intelligence Brief (23 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-december-23-2026/"
+    ],
     [
      "Rio Times: Africa Intelligence Brief (9 Dec)",
      "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-december-9-2026/"
@@ -2388,10 +2420,6 @@
     [
      "Rio Times: Africa Intelligence Brief (25 Nov)",
      "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-november-25-2026/"
-    ],
-    [
-     "Reuters: Nigeria urges lenders to expand agriculture, small business finance (20 Nov)",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUFuMmJEUk02VzJJWHBGRHVSVW1vdkJ1SDV4dXViSF8zbXVUUmhQQUo1cUVMeVBXUURPUUM5R2JodmhxeE9sUW5ITjItalR6Z0JMaTV4RUJISmtZb1h3OFBxZVBLWTF3Y3ZReEFscy1mdG1fOW55SmhsQlBVcWl3TVlBdzBScDRpNlJjLU9CdlpVb0RaSzNMZHJmSmlWSFZWajFIVTNSdHJINmQ2X1lqbGRB?oc=5"
     ]
    ],
    "e": {
@@ -2552,9 +2580,9 @@
      "Manila has secured a $2 billion US defence loan as confrontations with China continue; a flood-control spending scandal is fuelling anger over the 2027 budget."
     ],
     [
-     "Marcos–Duterte feud",
-     3,
-     "Vice President Sara Duterte’s impeachment trial is under way; Manila hosted the ASEAN summits and the first Quad leaders’ meeting in two years on 17 November."
+     "Vice president convicted",
+     4,
+     "The Senate convicted Vice President Sara Duterte in her impeachment trial on 17 December, deepening the Marcos–Duterte feud."
     ],
     [
      "Seafarers in the Gulf",
@@ -2572,6 +2600,10 @@
    ],
    "src": [
     [
+     "Rio Times: Asia Intelligence Brief (17 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-thursday-december-17-2026/"
+    ],
+    [
      "Straits Daily Brief (10 Dec)",
      "https://straits.live/briefs/2026-12-10"
     ],
@@ -2586,10 +2618,6 @@
     [
      "Press Insider: Quad leaders warn against coercion, plan first joint maritime patrol (17 Nov)",
      "https://pressinsider.com/policy/quad-leaders-summit-2026-manila-coercion-maritime-surveillance/"
-    ],
-    [
-     "Rio Times: Asia Intelligence Brief (12 Nov)",
-     "https://www.riotimesonline.com/asia-intelligence-brief-thursday-november-12-2026/"
     ]
    ],
    "e": {
@@ -2616,9 +2644,9 @@
    "s": "NATO’s eastern hub, targeted by sabotage and airspace incursions.",
    "i": [
     [
-     "Russian missiles on Polish territory",
+     "Russian drones and missiles",
      4,
-     "Russian missiles struck Polish territory during attacks on Ukraine around 20–21 November; Moscow denies responsibility."
+     "A Russian drone crashed in Poland on 27 December, after Russian missiles struck Polish territory in November."
     ],
     [
      "Belarus border pressure",
@@ -2641,6 +2669,10 @@
    ],
    "src": [
     [
+     "Rio Times: Europe Intelligence Brief (28 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-monday-december-28-2026/"
+    ],
+    [
      "Rio Times: Europe Intelligence Brief (10 Dec)",
      "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-10-2026/"
     ],
@@ -2655,10 +2687,6 @@
     [
      "Euronews: Poland warns allies over Russia talks (6 Nov)",
      "https://www.euronews.com/2026/11/06/poland-warns-allies-dont-negotiate-with-russia-over-eastern-europes-head"
-    ],
-    [
-     "Militarnyi: Poland detains suspected saboteurs (10 Nov)",
-     "https://militarnyi.com/en/news/"
     ]
    ],
    "e": {
@@ -2690,9 +2718,9 @@
      "Al Udeid makes Qatar a likely target if strikes on Iran resume. The US is drawing down embassy staff."
     ],
     [
-     "LNG carriers targeted",
+     "Tankers under attack",
      4,
-     "The LNG carrier GasLog Greece was hit in the Gulf; Qatar condemned Iran’s targeting of LNG ships and reserves the right to protect its interests."
+     "A Qatari tanker was struck by unidentified objects in Hormuz on 29 December, after the LNG carrier GasLog Greece was hit the week before."
     ],
     [
      "Mediation under strain",
@@ -2726,6 +2754,10 @@
    },
    "src": [
     [
+     "Khaleej Times: Live updates, 29 December",
+     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
+    ],
+    [
      "Gulf News: 300 days of war: what UAE residents need to know (25 Dec)",
      "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829"
     ],
@@ -2740,10 +2772,6 @@
     [
      "Gulf News: 13 hurt in Riyadh attack; US tightens Iran sanctions (9 Dec)",
      "https://gulfnews.com/uae/middle-east-war-13-hurt-in-riyadh-attack-us-tightens-iran-sanctions-1.500776439"
-    ],
-    [
-     "ABC News: Qatar condemns attack on LNG tanker in Strait of Hormuz (8 Dec)",
-     "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
     ]
    ]
   },
@@ -2815,9 +2843,9 @@
      "Ukraine says its November deep strikes hit the Kerch Bridge, eight oil refineries and five airfields."
     ],
     [
-     "Sanctions tighten",
+     "Sanctions and diplomacy",
      4,
-     "The EU’s 22nd package, agreed on 11 December and up for formal approval on 14 December, extends sectoral sanctions for 36 months and targets 71 shadow-fleet tankers, 19 captains, two ports and two refineries, with visa bans for those who fought for Russia."
+     "Moscow condemned the US strikes on Cuba and requested an emergency UN Security Council meeting with China; Slovakia’s Fico met Putin."
     ],
     [
      "Domestic fuel pressure",
@@ -2865,6 +2893,14 @@
    },
    "src": [
     [
+     "Rio Times: Europe Intelligence Brief (29 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-tuesday-december-29-2026/"
+    ],
+    [
+     "Business Day/Reuters: Trump calls Cuba a ‘direct threat’; Russia, China, Brazil denounce strikes (28 Dec)",
+     "https://www.businessday.co.za/world/americas/2026-12-28-trump-calls-cuba-direct-threat-to-us-after-ordering-strikes-on-havana/"
+    ],
+    [
      "Militarnyi: EU agrees 22nd sanctions package (11 Dec)",
      "https://militarnyi.com/en/news/22nd-sanctions-package-eu-visa-restrictions-on-russia/"
     ],
@@ -2875,14 +2911,6 @@
     [
      "Rio Times: Europe Intelligence Brief (10 Dec)",
      "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-10-2026/"
-    ],
-    [
-     "Rio Times: Europe Intelligence Brief (3 Dec)",
-     "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-3-2026/"
-    ],
-    [
-     "Ukraine Ministry of Defence: November deep strikes on the Kerch Bridge, 8 refineries and 5 airfields (3 Dec)",
-     "https://mod.gov.ua/en/news/deep-strike-operations-kerch-bridge-november-2026"
     ]
    ]
   },
@@ -2892,9 +2920,9 @@
    "s": "Houthi strikes are reaching the heart of Riyadh, injuring 13 at the Kingdom Tower on 8–9 December.",
    "i": [
     [
-     "Houthi war on energy",
+     "Houthi war",
      5,
-     "The Houthis keep targeting Saudi energy sites, and another missile was intercepted on 24–25 December."
+     "Saudi airstrikes on Mocha killed dozens, Houthi officials say, and Houthi missiles and drones keep targeting Saudi energy sites."
     ],
     [
      "Shipping under attack",
@@ -2917,6 +2945,10 @@
    ],
    "src": [
     [
+     "Khaleej Times: Live updates, 29 December",
+     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
+    ],
+    [
      "Gulf News: Multiple casualties in tanker attack off Oman; UAE condemns Iran (25 Dec)",
      "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
     ],
@@ -2931,10 +2963,6 @@
     [
      "GlobalSecurity: Iran War Day 296 update (20 Dec)",
      "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
-    ],
-    [
-     "Gulf News: What UAE residents need to know, incl. tanker attack off Djibouti (18 Dec)",
-     "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-18-1.500788105"
     ]
    ],
    "e": {
@@ -2960,9 +2988,9 @@
    "s": "A student-led list won a parliamentary majority on 25 October, ending Aleksandar Vučić’s long dominance.",
    "i": [
     [
-     "Student-led government talks",
+     "Elections and a deadly blast",
      3,
-     "The Student List, with 140 of 250 seats, is still negotiating a government ahead of its February deadline."
+     "The president won 86.6% on thin turnout in late December, and a blast killed 20 people; the Student List is still forming a government."
     ],
     [
      "Kosovo",
@@ -2989,6 +3017,14 @@
    ],
    "src": [
     [
+     "Rio Times: Europe Intelligence Brief (28 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-monday-december-28-2026/"
+    ],
+    [
+     "Rio Times: Europe Intelligence Brief (22 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-tuesday-december-22-2026/"
+    ],
+    [
      "Rio Times: Europe Intelligence Brief (9 Dec)",
      "https://www.riotimesonline.com/europe-intelligence-brief-wednesday-december-9-2026/"
     ],
@@ -2999,10 +3035,6 @@
     [
      "Balkan Insight: ‘Dignity’ Promised as Serbia’s Parliament Elects New Speaker From Student List (19 Nov)",
      "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemt5d01hajBNdDNsZndiVENpY0hsVXhXRWVhbXVOSVlISXJtbGx6Z1J3azlpVWZGZWVaZnYyaXpwazdQWjB2T18ycFdsQWxoc1ZHRHVPVkVlZE1pajcwZVNEdUlOZnZ0VHR0bEJwUUF5b0xYWEV6LVVfc1l3dUJjdUtCTzRxZE9hd04xdWVWY3VocWtrelJBWW9jZWVaQlJHNjZJUXNPbjllY3BZOXNRUHdMbm1LeXc?oc=5"
-    ],
-    [
-     "European Interest: EU provides new momentum for Serbia (7 Nov)",
-     "https://www.europeaninterest.eu/moldova-hosts-high-level-platform-to-boost-digital-connectivity-in-europe-black-sea-south-caucasus-and-central-asia/"
     ]
    ],
    "e": {
@@ -3102,9 +3134,9 @@
    "s": "Stable coalition politics with infrastructure and trade pressures.",
    "i": [
     [
-     "Isolation from Washington",
+     "Jobs and US rift",
      3,
-     "South Africa, a founding G20 member, was not invited to the US-hosted Miami summit, while AGOA access ends in 2027 and a corruption verdict is due on 29 January."
+     "Unemployment stands at 33.7% with third-quarter growth of 0.4%; Pretoria condemned the US strikes on Cuba as aggression."
     ],
     [
      "Infrastructure and water",
@@ -3127,6 +3159,14 @@
    ],
    "src": [
     [
+     "Rio Times: Africa Intelligence Brief (26 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-saturday-december-26-2026/"
+    ],
+    [
+     "Business Day/Reuters: Trump calls Cuba a ‘direct threat’; Russia, China, Brazil denounce strikes (28 Dec)",
+     "https://www.businessday.co.za/world/americas/2026-12-28-trump-calls-cuba-direct-threat-to-us-after-ordering-strikes-on-havana/"
+    ],
+    [
      "Rio Times: Kenya’s Ruto at Trump’s Miami G20 summit (14 Dec)",
      "https://www.riotimesonline.com/kenya-ruto-trump-miami-g20-summit-2026/"
     ],
@@ -3137,14 +3177,6 @@
     [
      "Rio Times: Africa Intelligence Brief (2 Dec)",
      "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-december-2-2026/"
-    ],
-    [
-     "Sowetan: Mapisa-Nqakula verdict postponed to 29 January 2027 (3 Dec)",
-     "https://www.sowetan.co.za/news/2026-12-03-nosiviwe-mapisa-nqakula-home-for-christmas-as-verdict-delayed/"
-    ],
-    [
-     "EWN: Trump administration suspends South Africa from AGOA (2 Nov)",
-     "https://www.ewn.co.za/2026/11/02/2-accused-in-phala-phala-farm-theft-found-guilty"
     ]
    ],
    "e": {
@@ -3249,9 +3281,9 @@
      "Fewer than 70,000 people remain in El Fasher after the siege and RSF takeover."
     ],
     [
-     "Civilian toll and famine",
+     "Drone war on civilians",
      5,
-     "At least 2,230 civilians were killed between January and October 2026, more than 1,630 of them by drones, while famine conditions persist."
+     "Drones and landmines killed at least 33 civilians in West Kordofan and Blue Nile on 15 December, and drones hit the army’s headquarters in Gedaref."
     ],
     [
      "Arms embargo debate",
@@ -3269,6 +3301,10 @@
    ],
    "src": [
     [
+     "Rio Times: Africa Intelligence Brief (17 Dec)",
+     "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-17-2026/"
+    ],
+    [
      "Rio Times: Africa Intelligence Brief (9 Dec)",
      "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-december-9-2026/"
     ],
@@ -3283,10 +3319,6 @@
     [
      "OHCHR: Sudan: A fourth year of war brings mounting suffering for civilians (20 Nov)",
      "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU2ExSVNMakNBM0UxaUJzOU1SQk9OWW9hcmRqWWpkc1NyRVJ1VmdkbDhCZ0hrREpDazNUeTd5Mm5tcTN1c1MtdEhYQTNrNjVwcGcxUVpFYTVzaG5haG1BcUxMYk5Xak5tNWdvUE1BQ0dfN1FNaUpkcGlNeWNPaUFzMTM5MjczamFCWV9XS1pnMkJWZFNUbDYyOGVFRGJndUk?oc=5"
-    ],
-    [
-     "Jurist: RSF drone strikes in Sudan must be investigated as war crimes, rights group says (20 Nov)",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk1QbWFUekI4WjNqWmZ2RDM1aWZzMkNuRkxtb2M3a2JhdWhEa1ZzR2YyS202emNzVnRHUjN6SkxhckExTXMwakM2dy1YS1VsNkQxc3VvMUV4R296ZExYcjU4NXFWR2doN01jU1NLZDhjYVBKS01NQ1FiazFGTlJwNGVVLXNlTXRBS3RvbnJGeWdiQjdtSVdMOWhoQTF3aWNPdG5MVVhmUVNHTGMwXzk2SnZwT3pWaEE?oc=5"
     ]
    ],
    "e": {
@@ -3514,7 +3546,7 @@
     [
      "Strikes on cities and the grid",
      5,
-     "A drone crashed at the German embassy in Kyiv in early December as Russian strikes on cities and energy sites continue."
+     "Russia launched 229 drones on 27 December and overnight strikes blacked out Kyiv on 28 December, after a fragile holiday truce."
     ],
     [
      "Front line",
@@ -3522,12 +3554,20 @@
      "ISW assesses Russian forces took about 197 square kilometres in November while suffering their highest monthly casualties of the war."
     ],
     [
-     "Prisoners home, EU path open",
+     "Prisoners and Western support",
      3,
-     "Ukraine got 1,002 prisoners of war back in mid-December, the exchange agreed in Abu Dhabi; EU leaders agreed to open its remaining accession clusters by year-end, but EU budget talks have slipped to January."
+     "Ukraine is planning a 700-prisoner swap after getting 1,002 back in mid-December, while EU states argue over the US strike on Cuba."
     ]
    ],
    "src": [
+    [
+     "Rio Times: Europe Intelligence Brief (29 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-tuesday-december-29-2026/"
+    ],
+    [
+     "Rio Times: Europe Intelligence Brief (28 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-monday-december-28-2026/"
+    ],
     [
      "Rio Times: Europe Intelligence Brief (17 Dec)",
      "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-17-2026/"
@@ -3539,14 +3579,6 @@
     [
      "Interfax-Ukraine: EU ready to give Ukraine security guarantees (16 Dec)",
      "https://en.interfax.com.ua/news/general/1253705.html"
-    ],
-    [
-     "Kyiv Independent: Trump claims Putin wants a peace deal, Zelensky doesn’t (16 Dec)",
-     "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/"
-    ],
-    [
-     "Rio Times: Europe Intelligence Brief (9 Dec)",
-     "https://www.riotimesonline.com/europe-intelligence-brief-wednesday-december-9-2026/"
     ]
    ],
    "r": "Europe",
@@ -3733,12 +3765,12 @@
   "840": {
    "n": "United States",
    "l": 3,
-   "s": "Hosting the G20 while waging a war of attrition with Iran; the US death toll in the Iran war has reached 25.",
+   "s": "Fighting on two fronts: a blockade of Iran and, since 28 December, strikes on Cuba.",
    "i": [
     [
      "Iran war posture",
      4,
-     "Trump says there is ‘no immediate plan’ for new military action, while claiming the US ‘controls’ Iran’s oil and Hormuz and nears a ‘tremendous victory’; Iran says it downed three US drones."
+     "Trump says the US has ‘total control’ of Hormuz and Iran is in its ‘final period’; Israel’s Channel 12 reports he is seriously considering renewing the war, and Vance held three hours of talks with Israel’s national security adviser."
     ],
     [
      "Divided government",
@@ -3746,9 +3778,9 @@
      "Democrats won both the House and Senate on 3 November, as called by CBS News and NBC News, setting up clashes with the White House over war powers, budgets and trade."
     ],
     [
-     "Diplomacy at the G20",
-     3,
-     "The Miami summit ended on 15 December with a Doral Declaration signed by several countries rather than a joint statement, $625 billion in announced investments, deals with India and Vietnam, and an expanded Asia–Europe trade corridor."
+     "Strikes on Cuba",
+     4,
+     "US F-35s struck Havana on 28 December; lawmakers across the spectrum criticised the attack, allies were divided, and Russia, China and Brazil condemned it."
     ]
    ],
    "r": "Americas",
@@ -3761,24 +3793,24 @@
    ],
    "src": [
     [
+     "CNBC: Trump says US has ‘total control’ of Hormuz (29 Dec)",
+     "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+    ],
+    [
+     "Times of Israel: Trump ‘seriously considering renewing Iran war’ — report (29 Dec)",
+     "https://www.timesofisrael.com/liveblog-december-29-2026/"
+    ],
+    [
+     "AP via OPB: US strikes Cuba in a major escalation (28 Dec)",
+     "https://opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months"
+    ],
+    [
+     "Business Day/Reuters: Trump calls Cuba a ‘direct threat’; Russia, China, Brazil denounce strikes (28 Dec)",
+     "https://www.businessday.co.za/world/americas/2026-12-28-trump-calls-cuba-direct-threat-to-us-after-ordering-strikes-on-havana/"
+    ],
+    [
      "ABC News: Trump says ‘no immediate’ plans for military action against Iran (23 Dec)",
      "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
-    ],
-    [
-     "Gulf News: Trump claims US controls Iran’s oil and Hormuz; Iran says three US drones downed (25 Dec)",
-     "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
-    ],
-    [
-     "Iran International: Live updates (21 Dec)",
-     "https://www.iranintl.com/en/liveblog/202612126297"
-    ],
-    [
-     "GlobalSecurity: Iran War Day 296 update (20 Dec)",
-     "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
-    ],
-    [
-     "ABC News: Several tankers attacked in Strait of Hormuz, UKMTO says (15 Dec)",
-     "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
     ]
    ],
    "e": {
@@ -3874,9 +3906,9 @@
      "A new round of political dialogue has begun without María Corina Machado at the table; she wants elections in 2027, while the US-backed plan calls for a vote within six months of the presidency being declared vacant."
     ],
     [
-     "Oil sector reopening",
+     "Pardons and Maduro’s trial",
      3,
-     "Interim president Delcy Rodríguez is courting foreign oil investment, including at COP31, as US firms prepare to return."
+     "A pardon freed 182 prisoners without restoring documents, and Nicolás Maduro is due to stand trial in the US on 1 June 2027."
     ],
     [
      "Armed groups on the border",
@@ -3894,6 +3926,14 @@
    ],
    "src": [
     [
+     "Rio Times: Latin American Pulse (16 Dec)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-16-2026/"
+    ],
+    [
+     "Rio Times: Latin American Pulse (2 Dec)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-2-2026/"
+    ],
+    [
      "Folha PE: New round of Venezuelan dialogue begins without Machado (Nov)",
      "https://www.folhape.com.br/noticias/comeca-nova-rodada-de-dialogo-politico-na-venezuela-sem-machado-a/524094/"
     ],
@@ -3904,14 +3944,6 @@
     [
      "Latin Times: Venezuela negotiation round (14 Nov)",
      "https://www.latintimes.com/topics/argentina-poverty-rate"
-    ],
-    [
-     "CFR: Instability in Venezuela tracker",
-     "https://www.cfr.org/global-conflict-tracker/conflict/instability-venezuela"
-    ],
-    [
-     "ACLED: Latin America and the Caribbean analysis",
-     "https://acleddata.com/region/latin-america-and-caribbean"
     ]
    ],
    "e": {
@@ -3943,7 +3975,7 @@
     [
      "War with Saudi Arabia",
      5,
-     "The Houthis hit a Jazan power station and threaten Saudi Red Sea ports; Saudi strikes on Sanaa killed seven, Houthi media say."
+     "Houthi officials say a Saudi airstrike killed 28 to 37 people in Mocha on 29 December, as the war along the Red Sea coast intensifies."
     ],
     [
      "Red Sea shipping",
@@ -3966,6 +3998,10 @@
    ],
    "src": [
     [
+     "Khaleej Times: Live updates, 29 December",
+     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
+    ],
+    [
      "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
      "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
     ],
@@ -3980,10 +4016,6 @@
     [
      "Gulf News: 13 hurt in Riyadh attack; US tightens Iran sanctions (9 Dec)",
      "https://gulfnews.com/uae/middle-east-war-13-hurt-in-riyadh-attack-us-tightens-iran-sanctions-1.500776439"
-    ],
-    [
-     "France 24: US fighter jet downed over the Strait of Hormuz (5 Dec)",
-     "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
     ]
    ],
    "e": {
@@ -4066,9 +4098,9 @@
    "s": "A BNP government with a two-thirds majority, facing unrest fears as Sheikh Hasina plans a return.",
    "i": [
     [
-     "Political tension",
-     3,
-     "The BNP won a two-thirds majority in February; Sheikh Hasina’s plan to return has raised fears of unrest, after a dozen arrests over petrol bomb attacks."
+     "Hasina’s attempted return",
+     4,
+     "Former prime minister Sheikh Hasina was blocked at the border when she tried to return in late December, as Dhaka tightened security."
     ],
     [
      "Energy import costs",
@@ -4090,6 +4122,14 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Asia Intelligence Brief (28 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-monday-december-28-2026/"
+    ],
+    [
+     "Rio Times: Asia Intelligence Brief (21 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-monday-december-21-2026/"
+    ],
     [
      "AJA Newsbites (26 Nov)",
      "https://theasian.asia/archives/205668"
@@ -4136,9 +4176,9 @@
      "Tariffs and political disputes with Washington hit exporters."
     ],
     [
-     "Markets under pressure",
+     "Contraction and taxes",
      2,
-     "A US Fed rate rise and a strong dollar rattled Brazilian markets, while the government argues over new taxes."
+     "GDP fell 0.4% in the third quarter, the tax overhaul has slipped to March, and Brasília condemned the US strikes on Cuba."
     ]
    ],
    "r": "Americas",
@@ -4150,6 +4190,14 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Latin American Pulse (22 Dec)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-22-2026/"
+    ],
+    [
+     "Business Day/Reuters: Trump calls Cuba a ‘direct threat’; Russia, China, Brazil denounce strikes (28 Dec)",
+     "https://www.businessday.co.za/world/americas/2026-12-28-trump-calls-cuba-direct-threat-to-us-after-ordering-strikes-on-havana/"
+    ],
     [
      "Rio Times: Latin American Pulse (11 Dec)",
      "https://www.riotimesonline.com/latin-american-pulse-for-friday-december-11-2026/"
@@ -4187,9 +4235,9 @@
    "s": "Deep reform with currency and social risks.",
    "i": [
     [
-     "Currency pressure",
-     3,
-     "The peso has slipped to about 1,605 per dollar, while monthly inflation stalled at 2.2%."
+     "Recession and dollar shortage",
+     4,
+     "The economy shrank 1.8% year on year in October after entering recession; repeated blackouts and a scramble for dollars follow an IMF disbursement of about $900 million."
     ],
     [
      "Iran tensions",
@@ -4212,16 +4260,24 @@
    ],
    "src": [
     [
+     "Rio Times: Latin American Pulse (22 Dec)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-22-2026/"
+    ],
+    [
+     "Rio Times: Latin American Pulse (29 Dec)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-29-2026/"
+    ],
+    [
+     "Rio Times: Latin American Pulse (16 Dec)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-16-2026/"
+    ],
+    [
      "Rio Times: Latin American Pulse (28 Nov)",
      "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/"
     ],
     [
      "Rio Times: Latin American Pulse (13 Nov)",
      "https://www.riotimesonline.com/latin-american-pulse-for-friday-november-13-2026/"
-    ],
-    [
-     "Rio Times: Latin American Pulse (12 Nov)",
-     "https://www.riotimesonline.com/latin-american-pulse-for-thursday-november-12-2026/"
     ]
    ],
    "e": {
@@ -4314,9 +4370,9 @@
      "Iran has questioned Italy over the Kuwait base attack that killed two Italian technicians, after Rome said the drone was Iranian-made."
     ],
     [
-     "Public debt",
-     2,
-     "One of Europe’s highest debt burdens leaves little room for new spending."
+     "Energy costs",
+     3,
+     "Energy prices are up about 50%, and Rome urged Washington to avoid escalation over Cuba."
     ],
     [
      "Strikes and unrest",
@@ -4351,6 +4407,14 @@
    },
    "src": [
     [
+     "Rio Times: Europe Intelligence Brief (22 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-tuesday-december-22-2026/"
+    ],
+    [
+     "Rio Times: Europe Intelligence Brief (29 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-tuesday-december-29-2026/"
+    ],
+    [
      "Gulf News: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold (30 Nov)",
      "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
     ],
@@ -4361,14 +4425,6 @@
     [
      "AND Magazine: Morning Brief, 28 November",
      "https://andmagazine.substack.com/p/morning-brief-28-november-2026"
-    ],
-    [
-     "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
-    ],
-    [
-     "No1’s Daily Digest: 27 November",
-     "https://no1sdailydigest.substack.com/p/daily-digest-2026-11-27"
     ]
    ]
   },
@@ -4380,7 +4436,7 @@
     [
      "Forming a government",
      3,
-     "Alberto Núñez Feijóo’s People’s Party came first in the 29 November election on turnout of about 70%; the official count begins on 2 December and a PP-led government may depend on Vox."
+     "The People’s Party and Vox agreed on the speaker of parliament, a step toward a PP-led government, amid anger over a pardon."
     ],
     [
      "Corruption investigations",
@@ -4403,6 +4459,14 @@
    ],
    "src": [
     [
+     "Rio Times: Europe Intelligence Brief (24 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-24-2026/"
+    ],
+    [
+     "Rio Times: Europe Intelligence Brief (22 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-tuesday-december-22-2026/"
+    ],
+    [
      "Catalan News: World leaders react to Spanish general election results (30 Nov)",
      "https://www.catalannews.com/politics/item/world-leaders-react-to-spanish-general-election-results"
     ],
@@ -4413,10 +4477,6 @@
     [
      "Rio Times: Europe Intelligence Brief (19 Nov)",
      "https://www.riotimesonline.com/europe-intelligence-brief-thursday-november-19-2026/"
-    ],
-    [
-     "European Interest: Europe news, 11 November",
-     "https://www.europeaninterest.eu/drones-enter-baltic-countries-during-night-of-airstrikes/"
     ]
    ],
    "e": {
@@ -4672,9 +4732,9 @@
      "Finland’s eastern border crossings have been closed since late 2023 over migrant pressure attributed to Moscow."
     ],
     [
-     "Gulf of Finland incidents",
+     "Airspace incidents",
      3,
-     "Finland’s Border Guard reported smoke rising from the Russian cargo ship Sparta II in the Gulf of Finland on 21 November."
+     "Finland downed an object and identified a missile in late December, amid repeated Russian drone and air incidents near its border."
     ],
     [
      "Domestic politics and defence",
@@ -4708,6 +4768,14 @@
     "p": []
    },
    "src": [
+    [
+     "Rio Times: Europe Intelligence Brief (28 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-monday-december-28-2026/"
+    ],
+    [
+     "Rio Times: Europe Intelligence Brief (24 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-24-2026/"
+    ],
     [
      "AP via Goshen News: Russian cargo ship Sparta II in the Gulf of Finland (21 Nov)",
      "https://www.goshennews.com/news/national_news/russia-ukraine-war/image_a763a98e-34d5-5182-83de-4bbae49dad1e.html"
@@ -5897,9 +5965,9 @@
      "Mining rules and royalties matter greatly to investors."
     ],
     [
-     "Jobs and fuel",
+     "Rates and a mine spill",
      3,
-     "The government cut diesel prices to end a truckers’ strike, but unemployment figures show a slump in jobs."
+     "The central bank surprised with a rise to 4.75%, and authorities are responding to a mine spill that closed water intakes."
     ]
    ],
    "r": "Americas",
@@ -5911,6 +5979,14 @@
     ]
    ],
    "src": [
+    [
+     "Rio Times: Latin American Pulse (16 Dec)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-16-2026/"
+    ],
+    [
+     "Rio Times: Latin American Pulse (26 Dec)",
+     "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-26-2026/"
+    ],
     [
      "Rio Times: Latin American Pulse (28 Nov)",
      "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/"
@@ -6801,9 +6877,44 @@
    "c": [
     "840"
    ]
+  },
+  {
+   "start": "2027-06-01",
+   "when": "1 Jun 2027",
+   "title": "Maduro’s trial in the United States",
+   "text": "The ousted Venezuelan leader is due to stand trial in a US court.",
+   "c": [
+    "862",
+    "840"
+   ]
   }
  ],
  "log": [
+  {
+   "date": "30 Dec 2026",
+   "items": [
+    [
+     "192",
+     "Cuba raised from High to Severe after US strikes on Havana on 28 December and a diplomatic rupture."
+    ],
+    [
+     "840",
+     "US strikes Cuba; Trump reported to be weighing renewed war with Iran."
+    ],
+    [
+     "364",
+     "December is the worst month of the war for shipping: IMO counts 191 incidents."
+    ],
+    [
+     "158",
+     "Reported Trump remark on Taiwan and Chinese maritime operations unsettle Taipei."
+    ],
+    [
+     null,
+     "Full update: 36 countries, three chokepoints, the Maritime page and the China Monitor check."
+    ]
+   ]
+  },
   {
    "date": "25 Dec 2026",
    "items": [
@@ -7631,22 +7742,22 @@
    "lat": 26.57,
    "lon": 56.25,
    "l": 5,
-   "s": "Shipping is under the heaviest pressure of the war: crossings fell 41% in the latest week, and attacks reach Fujairah, Sohar and Basra.",
+   "s": "December was the worst month of the war for shipping; only escorted convoys are getting through, and hundreds of ships are waiting.",
    "i": [
     [
-     "Traffic falling again",
+     "Escorted convoys only",
      5,
-     "Crossings fell to 126 in the latest reported week, down 41% from 215; the Joint Maritime Information Centre calls deliberate hostile action ‘highly likely’."
+     "CENTCOM escorted 105 ships on 24–26 December, about 35 a day against 138 before the war, and around 310 ships were waiting at anchor on 27 December."
     ],
     [
-     "183 incidents since March",
+     "Worst month of the war",
      5,
-     "The IMO counts 183 shipping incidents and 30 seafarer casualties in Hormuz since 1 March; Iran claims up to 14 more ships hit mines in two days, which the US denies."
+     "The IMO has confirmed 191 incidents since the war began, more in December than any other month; tankers were hit off Khasab and Sohar and a Qatari tanker was struck on 29 December."
     ],
     [
-     "New Iranian restrictions",
-     4,
-     "From 1 January, ships calling at Israeli ports will be barred from Hormuz for 24 months, a restatement of existing policy that ISW says signals limited options to use force."
+     "War may resume",
+     5,
+     "Trump is reported to be weighing renewed strikes on Iran, while Tehran rules out talks until the blockade and sanctions are lifted."
     ]
    ],
    "c": [
@@ -7661,20 +7772,20 @@
    ],
    "src": [
     [
-     "The National: Iran steps up attacks on shipping as year draws to close (24 Dec)",
-     "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+     "Gulf News: What UAE residents need to know (29 Dec)",
+     "https://gulfnews.com/uae/usisrael-iran-war-9-things-uae-residents-need-to-know-today-dec-29-2026-1.500799113"
     ],
     [
-     "The National: Oil settles flat for the week even as Iran escalates ship attacks (25 Dec)",
-     "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+     "UANI: Iran shipping update (29 Dec)",
+     "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-29-2026"
     ],
     [
-     "Gulf News: 300 days of war: what UAE residents need to know (25 Dec)",
-     "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829"
+     "Times of Israel: Trump ‘seriously considering renewing Iran war’ — report (29 Dec)",
+     "https://www.timesofisrael.com/liveblog-december-29-2026/"
     ],
     [
-     "Straits.live: Hormuz tracker (21 Dec)",
-     "https://straits.live/"
+     "Gulf News: Trump claims ‘total control’ as two tankers hit off Oman (29 Dec)",
+     "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
     ]
    ]
   },
@@ -7694,7 +7805,7 @@
     [
      "Houthi–Saudi war",
      5,
-     "The Houthis struck Saudi Arabia’s Farasan port in the Red Sea with ballistic missiles on 4–5 December."
+     "Houthi officials say a Saudi airstrike killed dozens in Mocha on 29 December, and the tanker MT Lilac sank off Djibouti on 16–17 December."
     ],
     [
      "Gulf of Aden attacks",
@@ -7712,6 +7823,10 @@
    ],
    "src": [
     [
+     "Khaleej Times: Live updates, 29 December",
+     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
+    ],
+    [
      "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
      "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
     ],
@@ -7722,10 +7837,6 @@
     [
      "France 24: US fighter jet downed over the Strait of Hormuz (5 Dec)",
      "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
-    ],
-    [
-     "Al Jazeera: Iran war live, 28 November",
-     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
     ]
    ]
   },
@@ -7777,9 +7888,9 @@
    "s": "The main sea route for Ukrainian and Russian Black Sea exports, now with the Kerch Strait disrupted as well.",
    "i": [
     [
-     "Kerch Strait disrupted",
+     "Strikes on shipping and ports",
      4,
-     "Ukraine collapsed a 227-metre span of the Kerch Bridge on 17 November; experts expect the wreckage to disrupt Russian shipping through the strait for a long time."
+     "Russia keeps striking Ukrainian ports and energy, and war-risk quotes in Russian and Ukrainian waters have exceeded 40% of a ship’s value at the extreme."
     ],
     [
      "Strikes on ports and ships",
@@ -7801,16 +7912,20 @@
    ],
    "src": [
     [
+     "Matrix News: War insurance costs surge in the Gulf and Black Sea (28 Dec)",
+     "https://web.matrixnews.in/news/lsloqpiek7fmg/war-insurance-costs-for-ships-surge-in-the-gulf-and-black-sea"
+    ],
+    [
+     "Rio Times: Europe Intelligence Brief (28 Dec)",
+     "https://www.riotimesonline.com/europe-intelligence-brief-monday-december-28-2026/"
+    ],
+    [
      "Interfax-Ukraine: Kerch Bridge strike to disrupt Russian shipping (17 Nov)",
      "https://en.interfax.com.ua/news/general/1237852.html"
     ],
     [
      "Interfax-Ukraine: Russian strikes on Odesa kill 4, injure 9 (18 Nov)",
      "https://en.interfax.com.ua/news/general/1238488.html"
-    ],
-    [
-     "India Seatrade News: War-risk premiums jump in Black Sea (1 Nov)",
-     "https://indiaseatradenews.com/war-risk-premiums-jump-in-black-sea/"
     ]
    ]
   },
@@ -7828,9 +7943,9 @@
      "Chinese ships and aircraft operate around Taiwan daily; Taiwan’s coast guard drove four Chinese ships from Kinmen waters on 10 November."
     ],
     [
-     "Post-election pressure",
-     3,
-     "China sent warplanes around Taiwan’s 28 November local elections and renewed its call for ‘reunification’ after DPP gains."
+     "Chinese operations",
+     4,
+     "China ran a second maritime operation east of Taiwan from 24 to 28 December, and a reported Trump remark that Taiwan is part of China unsettled Taipei."
     ],
     [
      "Insurance and rerouting",
@@ -7846,16 +7961,20 @@
    ],
    "src": [
     [
+     "Rio Times: Asia Intelligence Brief (28 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-monday-december-28-2026/"
+    ],
+    [
+     "Rio Times: Asia Intelligence Brief (24 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-thursday-december-24-2026-2/"
+    ],
+    [
+     "Rio Times: Asia Intelligence Brief (29 Dec)",
+     "https://www.riotimesonline.com/asia-intelligence-brief-tuesday-december-29-2026/"
+    ],
+    [
      "BusinessDay/Reuters: China vows ‘reunification’ after DPP election gains (29 Nov)",
      "https://www.businessday.co.za/world/asia/2026-11-29-china-vows-reunification-after-taiwan-election-gains-for-dpp/"
-    ],
-    [
-     "Pacific Winds: Indo-Pacific security digest (12 Nov)",
-     "https://pcisguam.substack.com/p/pacific-winds-20261112"
-    ],
-    [
-     "IMF PortWatch: Daily chokepoint transits (via Faultline maritime data)",
-     "https://portwatch.imf.org/"
     ]
    ]
   },
