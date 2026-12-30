@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T07:23+00:00",
+ "updated": "2026-12-30T19:56+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 44 event files read, signals for 107 countries"
+  "gdelt": "ok: 48 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
@@ -595,7 +595,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cub.html"
    },
    "uk": {
-    "updated": "2026-12-28",
+    "updated": "2026-12-30",
     "url": "https://www.gov.uk/foreign-travel-advice/cuba"
    },
    "hazards": [],
@@ -3811,7 +3811,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgd.html"
    },
    "uk": {
-    "updated": "2026-12-28",
+    "updated": "2026-12-30",
     "url": "https://www.gov.uk/foreign-travel-advice/bangladesh"
    },
    "hazards": [],
