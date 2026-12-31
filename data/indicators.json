@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T07:28+00:00",
+ "updated": "2026-12-31T20:15+00:00",
  "status": {
   "us": "ok",
   "uk": "ok",
   "gdacs": "ok",
   "ofac": "ok",
-  "gdelt": "ok: 47 event files read, signals for 107 countries"
+  "gdelt": "ok: 48 event files read, signals for 107 countries"
  },
  "method": {
   "weights": {
@@ -1391,7 +1391,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.isr.html"
    },
    "uk": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-31",
     "url": "https://www.gov.uk/foreign-travel-advice/israel"
    },
    "hazards": [],
@@ -2380,7 +2380,7 @@
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.per.html"
    },
    "uk": {
-    "updated": "2026-11-26",
+    "updated": "2026-12-31",
     "url": "https://www.gov.uk/foreign-travel-advice/peru"
    },
    "hazards": [],
