@@ -1,5 +1,5 @@
 {
- "assessed": "30 December 2026",
+ "assessed": "2 January 2027",
  "countries": {
   "100": {
    "n": "Bulgaria",
@@ -624,7 +624,7 @@
     [
      "US military strikes",
      5,
-     "US F-35s struck a military facility and naval shipyard in the Port of Havana on 28 December, which Trump said targeted a drone and missile programme; Trump says no further strikes are imminent but threatens a ‘much more powerful’ attack if Cuba retaliates, and the NYT reports Washington has pressed Cuba’s leaders to go into exile."
+     "The US cites alleged Iranian drones and advisers to justify its 28 December strikes, which Iran calls a lie; Trump signals he expects the Castro family to leave Cuba, and Raúl Castro says Cuba can ‘overcome all obstacles’."
     ],
     [
      "Diplomatic rupture",
@@ -651,6 +651,14 @@
    ],
    "src": [
     [
+     "Al Jazeera: Did Iran supply Cuba with drones? What we know (1 Jan)",
+     "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims"
+    ],
+    [
+     "CBS News: Iran denies sending weapons to Cuba (1 Jan)",
+     "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/"
+    ],
+    [
      "AP via OPB: US strikes Cuba in a major escalation (28 Dec)",
      "https://opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months"
     ],
@@ -661,14 +669,6 @@
     [
      "Business Day/Reuters: Trump calls Cuba a ‘direct threat’; Russia, China, Brazil denounce strikes (28 Dec)",
      "https://www.businessday.co.za/world/americas/2026-12-28-trump-calls-cuba-direct-threat-to-us-after-ordering-strikes-on-havana/"
-    ],
-    [
-     "Nation Thailand/Reuters: Cuba breaks diplomatic ties with US after Havana strikes (28 Dec)",
-     "https://www.nationthailand.com/news/world/40075180"
-    ],
-    [
-     "Clash Report: Cuba tells Eurasian bloc it faces ‘exceptionally adverse conditions’; GDP to shrink 12% (24 Dec)",
-     "https://clashreport.com/world/articles/d-az-canel-tells-russia-led-bloc-cuba-faces-exceptionally-adverse-conditions-0q4skhrpcpcm"
     ]
    ],
    "sx": {
@@ -943,7 +943,7 @@
     [
      "Strikes and hunger in Gaza",
      5,
-     "An Israeli strike in central Gaza on 6 December killed at least six people; the army said it targeted a senior Hamas leader."
+     "Israeli strikes killed at least 18 people across Gaza on 1 January, including children."
     ],
     [
      "Who governs Gaza",
@@ -966,6 +966,10 @@
    ],
    "src": [
     [
+     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
+     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+    ],
+    [
      "Al Jazeera: Iran war live, 6 December",
      "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
     ],
@@ -980,10 +984,6 @@
     [
      "Al Jazeera: Middle East news (12 Nov)",
      "https://www.aljazeera.com/middle-east/"
-    ],
-    [
-     "Washington Post: Storms flood Gaza’s tent cities (12 Nov)",
-     "https://www.washingtonpost.com/world/middle-east/"
     ]
    ],
    "sx": {
@@ -1305,44 +1305,44 @@
   "364": {
    "n": "Iran",
    "l": 5,
-   "s": "300 days into the war with the US and Israel. Iran is widening attacks on Gulf shipping while facing power cuts six days a week.",
+   "s": "The US and Israel resumed large-scale strikes on 2 January in ‘Operation True Alliance’, and Iran has fired missiles at Israel: the war has fully restarted after months of stalemate.",
    "i": [
     [
-     "Confrontation with the US Navy",
+     "Renewed US–Israeli campaign",
      5,
-     "Security council chief Rezaei ordered forces to strike US warships that come close, after the IRGC hit Kuwait’s Ali Al Salem base; Iran faces severe winter power and gas shortages."
+     "US and Israeli strikes hit Tehran, Mashhad, Isfahan, Tabriz, Bandar Abbas, Karaj and other cities early on 2 January; the IDF says the aim is to degrade Iran’s nuclear programme, and Trump cited Iran’s ‘brazen conduct’ and alleged chemical-weapons plans."
     ],
     [
-     "Worst month for shipping",
+     "Retaliation and Hormuz",
      5,
-     "The IMO has confirmed 191 incidents since the war began, with December the worst month; CENTCOM says it escorted only about 35 ships a day on 24–26 December against 138 before the war, and around 310 ships were waiting at anchor on 27 December."
+     "Iran fired a ‘first wave’ of missiles at Israel and has threatened to hit the global economy; Trump warns he will target Iran’s energy sites if it keeps retaliating. December was already the worst month of the war for shipping."
     ],
     [
-     "Talks blocked, war may resume",
+     "Depression at home",
      5,
-     "Tehran rules out talks unless sanctions and the blockade are lifted, while Trump is reported to be weighing renewed strikes; Iran urged the UN Security Council to condemn the US strikes on Cuba."
+     "The economy is in what Bessent calls a depression, with power cuts six days a week; Iran denies US claims that it supplied drones to Cuba."
     ]
    ],
    "src": [
     [
-     "UANI: Iran shipping update (29 Dec)",
-     "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-29-2026"
+     "CNN: US and Israel launch airstrikes against Iran in major, multi-day operation (2 Jan)",
+     "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
     ],
     [
-     "Gulf News: What UAE residents need to know (29 Dec)",
-     "https://gulfnews.com/uae/usisrael-iran-war-9-things-uae-residents-need-to-know-today-dec-29-2026-1.500799113"
+     "Euronews: US and Israel launch massive strikes across Iran; IDF names ‘Operation True Alliance’ (2 Jan)",
+     "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
     ],
     [
-     "Times of Israel: Trump ‘seriously considering renewing Iran war’ — report (29 Dec)",
-     "https://www.timesofisrael.com/liveblog-december-29-2026/"
+     "US News/Reuters: Blasts hit across Iran in apparent resumption of US strikes (2 Jan)",
+     "https://www.usnews.com/news/world/articles/2027-01-01/iran-renews-threats-to-hit-global-economy-if-us-strikes-again"
     ],
     [
-     "Khaleej Times: Live updates, 29 December",
-     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
+     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
+     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
     ],
     [
-     "Gulf News: Trump claims US controls Iran’s oil and Hormuz; Iran says three US drones downed (25 Dec)",
-     "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+     "CNBC: Will the Iran war end in 2027? (1 Jan)",
+     "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1356,18 +1356,18 @@
    "sc": [
     [
      "Base case",
-     50,
-     "The war of attrition continues: Hormuz traffic stays far below normal as Iran widens attacks on Gulf shipping, while Washington holds off new strikes and talks stall."
+     55,
+     "A multi-day US–Israeli campaign continues while Iran retaliates with missiles on Israel and attacks on US bases and shipping; Hormuz stays shut."
     ],
     [
      "Downside",
-     35,
-     "Major escalation: Israel or the US launches a large new strike campaign, or Iran tries to force the blockade with tanker convoys, widening attacks on Gulf infrastructure."
+     30,
+     "A wider energy war: Iran strikes Gulf oil and gas facilities and the US hits Iran’s energy sector, sending oil sharply higher."
     ],
     [
      "Upside",
      15,
-     "Interim deal: a sequenced easing of the blockade in return for Iran halting attacks and reopening Hormuz under coordinated passage."
+     "A short campaign is followed by ceasefire talks through Pakistan, Qatar or Oman."
     ]
    ],
    "e": {
@@ -1468,13 +1468,13 @@
   },
   "376": {
    "n": "Israel",
-   "l": 4,
-   "s": "Prime Minister Eisenkot has won Trump’s trust in their first meeting, with no immediate plan for new strikes on Iran.",
+   "l": 5,
+   "s": "Back at war with Iran: Israel joined the US in ‘Operation True Alliance’ on 2 January and is under Iranian missile fire.",
    "i": [
     [
-     "Return to war with Iran",
+     "War with Iran",
      5,
-     "The military says it is ready to strike Iran without US support, and the defence minister alleges Iran is developing chemical weapons."
+     "Israel and the US launched joint strikes on Iran early on 2 January; Iran fired missiles at Israel and sirens sounded nationwide. Prime Minister Eisenkot spoke to Trump on 1 January before the operation."
     ],
     [
      "Northern front with Hezbollah",
@@ -1482,9 +1482,9 @@
      "The IDF is striking in Lebanon again while Iran is reported to have raised Hezbollah’s readiness."
     ],
     [
-     "Iran decision pending",
+     "Minority government at war",
      4,
-     "Vice President Vance and National Security Adviser Nitzan Alon held three hours of talks on Iran, as Washington weighs renewing the war."
+     "Eisenkot’s minority government faces its first war test less than a month after taking office, while Israeli strikes killed at least 18 people in Gaza on 1 January."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1493,9 +1493,25 @@
     [
      "2026-11-04",
      4
+    ],
+    [
+     "2027-01-02",
+     5
     ]
    ],
    "src": [
+    [
+     "Euronews: US and Israel launch massive strikes across Iran; IDF names ‘Operation True Alliance’ (2 Jan)",
+     "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+    ],
+    [
+     "RFE/RL: Trump says US hitting Iran with ‘missile, aerial, drone attack’ (2 Jan)",
+     "https://www.rferl.org/a/blasts-reported-tehran-israel-us/33931815.html"
+    ],
+    [
+     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
+     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+    ],
     [
      "Iran International: Vance holds three-hour talks with Israeli security adviser (30 Dec)",
      "https://www.iranintl.com/en/liveblog/202612267802"
@@ -1503,18 +1519,6 @@
     [
      "Times of Israel: Trump ‘seriously considering renewing Iran war’ — report (29 Dec)",
      "https://www.timesofisrael.com/liveblog-december-29-2026/"
-    ],
-    [
-     "Times of Israel: Trump lauds Eisenkot’s victory, says no immediate plan to attack Iran (23 Dec)",
-     "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran/"
-    ],
-    [
-     "ABC News: Trump says ‘no immediate’ plans for military action against Iran (23 Dec)",
-     "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
-    ],
-    [
-     "GlobalSecurity: Iran War Day 296 update (20 Dec)",
-     "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
     ]
    ],
    "e": {
@@ -1867,8 +1871,8 @@
     ],
     [
      "US military presence",
-     3,
-     "Bases hosting US forces remain on Iran’s stated target list."
+     4,
+     "US bases in Kuwait, already hit by Iran in December, face a high risk of renewed Iranian strikes."
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1897,6 +1901,10 @@
    },
    "src": [
     [
+     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
+     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+    ],
+    [
      "ABC News: Trump says ‘no immediate’ plans for military action against Iran (23 Dec)",
      "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
     ],
@@ -1911,10 +1919,6 @@
     [
      "Gulf News: Saudi Arabia and Houthis trade strikes; US blockade and Iran claims (28 Nov)",
      "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810"
-    ],
-    [
-     "Gulf News: Saudi refinery attack kills worker; Iran denies deadly Kuwait strike (27 Nov)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
     ]
    ]
   },
@@ -2715,7 +2719,7 @@
     [
      "US basing exposure",
      4,
-     "Al Udeid makes Qatar a likely target if strikes on Iran resume. The US is drawing down embassy staff."
+     "Al Udeid and other US facilities are at high risk of Iranian retaliation after the renewed strikes on 2 January."
     ],
     [
      "Tankers under attack",
@@ -2754,6 +2758,10 @@
    },
    "src": [
     [
+     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
+     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+    ],
+    [
      "Khaleej Times: Live updates, 29 December",
      "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
     ],
@@ -2768,10 +2776,6 @@
     [
      "Straits Daily Brief (9 Dec)",
      "https://straits.live/briefs/2026-12-09"
-    ],
-    [
-     "Gulf News: 13 hurt in Riyadh attack; US tightens Iran sanctions (9 Dec)",
-     "https://gulfnews.com/uae/middle-east-war-13-hurt-in-riyadh-attack-us-tightens-iran-sanctions-1.500776439"
     ]
    ]
   },
@@ -2927,7 +2931,7 @@
     [
      "Shipping under attack",
      4,
-     "A Saudi-linked vessel was set on fire off Djibouti, while Riyadh presses Washington to ease tensions with Iran."
+     "Iran’s retaliation for the renewed US–Israeli strikes so far targets Israel, but US bases and energy sites in the kingdom are at high risk if the war widens."
     ],
     [
      "Energy infrastructure and finances",
@@ -2945,6 +2949,10 @@
    ],
    "src": [
     [
+     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
+     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+    ],
+    [
      "Khaleej Times: Live updates, 29 December",
      "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
     ],
@@ -2959,10 +2967,6 @@
     [
      "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
      "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
-    ],
-    [
-     "GlobalSecurity: Iran War Day 296 update (20 Dec)",
-     "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
     ]
    ],
    "e": {
@@ -3414,7 +3418,7 @@
     [
      "Hormuz chokepoint",
      4,
-     "Shipping attacks near Hormuz threaten ports, bunkering and energy exports."
+     "Renewed US–Israeli strikes on Iran on 2 January raise the risk of Iranian attacks on UAE ports, bases and energy hubs."
     ],
     [
      "Horn of Africa disputes",
@@ -3448,6 +3452,10 @@
    },
    "src": [
     [
+     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
+     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+    ],
+    [
      "Gulf News: Multiple casualties in tanker attack off Oman; UAE condemns Iran (25 Dec)",
      "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
     ],
@@ -3462,10 +3470,6 @@
     [
      "Al Jazeera: Iran war live, eight oil tankers hit in record single-day toll (18 Dec)",
      "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
-    ],
-    [
-     "Straits Daily Brief (14 Dec)",
-     "https://straits.live/briefs/2026-12-14"
     ]
    ]
   },
@@ -3704,9 +3708,9 @@
      "The Bank of England raised its rate to 4% in November as the Gulf war pushes up energy costs."
     ],
     [
-     "G20 presidency",
-     2,
-     "The UK took over the G20 presidency for 2027 from the US at the close of the Miami summit."
+     "Iran war exposure",
+     3,
+     "London temporarily withdrew its diplomatic staff from Iran on 1 January as a precaution before the renewed strikes."
     ],
     [
      "EU reset and public finances",
@@ -3724,6 +3728,10 @@
    ],
    "src": [
     [
+     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
+     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+    ],
+    [
      "Jerusalem Post: Trump concludes G20, hands presidency to UK (15 Dec)",
      "https://www.jpost.com/international/article-918342"
     ],
@@ -3738,10 +3746,6 @@
     [
      "Rio Times: Europe Intelligence Brief (6 Nov)",
      "https://www.riotimesonline.com/europe-intelligence-brief-friday-november-6-2026/"
-    ],
-    [
-     "Rio Times: Europe Intelligence Brief (21 Nov)",
-     "https://www.riotimesonline.com/europe-intelligence-brief-saturday-november-21-2026/"
     ]
    ],
    "e": {
@@ -3768,9 +3772,9 @@
    "s": "Fighting on two fronts: a blockade of Iran and, since 28 December, strikes on Cuba.",
    "i": [
     [
-     "Iran war posture",
+     "War with Iran resumes",
      4,
-     "Trump says the US has ‘total control’ of Hormuz and Iran is in its ‘final period’; Israel’s Channel 12 reports he is seriously considering renewing the war, and Vance held three hours of talks with Israel’s national security adviser."
+     "Trump ordered a ‘missile, aerial and drone attack’ on Iran on 1–2 January, reportedly over some advisers’ objections, and threatens Iran’s energy infrastructure if it retaliates; the new Congress convenes on 3 January."
     ],
     [
      "Divided government",
@@ -3778,9 +3782,9 @@
      "Democrats won both the House and Senate on 3 November, as called by CBS News and NBC News, setting up clashes with the White House over war powers, budgets and trade."
     ],
     [
-     "Strikes on Cuba",
+     "Cuba and the region",
      4,
-     "US F-35s struck Havana on 28 December; lawmakers across the spectrum criticised the attack, allies were divided, and Russia, China and Brazil condemned it."
+     "Washington claims Iran supplied Cuba with drones, which Tehran calls a lie, and Trump signals he expects the Castro family to leave Cuba."
     ]
    ],
    "r": "Americas",
@@ -3793,24 +3797,24 @@
    ],
    "src": [
     [
+     "RFE/RL: Trump says US hitting Iran with ‘missile, aerial, drone attack’ (2 Jan)",
+     "https://www.rferl.org/a/blasts-reported-tehran-israel-us/33931815.html"
+    ],
+    [
+     "Türkiye Today: Trump orders major strikes despite advisers’ objections (2 Jan)",
+     "https://www.turkiyetoday.com/region/us-launches-new-airstrikes-on-iran-as-explosions-rock-tehran-mashhad-and-other-cities-3235704"
+    ],
+    [
+     "Al Jazeera: Did Iran supply Cuba with drones? (1 Jan)",
+     "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims"
+    ],
+    [
      "CNBC: Trump says US has ‘total control’ of Hormuz (29 Dec)",
      "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
     ],
     [
      "Times of Israel: Trump ‘seriously considering renewing Iran war’ — report (29 Dec)",
      "https://www.timesofisrael.com/liveblog-december-29-2026/"
-    ],
-    [
-     "AP via OPB: US strikes Cuba in a major escalation (28 Dec)",
-     "https://opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months"
-    ],
-    [
-     "Business Day/Reuters: Trump calls Cuba a ‘direct threat’; Russia, China, Brazil denounce strikes (28 Dec)",
-     "https://www.businessday.co.za/world/americas/2026-12-28-trump-calls-cuba-direct-threat-to-us-after-ordering-strikes-on-havana/"
-    ],
-    [
-     "ABC News: Trump says ‘no immediate’ plans for military action against Iran (23 Dec)",
-     "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
     ]
    ],
    "e": {
@@ -3975,7 +3979,7 @@
     [
      "War with Saudi Arabia",
      5,
-     "Houthi officials say a Saudi airstrike killed 28 to 37 people in Mocha on 29 December, as the war along the Red Sea coast intensifies."
+     "Saudi airstrikes on a northwestern port city killed at least six people on 31 December, Houthi officials say, part of a wave that killed at least 17."
     ],
     [
      "Red Sea shipping",
@@ -3998,6 +4002,10 @@
    ],
    "src": [
     [
+     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
+     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+    ],
+    [
      "Khaleej Times: Live updates, 29 December",
      "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
     ],
@@ -4012,10 +4020,6 @@
     [
      "ABC News: 13 injured after Riyadh tower hit by Houthis (9 Dec)",
      "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
-    ],
-    [
-     "Gulf News: 13 hurt in Riyadh attack; US tightens Iran sanctions (9 Dec)",
-     "https://gulfnews.com/uae/middle-east-war-13-hurt-in-riyadh-attack-us-tightens-iran-sanctions-1.500776439"
     ]
    ],
    "e": {
@@ -6451,7 +6455,7 @@
     [
      "US Fifth Fleet host",
      4,
-     "As home to the US Navy’s Fifth Fleet, Bahrain sits on Iran’s stated target list."
+     "As host of the US Fifth Fleet, Bahrain faces a high risk of Iranian retaliation after the renewed strikes."
     ],
     [
      "Hormuz exposure",
@@ -6460,6 +6464,10 @@
     ]
    ],
    "src": [
+    [
+     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
+     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+    ],
     [
      "ABC News: IRGC says Bahrain attacks targeted US Patriot sites (22 Nov)",
      "https://abcnews.com/International/live-updates/iran-live-updates-tanker-attacked-strait-hormuz-ukmto/?id=138171071"
@@ -6813,26 +6821,6 @@
  },
  "events": [
   {
-   "start": "2027-01-01",
-   "when": "1 Jan 2027",
-   "title": "US 50% tariff on Canadian cars",
-   "text": "A new US tariff on Canadian vehicle exports takes effect.",
-   "c": [
-    "124",
-    "840"
-   ]
-  },
-  {
-   "start": "2027-01-01",
-   "when": "1 Jan 2027",
-   "title": "Iran’s Hormuz ban on ships visiting Israeli ports",
-   "text": "Ships calling at Israeli ports from this date face a 24-month ban on transiting Hormuz.",
-   "c": [
-    "364",
-    "376"
-   ]
-  },
-  {
    "start": "2027-01-03",
    "when": "3 Jan 2027",
    "title": "New US Congress takes office",
@@ -6890,6 +6878,31 @@
   }
  ],
  "log": [
+  {
+   "date": "2 Jan 2027",
+   "items": [
+    [
+     "364",
+     "The US and Israel launch ‘Operation True Alliance’, renewed strikes across Iran; Iran fires missiles at Israel."
+    ],
+    [
+     "376",
+     "Israel raised from High to Severe as it comes under Iranian missile fire."
+    ],
+    [
+     "192",
+     "US claims Iran supplied drones to Cuba; Iran denies it."
+    ],
+    [
+     "826",
+     "Britain withdraws diplomatic staff from Iran."
+    ],
+    [
+     null,
+     "In effect from 1 January: Iran’s Hormuz ban on ships calling at Israeli ports, and the US 50% tariff on Canadian cars."
+    ]
+   ]
+  },
   {
    "date": "30 Dec 2026",
    "items": [
@@ -7742,7 +7755,7 @@
    "lat": 26.57,
    "lon": 56.25,
    "l": 5,
-   "s": "December was the worst month of the war for shipping; only escorted convoys are getting through, and hundreds of ships are waiting.",
+   "s": "The war has fully resumed: US and Israeli strikes on Iran on 2 January make a wider closure of Hormuz and attacks on Gulf energy more likely.",
    "i": [
     [
      "Escorted convoys only",
@@ -7755,9 +7768,9 @@
      "The IMO has confirmed 191 incidents since the war began, more in December than any other month; tankers were hit off Khasab and Sohar and a Qatari tanker was struck on 29 December."
     ],
     [
-     "War may resume",
+     "War resumes",
      5,
-     "Trump is reported to be weighing renewed strikes on Iran, while Tehran rules out talks until the blockade and sanctions are lifted."
+     "The US and Israel launched ‘Operation True Alliance’ on 2 January, and Iran is retaliating; Tehran has threatened to hit the global economy."
     ]
    ],
    "c": [
@@ -7772,20 +7785,20 @@
    ],
    "src": [
     [
+     "Euronews: US and Israel launch massive strikes across Iran; IDF names ‘Operation True Alliance’ (2 Jan)",
+     "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+    ],
+    [
+     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
+     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
+    ],
+    [
      "Gulf News: What UAE residents need to know (29 Dec)",
      "https://gulfnews.com/uae/usisrael-iran-war-9-things-uae-residents-need-to-know-today-dec-29-2026-1.500799113"
     ],
     [
      "UANI: Iran shipping update (29 Dec)",
      "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-29-2026"
-    ],
-    [
-     "Times of Israel: Trump ‘seriously considering renewing Iran war’ — report (29 Dec)",
-     "https://www.timesofisrael.com/liveblog-december-29-2026/"
-    ],
-    [
-     "Gulf News: Trump claims ‘total control’ as two tankers hit off Oman (29 Dec)",
-     "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
     ]
    ]
   },

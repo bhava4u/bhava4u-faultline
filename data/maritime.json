@@ -1,5 +1,5 @@
 {
- "assessed": "30 December 2026",
+ "assessed": "2 January 2027",
  "note": "Analyst layer for the Maritime risk page. Edit this file to update outlooks, premiums and incidents. Chokepoint names, threat levels, summaries and issues come from data/risk.json so the two pages stay in step.",
  "live_base": "https://raw.githubusercontent.com/bhava4u/bhava4u-faultline/maritime-data/",
  "zones": [
@@ -196,28 +196,28 @@
     "2026-02-26"
    ],
    "baseline_label": "the four months before the war",
-   "status": "Closed to normal traffic; escorted convoys only",
+   "status": "War resumed; escorted convoys only",
    "outlook": {
     "horizon": "Next 30 days",
-    "confidence": "Medium",
+    "confidence": "Low",
     "scenarios": [
      [
-      "Stays near-closed",
+      "Shut amid renewed war",
       60,
-      "Escorted convoys keep a fraction of traffic moving while Iran keeps hitting tankers in and around the strait, off Fujairah, Sohar and Basra."
+      "Renewed US–Israeli strikes and Iranian retaliation keep Hormuz effectively closed, with only escorted convoys moving."
      ],
      [
-      "Wider escalation",
+      "Energy war",
       30,
-      "The US resumes large-scale strikes on Iran, which Trump is reported to be weighing, and Iran widens attacks on Gulf terminals and shipping."
+      "Iran strikes Gulf terminals and shipping while the US hits Iran’s energy sector, halting even escorted traffic."
      ],
      [
-      "Partial reopening",
+      "Quick ceasefire",
       10,
-      "A US–Iran understanding allows licensed transits, but mine risk keeps volumes low."
+      "A short campaign ends in ceasefire talks, but mine risk keeps volumes low."
      ]
     ],
-    "why": "December was the worst month of the war for shipping, with the IMO confirming 191 incidents since it began. CENTCOM escorted only about 35 ships a day on 24–26 December, around 310 were waiting at anchor, Trump is reported to be weighing renewed strikes, and Tehran rules out talks until the blockade ends."
+    "why": "The US and Israel launched ‘Operation True Alliance’ on 2 January after the worst month of the war for shipping, Iran is firing missiles at Israel and threatening the global economy, and Trump has threatened Iran’s energy sites. Confidence is low because the situation is changing by the hour."
    },
    "resolution": "Months rather than weeks. Even after a deal, owners and insurers would wait for mine clearance and a run of incident-free transits.",
    "expect": [
@@ -940,6 +940,22 @@
   }
  },
  "incidents": [
+  {
+   "date": "2027-01-02",
+   "choke": "strait-of-hormuz",
+   "lat": 27.18,
+   "lon": 56.27,
+   "approx": true,
+   "type": "Strike",
+   "title": "US and Israel resume strikes on Iran, including Bandar Abbas",
+   "text": "Explosions were reported in Bandar Abbas, Iran’s main port on the strait, as part of ‘Operation True Alliance’.",
+   "src": [
+    [
+     "RFE/RL: Trump says US hitting Iran with ‘missile, aerial, drone attack’ (2 Jan)",
+     "https://www.rferl.org/a/blasts-reported-tehran-israel-us/33931815.html"
+    ]
+   ]
+  },
   {
    "date": "2026-12-29",
    "choke": "strait-of-hormuz",
