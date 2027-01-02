@@ -1310,7 +1310,7 @@
     [
      "Strikes on leaders and nuclear sites",
      5,
-     "US and Israeli strikes hit military and nuclear sites including Fordow, as well as roads, bridges and railways, and targeted senior leaders; the fate of Supreme Leader Mojtaba Khamenei is not known. Iran’s health ministry reports 97 killed and 389 wounded."
+     "Israel says it targeted Supreme Leader Mojtaba Khamenei at his shelter in Mashhad; Trump puts the chance that he and IRGC commander Ahmad Vahidi were killed at ‘50-50, maybe 70-30’, while Araghchi says he is alive. Iranian media confirmed Saeed Jalili’s death, and strikes hit Fordow, suspected chemical-weapons sites and missile and drone stores; Iran reports 97 killed."
     ],
     [
      "Retaliation across the region",
@@ -1325,24 +1325,24 @@
    ],
    "src": [
     [
+     "Iran International: Khamenei’s fate unknown as US and Israel resume war (2 Jan)",
+     "https://www.iranintl.com/en/202701029854"
+    ],
+    [
+     "Arab News: Iranian leader’s fate unknown after massive wave of strikes (2 Jan)",
+     "https://www.arabnews.com/middle-east/iranian-leaders-fate-unknown-after-us-and-israel-launch-massive-wave-of-strikes-3018525"
+    ],
+    [
+     "ABC (Australia): Araghchi ‘confident’ Khamenei is alive (2 Jan)",
+     "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    ],
+    [
+     "SpecialEurasia: US–Israeli strikes on Iran and Tehran’s retaliation (2 Jan)",
+     "https://www.specialeurasia.com/2027/01/02/us-israel-strikes-iran-jan-2027/"
+    ],
+    [
      "Washington Times/AP: US and Israel target Iran’s leaders; Tehran’s retaliation kills at least 16 across the Gulf (2 Jan)",
      "https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/"
-    ],
-    [
-     "CS Monitor/AP: 97 killed and 389 wounded in Iran; Tehran retaliates across the Gulf (2 Jan)",
-     "https://www.csmonitor.com/World/Middle-East/2027/0102/israel-iran-trump-war-tehran-gulf?icid=rss"
-    ],
-    [
-     "Kyiv Independent: US, Israel strike Iran as Tehran retaliates, reigniting Middle East war (2 Jan)",
-     "https://kyivindependent.com/trump-announces-new-us-strikes-on-iran-threatens-to-destroy-energy-infrastructure/"
-    ],
-    [
-     "Wikipedia: 2027 United States–Israeli strikes on Iran",
-     "https://en.wikipedia.org/wiki/2027_United_States_strikes_on_Iran"
-    ],
-    [
-     "CNN: US and Israel launch airstrikes against Iran in major, multi-day operation (2 Jan)",
-     "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1399,9 +1399,9 @@
    "s": "A battleground between Iran-aligned militias and the US.",
    "i": [
     [
-     "Militias and US strikes",
+     "Strikes reach Iraq",
      4,
-     "Kataib Hezbollah says it is committed to a weapons agreement with the government, after a reported US strike in southern Iraq killed Iranians."
+     "The Popular Mobilisation Forces report 10 fighters killed and 10 wounded in strikes on 2 January, including in Baghdad’s Green Zone, Karbala and al-Qaim, as the renewed war spills into Iraq."
     ],
     [
      "Threats to Iraqi oil",
@@ -1424,6 +1424,10 @@
    ],
    "src": [
     [
+     "SpecialEurasia: US–Israeli strikes on Iran and Tehran’s retaliation (2 Jan)",
+     "https://www.specialeurasia.com/2027/01/02/us-israel-strikes-iran-jan-2027/"
+    ],
+    [
      "Iran International: Vance holds three-hour talks with Israeli security adviser (30 Dec)",
      "https://www.iranintl.com/en/liveblog/202612267802"
     ],
@@ -1438,10 +1442,6 @@
     [
      "AND Magazine: Morning Brief, 24 December",
      "https://andmagazine.substack.com/p/morning-brief-24-december-2026"
-    ],
-    [
-     "The National: Iran steps up attacks on shipping as year draws to close (24 Dec)",
-     "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
     ]
    ],
    "e": {
@@ -6918,8 +6918,16 @@
      "US–Israeli strikes hit Iran’s military, nuclear sites and leadership; Iran reports 97 dead."
     ],
     [
+     "364",
+     "Khamenei’s fate unconfirmed after Israel targets his Mashhad shelter; Iranian media confirm Saeed Jalili killed."
+    ],
+    [
      "376",
      "Israel raised to Severe: at least 30 Iranian missiles fired at Israel."
+    ],
+    [
+     "368",
+     "Strikes reach Iraq: 10 PMF fighters killed, including in Baghdad’s Green Zone."
     ],
     [
      "784",
