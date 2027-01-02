@@ -1305,17 +1305,17 @@
   "364": {
    "n": "Iran",
    "l": 5,
-   "s": "The US and Israel resumed large-scale strikes on 2 January in ‘Operation True Alliance’, and Iran has fired missiles at Israel: the war has fully restarted after months of stalemate.",
+   "s": "The US and Israel renewed the war on 2 January, striking military and nuclear sites and targeting Iran’s leadership; Iran has answered with missiles and drones on Israel and US bases across the Gulf.",
    "i": [
     [
-     "Renewed US–Israeli campaign",
+     "Strikes on leaders and nuclear sites",
      5,
-     "US and Israeli strikes hit Tehran, Mashhad, Isfahan, Tabriz, Bandar Abbas, Karaj and other cities early on 2 January; the IDF says the aim is to degrade Iran’s nuclear programme, and Trump cited Iran’s ‘brazen conduct’ and alleged chemical-weapons plans."
+     "US and Israeli strikes hit military and nuclear sites including Fordow, as well as roads, bridges and railways, and targeted senior leaders; the fate of Supreme Leader Mojtaba Khamenei is not known. Iran’s health ministry reports 97 killed and 389 wounded."
     ],
     [
-     "Retaliation and Hormuz",
+     "Retaliation across the region",
      5,
-     "Iran fired a ‘first wave’ of missiles at Israel and has threatened to hit the global economy; Trump warns he will target Iran’s energy sites if it keeps retaliating. December was already the worst month of the war for shipping."
+     "Iran’s ‘Fath al-Mobin’ operation fired at least 30 missiles at Israel and struck US embassies and bases in Bahrain, Kuwait, Qatar, the UAE, Saudi Arabia, Oman and Jordan; Trump warns Iran not to hit regional energy infrastructure."
     ],
     [
      "Depression at home",
@@ -1325,24 +1325,24 @@
    ],
    "src": [
     [
+     "Washington Times/AP: US and Israel target Iran’s leaders; Tehran’s retaliation kills at least 16 across the Gulf (2 Jan)",
+     "https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/"
+    ],
+    [
+     "CS Monitor/AP: 97 killed and 389 wounded in Iran; Tehran retaliates across the Gulf (2 Jan)",
+     "https://www.csmonitor.com/World/Middle-East/2027/0102/israel-iran-trump-war-tehran-gulf?icid=rss"
+    ],
+    [
+     "Kyiv Independent: US, Israel strike Iran as Tehran retaliates, reigniting Middle East war (2 Jan)",
+     "https://kyivindependent.com/trump-announces-new-us-strikes-on-iran-threatens-to-destroy-energy-infrastructure/"
+    ],
+    [
+     "Wikipedia: 2027 United States–Israeli strikes on Iran",
+     "https://en.wikipedia.org/wiki/2027_United_States_strikes_on_Iran"
+    ],
+    [
      "CNN: US and Israel launch airstrikes against Iran in major, multi-day operation (2 Jan)",
      "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
-    ],
-    [
-     "Euronews: US and Israel launch massive strikes across Iran; IDF names ‘Operation True Alliance’ (2 Jan)",
-     "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
-    ],
-    [
-     "US News/Reuters: Blasts hit across Iran in apparent resumption of US strikes (2 Jan)",
-     "https://www.usnews.com/news/world/articles/2027-01-01/iran-renews-threats-to-hit-global-economy-if-us-strikes-again"
-    ],
-    [
-     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
-     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
-    ],
-    [
-     "CNBC: Will the Iran war end in 2027? (1 Jan)",
-     "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
     ]
    ],
    "r": "Middle East & North Africa",
@@ -1357,17 +1357,17 @@
     [
      "Base case",
      55,
-     "A multi-day US–Israeli campaign continues while Iran retaliates with missiles on Israel and attacks on US bases and shipping; Hormuz stays shut."
+     "A multi-day US–Israeli campaign continues against Iran’s military, nuclear sites and leadership while Iran keeps firing at Israel and US bases across the Gulf."
     ],
     [
      "Downside",
      30,
-     "A wider energy war: Iran strikes Gulf oil and gas facilities and the US hits Iran’s energy sector, sending oil sharply higher."
+     "A wider energy war: Iran hits Gulf oil, gas or desalination plants and the US strikes Iran’s energy sector, sending oil sharply higher."
     ],
     [
      "Upside",
      15,
-     "A short campaign is followed by ceasefire talks through Pakistan, Qatar or Oman."
+     "A short, intense campaign ends in a ceasefire brokered by Pakistan, Qatar or Oman."
     ]
    ],
    "e": {
@@ -1474,7 +1474,7 @@
     [
      "War with Iran",
      5,
-     "Israel and the US launched joint strikes on Iran early on 2 January; Iran fired missiles at Israel and sirens sounded nationwide. Prime Minister Eisenkot spoke to Trump on 1 January before the operation."
+     "Iran fired at least 30 missiles at Israel on 2 January; no major damage was reported, but about 40 people were lightly injured seeking shelter. Iran claims hits on the Defence Ministry and the Palmachim and Haifa bases, which Israel has not confirmed."
     ],
     [
      "Northern front with Hezbollah",
@@ -1501,24 +1501,24 @@
    ],
    "src": [
     [
+     "Wikipedia: 2027 United States–Israeli strikes on Iran",
+     "https://en.wikipedia.org/wiki/2027_United_States_strikes_on_Iran"
+    ],
+    [
+     "Al Jazeera: Alerts issued as Iran attacks Gulf nations (2 Jan)",
+     "https://aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+    ],
+    [
+     "Washington Times/AP: US and Israel target Iran’s leaders; Tehran’s retaliation kills at least 16 across the Gulf (2 Jan)",
+     "https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/"
+    ],
+    [
      "Euronews: US and Israel launch massive strikes across Iran; IDF names ‘Operation True Alliance’ (2 Jan)",
      "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
     ],
     [
      "RFE/RL: Trump says US hitting Iran with ‘missile, aerial, drone attack’ (2 Jan)",
      "https://www.rferl.org/a/blasts-reported-tehran-israel-us/33931815.html"
-    ],
-    [
-     "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
-     "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
-    ],
-    [
-     "Iran International: Vance holds three-hour talks with Israeli security adviser (30 Dec)",
-     "https://www.iranintl.com/en/liveblog/202612267802"
-    ],
-    [
-     "Times of Israel: Trump ‘seriously considering renewing Iran war’ — report (29 Dec)",
-     "https://www.timesofisrael.com/liveblog-december-29-2026/"
     ]
    ],
    "e": {
@@ -1614,9 +1614,9 @@
    "s": "Hit by an Islamic State-linked attack and striking militants in southern Syria.",
    "i": [
     [
-     "Hormuz diplomacy",
-     3,
-     "Jordan and the EU have urged Mediterranean partners to back toll-free passage through Hormuz."
+     "Iranian retaliation",
+     4,
+     "Iran targeted Jordan on 2 January as part of its retaliation for the renewed US–Israeli strikes."
     ],
     [
      "US embassy drawdown",
@@ -1638,6 +1638,14 @@
     ]
    ],
    "src": [
+    [
+     "Wikipedia: 2027 United States–Israeli strikes on Iran",
+     "https://en.wikipedia.org/wiki/2027_United_States_strikes_on_Iran"
+    ],
+    [
+     "Washington Times/AP: US and Israel target Iran’s leaders; Tehran’s retaliation kills at least 16 across the Gulf (2 Jan)",
+     "https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/"
+    ],
     [
      "Iran International: Live updates (26 Nov)",
      "https://www.iranintl.com/en/liveblog/202611214578"
@@ -1856,13 +1864,13 @@
   },
   "414": {
    "n": "Kuwait",
-   "l": 4,
-   "s": "Within range of Iranian drones; the first deadly strike in months killed two foreign technicians on 26 November.",
+   "l": 5,
+   "s": "Under renewed Iranian attack on US bases after the war resumed on 2 January.",
    "i": [
     [
-     "Iranian strikes",
+     "Iranian strikes on US bases",
      5,
-     "Iran struck Kuwait again on 22 December, the day of the Trump–Eisenkot meeting."
+     "Iran struck US bases in Kuwait again on 2 January as part of retaliation that killed at least 16 people across the Gulf states."
     ],
     [
      "Export dependence on Hormuz",
@@ -1881,6 +1889,10 @@
     [
      "2026-11-04",
      4
+    ],
+    [
+     "2027-01-02",
+     5
     ]
    ],
    "e": {
@@ -1901,24 +1913,24 @@
    },
    "src": [
     [
+     "Al Jazeera: Alerts issued as Iran attacks Gulf nations (2 Jan)",
+     "https://aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+    ],
+    [
+     "Washington Times/AP: US and Israel target Iran’s leaders; Tehran’s retaliation kills at least 16 across the Gulf (2 Jan)",
+     "https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/"
+    ],
+    [
+     "Wikipedia: 2027 United States–Israeli strikes on Iran",
+     "https://en.wikipedia.org/wiki/2027_United_States_strikes_on_Iran"
+    ],
+    [
      "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
      "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
     ],
     [
      "ABC News: Trump says ‘no immediate’ plans for military action against Iran (23 Dec)",
      "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
-    ],
-    [
-     "Just Security: Early Edition, 14 December",
-     "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
-    ],
-    [
-     "Al Jazeera: Iran war live, 28 November",
-     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194375"
-    ],
-    [
-     "Gulf News: Saudi Arabia and Houthis trade strikes; US blockade and Iran claims (28 Nov)",
-     "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810"
     ]
    ]
   },
@@ -2253,9 +2265,9 @@
    "s": "Outside the fighting but close to the shipping lanes where it happens.",
    "i": [
     [
-     "Attacks off Khasab and Sohar",
-     5,
-     "Two tankers were hit near Khasab on 28 December, injuring a crew member, after attacks off Sohar caused multiple casualties."
+     "Iranian retaliation",
+     4,
+     "Iran targeted Oman in its 2 January retaliation, even though Muscat has long served as a mediator."
     ],
     [
      "Mediation channel",
@@ -2278,6 +2290,14 @@
    ],
    "src": [
     [
+     "Wikipedia: 2027 United States–Israeli strikes on Iran",
+     "https://en.wikipedia.org/wiki/2027_United_States_strikes_on_Iran"
+    ],
+    [
+     "Washington Times/AP: US and Israel target Iran’s leaders; Tehran’s retaliation kills at least 16 across the Gulf (2 Jan)",
+     "https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/"
+    ],
+    [
      "Gulf News: Trump claims ‘total control’ as two tankers hit off Oman (29 Dec)",
      "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
     ],
@@ -2288,14 +2308,6 @@
     [
      "The National: Oil settles flat for the week even as Iran escalates ship attacks (25 Dec)",
      "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
-    ],
-    [
-     "Al Jazeera: Iran war live, eight oil tankers hit in record single-day toll (18 Dec)",
-     "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
-    ],
-    [
-     "Gulf News: What UAE residents need to know, incl. tanker attack off Djibouti (18 Dec)",
-     "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-18-1.500788105"
     ]
    ],
    "e": {
@@ -2713,13 +2725,13 @@
   },
   "634": {
    "n": "Qatar",
-   "l": 4,
-   "s": "Hosts the largest US air base in the region and ships almost all its LNG through Hormuz.",
+   "l": 5,
+   "s": "Under Iranian attack on US facilities after the war resumed, despite its role as a mediator.",
    "i": [
     [
-     "US basing exposure",
-     4,
-     "Al Udeid and other US facilities are at high risk of Iranian retaliation after the renewed strikes on 2 January."
+     "Attacks on US facilities",
+     5,
+     "Iran targeted US installations in Qatar on 2 January, including the area around Al Udeid; at least 16 people were killed across the Gulf states."
     ],
     [
      "Tankers under attack",
@@ -2738,6 +2750,10 @@
     [
      "2026-11-04",
      4
+    ],
+    [
+     "2027-01-02",
+     5
     ]
    ],
    "e": {
@@ -2758,24 +2774,24 @@
    },
    "src": [
     [
+     "Al Jazeera: Alerts issued as Iran attacks Gulf nations (2 Jan)",
+     "https://aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+    ],
+    [
+     "Washington Times/AP: US and Israel target Iran’s leaders; Tehran’s retaliation kills at least 16 across the Gulf (2 Jan)",
+     "https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/"
+    ],
+    [
+     "Wikipedia: 2027 United States–Israeli strikes on Iran",
+     "https://en.wikipedia.org/wiki/2027_United_States_strikes_on_Iran"
+    ],
+    [
      "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
      "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
     ],
     [
      "Khaleej Times: Live updates, 29 December",
      "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
-    ],
-    [
-     "Gulf News: 300 days of war: what UAE residents need to know (25 Dec)",
-     "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829"
-    ],
-    [
-     "Gulf News: Multiple casualties in tanker attack off Oman; UAE condemns Iran (25 Dec)",
-     "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
-    ],
-    [
-     "Straits Daily Brief (9 Dec)",
-     "https://straits.live/briefs/2026-12-09"
     ]
    ]
   },
@@ -2920,13 +2936,13 @@
   },
   "682": {
    "n": "Saudi Arabia",
-   "l": 4,
-   "s": "Houthi strikes are reaching the heart of Riyadh, injuring 13 at the Kingdom Tower on 8–9 December.",
+   "l": 5,
+   "s": "Targeted by Iranian ballistic missiles on 2 January while fighting a war with the Houthis.",
    "i": [
     [
-     "Houthi war",
+     "Iranian ballistic missiles",
      5,
-     "Saudi airstrikes on Mocha killed dozens, Houthi officials say, and Houthi missiles and drones keep targeting Saudi energy sites."
+     "Saudi air defences intercepted five Iranian ballistic missiles aimed at the Al-Kharj area, which hosts US forces, on 2 January, on top of the Houthi war on Saudi energy sites."
     ],
     [
      "Shipping under attack",
@@ -2945,9 +2961,25 @@
     [
      "2026-11-04",
      4
+    ],
+    [
+     "2027-01-02",
+     5
     ]
    ],
    "src": [
+    [
+     "Al Jazeera: Alerts issued as Iran attacks Gulf nations (2 Jan)",
+     "https://aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+    ],
+    [
+     "Washington Times/AP: US and Israel target Iran’s leaders; Tehran’s retaliation kills at least 16 across the Gulf (2 Jan)",
+     "https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/"
+    ],
+    [
+     "Wikipedia: 2027 United States–Israeli strikes on Iran",
+     "https://en.wikipedia.org/wiki/2027_United_States_strikes_on_Iran"
+    ],
     [
      "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
      "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
@@ -2955,18 +2987,6 @@
     [
      "Khaleej Times: Live updates, 29 December",
      "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-29-2026"
-    ],
-    [
-     "Gulf News: Multiple casualties in tanker attack off Oman; UAE condemns Iran (25 Dec)",
-     "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
-    ],
-    [
-     "AND Magazine: Morning Brief, 24 December",
-     "https://andmagazine.substack.com/p/morning-brief-24-december-2026"
-    ],
-    [
-     "Gulf News: US tightens Iran sanctions; Houthis target Saudi energy; vessel attacks top 200 (20 Dec)",
-     "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
     ]
    ],
    "e": {
@@ -3407,13 +3427,13 @@
   },
   "784": {
    "n": "United Arab Emirates",
-   "l": 4,
-   "s": "High exposure to Iranian retaliation as a host of US operations and a Gulf business hub.",
+   "l": 5,
+   "s": "Under direct Iranian missile and drone fire after the renewed US–Israeli strikes, with a death in Dubai.",
    "i": [
     [
-     "Attacks on shipping and hubs",
-     4,
-     "The UAE condemned Iran over attacks on shipping as strikes spread to Fujairah and other energy hubs."
+     "Iranian missiles and drones",
+     5,
+     "Iran targeted US installations in the UAE on 2 January; an Indian national was killed and 12 people wounded when interception debris hit a building in Dubai’s Nad Al Sheba area."
     ],
     [
      "Hormuz chokepoint",
@@ -3432,6 +3452,10 @@
     [
      "2026-11-04",
      4
+    ],
+    [
+     "2027-01-02",
+     5
     ]
    ],
    "e": {
@@ -3452,24 +3476,24 @@
    },
    "src": [
     [
+     "Al Jazeera: Alerts issued as Iran attacks Gulf nations (2 Jan)",
+     "https://aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+    ],
+    [
+     "Washington Times/AP: US and Israel target Iran’s leaders; Tehran’s retaliation kills at least 16 across the Gulf (2 Jan)",
+     "https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/"
+    ],
+    [
+     "Wikipedia: 2027 United States–Israeli strikes on Iran",
+     "https://en.wikipedia.org/wiki/2027_United_States_strikes_on_Iran"
+    ],
+    [
      "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
      "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
     ],
     [
      "Gulf News: Multiple casualties in tanker attack off Oman; UAE condemns Iran (25 Dec)",
      "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
-    ],
-    [
-     "The National: Iran steps up attacks on shipping as year draws to close (24 Dec)",
-     "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
-    ],
-    [
-     "Au79 Macro Research: Geopolitical intelligence, 17 December",
-     "https://martyau79.substack.com/p/17dec2026-geopolitical-intelligence"
-    ],
-    [
-     "Al Jazeera: Iran war live, eight oil tankers hit in record single-day toll (18 Dec)",
-     "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
     ]
    ]
   },
@@ -6442,15 +6466,15 @@
   },
   "048": {
    "n": "Bahrain",
-   "l": 4,
+   "l": 5,
    "r": "Middle East & North Africa",
-   "s": "Host of the US Fifth Fleet, now directly targeted by Iran.",
+   "s": "Under direct Iranian attack as host of the US Fifth Fleet after the war resumed on 2 January.",
    "b": "Iranian strikes put US-linked facilities, Gulf shipping and the financial sector at risk.",
    "i": [
     [
-     "Iranian attacks",
+     "Iranian missile and drone attacks",
      5,
-     "An Iranian strike on 21 November caused a fire at a civilian industrial facility; the IRGC says it targeted US Patriot air-defence sites, and neighbouring states condemned the attack."
+     "Iran targeted US bases in Bahrain, host of the US Fifth Fleet, on 2 January; at least 16 people were killed by drone debris across the Gulf states."
     ],
     [
      "US Fifth Fleet host",
@@ -6465,26 +6489,34 @@
    ],
    "src": [
     [
+     "Al Jazeera: Alerts issued as Iran attacks Gulf nations (2 Jan)",
+     "https://aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+    ],
+    [
+     "Washington Times/AP: US and Israel target Iran’s leaders; Tehran’s retaliation kills at least 16 across the Gulf (2 Jan)",
+     "https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/"
+    ],
+    [
+     "Wikipedia: 2027 United States–Israeli strikes on Iran",
+     "https://en.wikipedia.org/wiki/2027_United_States_strikes_on_Iran"
+    ],
+    [
      "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
      "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
     ],
     [
      "ABC News: IRGC says Bahrain attacks targeted US Patriot sites (22 Nov)",
      "https://abcnews.com/International/live-updates/iran-live-updates-tanker-attacked-strait-hormuz-ukmto/?id=138171071"
-    ],
-    [
-     "Gulf News: Bahrain intercepts Iranian attacks as Tehran prepares tankers to breach blockade (22 Nov)",
-     "https://gulfnews.com/world/mena/middle-east-conflict-bahrain-intercepts-iranian-attacks-as-tehran-prepares-14-oil-tankers-to-breach-us-naval-blockade-1.500756662"
-    ],
-    [
-     "CBS News: Bahrain and Kuwait intercept Iranian weapons (19 Nov)",
-     "https://www.cbsnews.com/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz/"
     ]
    ],
    "h": [
     [
      "2026-11-20",
      4
+    ],
+    [
+     "2027-01-02",
+     5
     ]
    ],
    "e": null,
@@ -6883,11 +6915,15 @@
    "items": [
     [
      "364",
-     "The US and Israel launch ‘Operation True Alliance’, renewed strikes across Iran; Iran fires missiles at Israel."
+     "US–Israeli strikes hit Iran’s military, nuclear sites and leadership; Iran reports 97 dead."
     ],
     [
      "376",
-     "Israel raised from High to Severe as it comes under Iranian missile fire."
+     "Israel raised to Severe: at least 30 Iranian missiles fired at Israel."
+    ],
+    [
+     "784",
+     "UAE, Bahrain, Kuwait, Qatar and Saudi Arabia raised to Severe as Iran strikes US bases across the Gulf; at least 16 killed."
     ],
     [
      "192",
@@ -7768,9 +7804,9 @@
      "The IMO has confirmed 191 incidents since the war began, more in December than any other month; tankers were hit off Khasab and Sohar and a Qatari tanker was struck on 29 December."
     ],
     [
-     "War resumes",
+     "Regional war",
      5,
-     "The US and Israel launched ‘Operation True Alliance’ on 2 January, and Iran is retaliating; Tehran has threatened to hit the global economy."
+     "Iran is firing at US bases across the Gulf after the renewed US–Israeli strikes, and Trump warns it against hitting energy infrastructure; shipping faces its highest risk of the war."
     ]
    ],
    "c": [
@@ -7785,20 +7821,20 @@
    ],
    "src": [
     [
+     "Washington Times/AP: US and Israel target Iran’s leaders; Tehran’s retaliation kills at least 16 across the Gulf (2 Jan)",
+     "https://www.washingtontimes.com/news/2027/jan/2/us-israel-target-leaders-iran-tehran-retaliates-across-gulf/"
+    ],
+    [
+     "Al Jazeera: Alerts issued as Iran attacks Gulf nations (2 Jan)",
+     "https://aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+    ],
+    [
      "Euronews: US and Israel launch massive strikes across Iran; IDF names ‘Operation True Alliance’ (2 Jan)",
      "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
     ],
     [
      "CP24/AP: US and Israel launch new joint strikes; Tehran fires missiles; UK withdraws diplomats (2 Jan)",
      "https://www.cp24.com/news/world/2027/01/02/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/"
-    ],
-    [
-     "Gulf News: What UAE residents need to know (29 Dec)",
-     "https://gulfnews.com/uae/usisrael-iran-war-9-things-uae-residents-need-to-know-today-dec-29-2026-1.500799113"
-    ],
-    [
-     "UANI: Iran shipping update (29 Dec)",
-     "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-29-2026"
     ]
    ]
   },
